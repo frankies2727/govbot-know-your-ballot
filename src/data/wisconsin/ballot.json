@@ -39,7 +39,7 @@
      "name": "David Crowley & Sarah Godlewski",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/David_Crowley_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/David_Crowley_(Wisconsin)",
      "website": "https://www.crowleyforwi.com/",
      "social": {
@@ -128,7 +128,7 @@
        "name": "Wikipedia: 2026 Wisconsin gubernatorial election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_gubernatorial_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -136,7 +136,7 @@
      "name": "Tom Tiffany & David Varnam",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Tom_Tiffany",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tom_Tiffany",
      "website": "https://tomtiffany.com/",
      "social": {
@@ -246,10 +246,10 @@
        "name": "Wikipedia: 2026 Wisconsin gubernatorial election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_gubernatorial_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 57,
+      "sponsored": 58,
       "bills": [
        {
         "state": "usa",
@@ -286,15 +286,15 @@
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 1468",
-        "title": "Protect America’s Innovation and Economic Security from CCP Act",
-        "latest_action": "2026-06-15",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/1468"
+        "id": "HR 9515",
+        "title": "MFA Act",
+        "latest_action": "2026-06-29",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/9515"
        }
       ],
       "seat": "U.S. House · WI-7",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -310,7 +310,7 @@
       "name": "Wikipedia: 2026 Wisconsin elections",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_elections#Executive"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -327,7 +327,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Josh_Kaul",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Josh_Kaul",
      "stances": {
       "messages": [
@@ -386,7 +386,7 @@
        "name": "Wikipedia: 2026 Wisconsin Attorney General election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Attorney_General_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -394,7 +394,7 @@
      "name": "Eric Toney",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Eric_Toney",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Eric_Toney",
      "stances": {
       "messages": [
@@ -446,7 +446,7 @@
        "name": "Wikipedia: 2026 Wisconsin Attorney General election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Attorney_General_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -461,7 +461,7 @@
       "name": "Wikipedia: 2026 Wisconsin elections",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_elections#Executive"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -478,7 +478,7 @@
      "name": "JoCasta Zamarripa",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/JoCasta_Zamarripa",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/JoCasta_Zamarripa",
      "stances": {
       "messages": [
@@ -576,7 +576,7 @@
        "name": "Wikipedia: 2026 Wisconsin Secretary of State election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Secretary_of_State_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -584,7 +584,7 @@
      "name": "Jay Schroeder",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jay_Schroeder",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jay_Schroeder",
      "stances": {
       "messages": [
@@ -619,7 +619,7 @@
      "name": "Pete Karas",
      "party": "Green",
      "profile": "https://ballotpedia.org/Pete_Karas",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Pete_Karas",
      "stances": {
       "messages": [
@@ -667,7 +667,7 @@
        "name": "Wikipedia: 2026 Wisconsin Secretary of State election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Secretary_of_State_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -682,7 +682,7 @@
       "name": "Wikipedia: 2026 Wisconsin elections",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_elections#Executive"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "note": "Running for Governor and Lieutenant Governor instead."
     }
    ]
@@ -699,7 +699,7 @@
      "name": "Yee Leng Xiong",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Yee_Leng_Xiong",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Yee_Leng_Xiong",
      "stances": {
       "messages": [
@@ -773,7 +773,7 @@
        "name": "Wikipedia: 2026 Wisconsin State Treasurer election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Treasurer_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -782,7 +782,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/John_Leiber",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Leiber",
      "website": "https://www.leiberfortreasurer.com/",
      "social": {
@@ -817,7 +817,7 @@
        "name": "Wikipedia: 2026 Wisconsin State Treasurer election",
        "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Treasurer_election"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -832,7 +832,7 @@
       "name": "Wikipedia: 2026 Wisconsin elections",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_elections#Executive"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -860,7 +860,7 @@
       "cash": 351558,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mitchell_Berman",
      "stances": {
       "messages": [
@@ -975,7 +975,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_1"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -992,7 +992,7 @@
       "cash": 2243605,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bryan_Steil",
      "website": "https://bryansteil.com",
      "social": {
@@ -1067,55 +1067,55 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_1"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 49,
+      "sponsored": 52,
       "bills": [
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 5831",
-        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the Master Sergeant Melvin O. Handrich Post Office Building.",
-        "latest_action": "2026-09-14",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/5831"
+        "id": "HR 11142",
+        "title": "Stop Insider Trading Act",
+        "latest_action": "2026-11-24",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/11142"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 7495",
-        "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
-        "latest_action": "2026-09-10",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/7495"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 9330",
-        "title": "Earned Wage Access Consumer Protection Act",
-        "latest_action": "2026-09-01",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/9330"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 8738",
-        "title": "FEC Administrative Improvements Act",
-        "latest_action": "2026-07-14",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/8738"
+        "id": "HR 11143",
+        "title": "Voter ID Act",
+        "latest_action": "2026-11-24",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/11143"
        },
        {
         "state": "usa",
         "session": "119",
         "id": "HR 2478",
         "title": "Financial Exploitation Prevention Act of 2025",
-        "latest_action": "2026-07-13",
+        "latest_action": "2026-11-20",
         "url": "https://congress.gov/bill/119th-congress/house-bill/2478"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1671",
+        "title": "Honoring the victims of the devastating attack that took place at the Waukesha, Wisconsin, Christmas parade on November 21, 2021.",
+        "latest_action": "2026-11-19",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1671"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 7495",
+        "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/7495"
        }
       ],
       "seat": "U.S. House · WI-1",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -1130,7 +1130,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_1"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -1159,7 +1159,7 @@
       "cash": 881636,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Pocan",
      "website": "https://pocanforcongress.com",
      "social": {
@@ -1224,11 +1224,35 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_2"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 40,
+      "sponsored": 43,
       "bills": [
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1671",
+        "title": "Honoring the victims of the devastating attack that took place at the Waukesha, Wisconsin, Christmas parade on November 21, 2021.",
+        "latest_action": "2026-11-19",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1671"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1669",
+        "title": "Recognizing the celebration of the Hmong New Year in 2026.",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1669"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1654",
+        "title": "Congratulating the Milwaukee Brewers, and the fans of the Milwaukee Brewers, on winning Major League Baseball's 2026 World Championship Series.",
+        "latest_action": "2026-11-09",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1654"
+       },
        {
         "state": "usa",
         "session": "119",
@@ -1241,38 +1265,14 @@
         "state": "usa",
         "session": "119",
         "id": "HR 10522",
-        "title": "To prohibit the obligation or expenditure of Department of Health and Human Services funds for the use of live dogs and live cats in biomedical research, to strengthen accountability for Federal research expenditures, and for other purposes.",
+        "title": "Companion Animal Protection Against Cruel Testing Act",
         "latest_action": "2026-09-21",
         "url": "https://congress.gov/bill/119th-congress/house-bill/10522"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 5831",
-        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the Master Sergeant Melvin O. Handrich Post Office Building.",
-        "latest_action": "2026-09-14",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/5831"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 3108",
-        "title": "RPM Access Act",
-        "latest_action": "2026-07-15",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/3108"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 9420",
-        "title": "Reproductive Health Care Training Act of 2026",
-        "latest_action": "2026-06-24",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/9420"
        }
       ],
       "seat": "U.S. House · WI-2",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -1287,7 +1287,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_2"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -1315,7 +1315,7 @@
       "cash": 447387,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rebecca_Cooke",
      "stances": {
       "messages": [
@@ -1471,7 +1471,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_3"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -1488,7 +1488,7 @@
       "cash": 1165671,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Derrick_Van_Orden",
      "website": "https://www.vanordenforcongress.com",
      "social": {
@@ -1571,11 +1571,27 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_3"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 92,
+      "sponsored": 95,
       "bills": [
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1671",
+        "title": "Honoring the victims of the devastating attack that took place at the Waukesha, Wisconsin, Christmas parade on November 21, 2021.",
+        "latest_action": "2026-11-19",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1671"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 7495",
+        "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/7495"
+       },
        {
         "state": "usa",
         "session": "119",
@@ -1588,38 +1604,22 @@
         "state": "usa",
         "session": "119",
         "id": "HR 5831",
-        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the Master Sergeant Melvin O. Handrich Post Office Building.",
+        "title": "To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the \"Master Sergeant Melvin O. Handrich Post Office Building\".",
         "latest_action": "2026-09-14",
         "url": "https://congress.gov/bill/119th-congress/house-bill/5831"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 7495",
-        "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
-        "latest_action": "2026-09-10",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/7495"
-       },
-       {
-        "state": "usa",
-        "session": "119",
         "id": "HR 10150",
-        "title": "To amend the Federal Food, Drug, and Cosmetic Act to provide a period of market exclusivity for botanical drugs, and for other purposes.",
+        "title": "Advancing Botanical Drug Development Act of 2026",
         "latest_action": "2026-08-27",
         "url": "https://congress.gov/bill/119th-congress/house-bill/10150"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 10166",
-        "title": "To amend the Foreign Agents Registration Act to require social media influencers to submit registration statements, and for other purposes.",
-        "latest_action": "2026-08-27",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10166"
        }
       ],
       "seat": "U.S. House · WI-3",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -1627,7 +1627,7 @@
      "name": "Alexander Valiensi Kent",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Alexander_Valiensi_Kent",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alexander_Valiensi_Kent",
      "stances": {
       "messages": [
@@ -1656,7 +1656,7 @@
      "name": "Rustin Provance",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Rustin_Provance",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rustin_Provance",
      "website": "https://rustinforcongress.wixsite.com/website",
      "social": {
@@ -1685,7 +1685,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_3"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -1714,7 +1714,7 @@
       "cash": 45067,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Gwen_Moore",
      "website": "https://gwenmooreforcongress.com",
      "social": {
@@ -1781,55 +1781,55 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_4"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 90,
+      "sponsored": 94,
       "bills": [
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 10764",
-        "title": "To amend title 31, United States Code, to require certain procedures for compromise settlements or awards for executive branch officials, and for other purposes.",
-        "latest_action": "2026-10-06",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10764"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 10740",
-        "title": "To designate Ukraine under section 244 of the Immigration and Nationality Act to provide certain nationals of Ukraine with continued eligibility for temporary protected status, and for other purposes.",
-        "latest_action": "2026-10-05",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10740"
-       },
-       {
-        "state": "usa",
-        "session": "119",
         "id": "HR 2347",
-        "title": "Survivor Justice Tax Prevention Act",
-        "latest_action": "2026-09-30",
+        "title": "Bipartisan American Affordability and Jobs Act of 2026",
+        "latest_action": "2026-11-24",
         "url": "https://congress.gov/bill/119th-congress/house-bill/2347"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HRES 1587",
-        "title": "Expressing support for the designation of September 2026 as \"National Kinship Care Month\".",
-        "latest_action": "2026-09-28",
-        "url": "https://congress.gov/bill/119th-congress/house-resolution/1587"
+        "id": "HRES 1669",
+        "title": "Recognizing the celebration of the Hmong New Year in 2026.",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1669"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 10393",
-        "title": "To amend the Child Nutrition Act of 1966 to extend certain certification periods for the special supplemental nutrition program for women, infants, and children, and for other purposes.",
-        "latest_action": "2026-09-15",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10393"
+        "id": "HR 11005",
+        "title": "Corey Adams Searchlight Act",
+        "latest_action": "2026-11-11",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/11005"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 10955",
+        "title": "EITC Age Parity Act of 2026",
+        "latest_action": "2026-11-05",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/10955"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 10764",
+        "title": "Executive Settlement Review Act",
+        "latest_action": "2026-10-06",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/10764"
        }
       ],
       "seat": "U.S. House · WI-4",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -1837,7 +1837,7 @@
      "name": "Tim Rogers",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Tim_Rogers_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tim_Rogers_(Wisconsin)",
      "website": "https://www.rogersforwisconsin.com",
      "social": {
@@ -1856,7 +1856,7 @@
      "name": "Arthur Burks",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Arthur_Burks",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Arthur_Burks",
      "website": "https://www.burks4congress.com/"
     }
@@ -1872,7 +1872,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_4"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -1900,7 +1900,7 @@
       "cash": 3158,
       "through": "06/30/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Andrew_Beck",
      "stances": {
       "messages": [
@@ -1942,7 +1942,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_5"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -1959,7 +1959,7 @@
       "cash": 1206615,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Scott_Fitzgerald",
      "website": "https://scottfitzgeraldforcongress.com",
      "social": {
@@ -1988,18 +1988,26 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_5"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 44,
+      "sponsored": 45,
       "bills": [
        {
         "state": "usa",
         "session": "119",
         "id": "HR 10234",
         "title": "CLEAR Forms Act",
-        "latest_action": "2026-09-16",
+        "latest_action": "2026-11-24",
         "url": "https://congress.gov/bill/119th-congress/house-bill/10234"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1654",
+        "title": "Congratulating the Milwaukee Brewers, and the fans of the Milwaukee Brewers, on winning Major League Baseball's 2026 World Championship Series.",
+        "latest_action": "2026-11-09",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1654"
        },
        {
         "state": "usa",
@@ -2021,22 +2029,14 @@
         "state": "usa",
         "session": "119",
         "id": "HR 10390",
-        "title": "To amend title 28, United States Code, to provide for mandatory transfer requests for complaints against circuit court judges, and for other purposes.",
+        "title": "Judicial Conduct and Disability Reform Act of 2026",
         "latest_action": "2026-09-15",
         "url": "https://congress.gov/bill/119th-congress/house-bill/10390"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 6048",
-        "title": "NDO Fairness Act of 2025",
-        "latest_action": "2026-09-14",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/6048"
        }
       ],
       "seat": "U.S. House · WI-5",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -2051,7 +2051,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_5"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -2079,7 +2079,7 @@
       "cash": 91303,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bradley_Smith_(Wisconsin)",
      "stances": {
       "messages": [
@@ -2146,7 +2146,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_6"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -2163,7 +2163,7 @@
       "cash": 615525,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Glenn_Grothman",
      "website": "https://glenngrothman.com",
      "social": {
@@ -2192,55 +2192,55 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_6"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 74,
+      "sponsored": 76,
       "bills": [
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 10799",
-        "title": "To amend the Immigration and Nationality Act to modernize the wage required for exempt H-1B workers, and for other purposes.",
-        "latest_action": "2026-10-13",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10799"
+        "id": "HR 6213",
+        "title": "Heat Workforce Standards Act of 2026",
+        "latest_action": "2026-11-20",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/6213"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 10439",
-        "title": "To amend the Truth in Lending Act to extend the consumer credit protections provided to members of the Armed Forces and their dependents under title 10, United States Code, to all consumers.",
-        "latest_action": "2026-09-16",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10439"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 10335",
-        "title": "To amend the Revised Statutes of the United States to clarify the application of attorney's fees in certain civil actions, and for other purposes.",
-        "latest_action": "2026-09-10",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10335"
+        "id": "HR 11070",
+        "title": "Student Loan Disclosure Transparency Act of 2026",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/11070"
        },
        {
         "state": "usa",
         "session": "119",
         "id": "HR 7495",
         "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes.",
-        "latest_action": "2026-09-10",
+        "latest_action": "2026-11-18",
         "url": "https://congress.gov/bill/119th-congress/house-bill/7495"
        },
        {
         "state": "usa",
         "session": "119",
-        "id": "HR 10051",
-        "title": "To establish and collect fees for an optional program to expedite the processing of forms required to obtain a permanent labor certification, and for other purposes.",
-        "latest_action": "2026-08-06",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/10051"
+        "id": "HRES 1654",
+        "title": "Congratulating the Milwaukee Brewers, and the fans of the Milwaukee Brewers, on winning Major League Baseball's 2026 World Championship Series.",
+        "latest_action": "2026-11-09",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1654"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 9605",
+        "title": "Less Bureaucracy, Better Foreign Medical Accreditation Act",
+        "latest_action": "2026-11-05",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/9605"
        }
       ],
       "seat": "U.S. House · WI-6",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -2256,7 +2256,7 @@
       "cash": 1710,
       "through": "09/30/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Matthew_Arndt",
      "stances": {
       "messages": [
@@ -2292,7 +2292,7 @@
       "cash": 2587,
       "through": "11/23/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Elizabeth_Fitzgibbon",
      "stances": {
       "messages": [
@@ -2330,7 +2330,7 @@
       "cash": 8274,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Thurow",
      "stances": {
       "messages": [
@@ -2369,7 +2369,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_6"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -2397,7 +2397,7 @@
       "cash": 260844,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Fred_Clark",
      "stances": {
       "messages": [
@@ -2451,7 +2451,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_7"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -2467,7 +2467,7 @@
       "cash": 426939,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Michael_Alfonso",
      "website": "https://www.alfonsoforwisconsin.com/issues/",
      "social": {
@@ -2560,7 +2560,7 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_7"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -2576,7 +2576,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_7"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -2603,7 +2603,7 @@
       "cash": 62027,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rick_Crosson",
      "stances": {
       "messages": [
@@ -2645,7 +2645,7 @@
       "cash": 242366,
       "through": "10/14/2026"
      },
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tony_Wied",
      "website": "https://tonywiedforcongress.com",
      "social": {
@@ -2661,7 +2661,6 @@
       "link": "https://bioguide.congress.gov/search/bio/W000829",
       "from": "https://unitedstates.github.io/images/congress/450x550/W000829.jpg"
      },
-     "issuesUrl": "https://tonywiedforcongress.com/issues/",
      "endorsements": {
       "groups": [
        {
@@ -2676,11 +2675,27 @@
        "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
        "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_8"
       },
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      },
      "record": {
-      "sponsored": 50,
+      "sponsored": 54,
       "bills": [
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HRES 1669",
+        "title": "Recognizing the celebration of the Hmong New Year in 2026.",
+        "latest_action": "2026-11-18",
+        "url": "https://congress.gov/bill/119th-congress/house-resolution/1669"
+       },
+       {
+        "state": "usa",
+        "session": "119",
+        "id": "HR 10119",
+        "title": "Protecting Local Control of Data Centers Act",
+        "latest_action": "2026-08-20",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/10119"
+       },
        {
         "state": "usa",
         "session": "119",
@@ -2692,39 +2707,23 @@
        {
         "state": "usa",
         "session": "119",
+        "id": "HR 9800",
+        "title": "Protection Against Mass Surveillance Act",
+        "latest_action": "2026-07-21",
+        "url": "https://congress.gov/bill/119th-congress/house-bill/9800"
+       },
+       {
+        "state": "usa",
+        "session": "119",
         "id": "HR 9822",
         "title": "SERVE Act",
         "latest_action": "2026-07-21",
         "url": "https://congress.gov/bill/119th-congress/house-bill/9822"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 9406",
-        "title": "To amend title 38, United States Code, to eliminate the cap on the number of waivers to certain pay limitations that the Secretary of Veterans Affairs may issue for critical health care personnel of the Department of Veterans Affairs.",
-        "latest_action": "2026-07-06",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/9406"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 8879",
-        "title": "Oversight and Transparency for Small Business Certifications Act of 2026",
-        "latest_action": "2026-06-24",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/8879"
-       },
-       {
-        "state": "usa",
-        "session": "119",
-        "id": "HR 9009",
-        "title": "Firearm Freedom Act of 2026",
-        "latest_action": "2026-05-22",
-        "url": "https://congress.gov/bill/119th-congress/house-bill/9009"
        }
       ],
       "seat": "U.S. House · WI-8",
       "source": "Congress.gov, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -2739,7 +2738,7 @@
       "name": "Wikipedia: 2026 United States House of Representatives elections in Wisconsin",
       "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin#District_8"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -2759,7 +2758,7 @@
      "name": "Nic Cravillion",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Nic_Cravillion",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Nic_Cravillion",
      "stances": {
       "messages": [
@@ -2794,7 +2793,7 @@
      "name": "Mark Becker",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Mark_Becker_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Becker_(Wisconsin)",
      "stances": {
       "messages": [
@@ -2838,7 +2837,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -2858,7 +2857,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Tim_Carpenter",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tim_Carpenter",
      "website": "https://www.votetimcarpenter.com",
      "social": {
@@ -2891,7 +2890,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -2911,7 +2910,7 @@
      "name": "Robyn Vining",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Robyn_Vining",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Robyn_Vining",
      "website": "https://www.robynforwi.com/",
      "social": {
@@ -2926,7 +2925,6 @@
       "link": "https://ballotpedia.org/Robyn_Vining",
       "from": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/RobynVining24.jpeg"
      },
-     "issuesUrl": "https://www.robynforwi.com/priorities/",
      "money": {
       "source": "WISC",
       "id": "16126",
@@ -2940,7 +2938,7 @@
      "name": "Mike Roberts",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mike_Roberts_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Roberts_(Wisconsin)",
      "website": "https://www.mikerobertswi.com/",
      "social": {
@@ -2974,7 +2972,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -2994,7 +2992,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Chris_Larson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Chris_Larson",
      "website": "https://voteforlarson.org/",
      "social": {
@@ -3024,7 +3022,7 @@
      "name": "Mike Moeller",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mike_Moeller_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Moeller_(Wisconsin)",
      "website": "https://mikemoeller.vote/",
      "social": {
@@ -3061,7 +3059,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -3081,7 +3079,7 @@
      "name": "Amy Binsfeld",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Amy_Binsfeld",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Amy_Binsfeld",
      "website": "https://www.binsfeldforwi.com/",
      "social": {
@@ -3108,7 +3106,7 @@
      "name": "Christian Ellis",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Christian_Ellis",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christian_Ellis",
      "stances": {
       "messages": [
@@ -3151,7 +3149,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -3170,7 +3168,7 @@
      "name": "Adam Duda",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Adam_Duda",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Adam_Duda",
      "stances": {
       "messages": [
@@ -3207,7 +3205,7 @@
      "name": "Ellen Schutt",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Ellen_Schutt",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ellen_Schutt",
      "website": "https://voteellenschutt.com/",
      "social": {
@@ -3241,7 +3239,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -3260,7 +3258,7 @@
      "name": "Sasha Ripley",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Sasha_Ripley",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Sasha_Ripley",
      "stances": {
       "messages": [
@@ -3296,7 +3294,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/John_Jagler",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Jagler",
      "website": "https://www.votejagler.com/home.html",
      "social": {
@@ -3330,7 +3328,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -3351,7 +3349,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Mark_Spreitzer",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Spreitzer",
      "stances": {
       "messages": [
@@ -3390,7 +3388,7 @@
      "name": "Scott Fleming",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Scott_Fleming",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Scott_Fleming",
      "website": "https://scottflemingforwi.com/",
      "social": {
@@ -3409,7 +3407,7 @@
      "name": "Christopher Dean",
      "party": "Serving People not a Party",
      "profile": "https://ballotpedia.org/Christopher_Dean_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christopher_Dean_(Wisconsin)",
      "website": "https://www.christopherdeanforwisconsin.com/",
      "social": {
@@ -3442,7 +3440,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -3462,7 +3460,7 @@
      "name": "Jenna Jacobson",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Jenna_Jacobson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jenna_Jacobson",
      "website": "https://jennaforwisconsin.com/",
      "social": {
@@ -3530,7 +3528,7 @@
       ],
       "seat": "House District 50",
       "source": "Wisconsin Legislature, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     },
     {
@@ -3539,7 +3537,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Howard_Marklein",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Howard_Marklein",
      "website": "https://www.howardmarklein.com",
      "social": {
@@ -3576,7 +3574,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -3596,7 +3594,7 @@
      "name": "Emily Tseffos",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Emily_Tseffos",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Emily_Tseffos",
      "website": "https://www.emilyforwi.com/",
      "social": {
@@ -3626,7 +3624,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Rachael_Cabral-Guevara",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rachael_Cabral-Guevara",
      "website": "https://rachaelforsenate.com",
      "social": {
@@ -3661,7 +3659,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -3681,7 +3679,7 @@
      "name": "Trevor Jung",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Trevor_Jung",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Trevor_Jung",
      "stances": {
       "messages": [
@@ -3720,7 +3718,7 @@
      "name": "Jim Croft",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jim_Croft",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jim_Croft",
      "website": "https://croftforsenate.com/",
      "social": {
@@ -3754,7 +3752,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -3773,7 +3771,7 @@
      "name": "Jeff Foster",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Jeff_Foster_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jeff_Foster_(Wisconsin)",
      "stances": {
       "messages": [
@@ -3803,7 +3801,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Romaine_Quinn",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Romaine_Quinn",
      "website": "https://www.quinn4wi.com/",
      "social": {
@@ -3839,7 +3837,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election#Retiring"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -3858,7 +3856,7 @@
      "name": "Charly Ray",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Charly_Ray",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Charly_Ray",
      "stances": {
       "messages": [
@@ -3895,7 +3893,7 @@
      "name": "Erik Severson",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Erik_Severson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Erik_Severson",
      "website": "https://severson4senate.com/",
      "social": {
@@ -3908,7 +3906,6 @@
       "link": "https://ballotpedia.org/Erik_Severson",
       "from": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/Erik_Severson.jpg"
      },
-     "issuesUrl": "https://severson4senate.com/issues/",
      "money": {
       "source": "WISC",
       "id": "16291",
@@ -3930,7 +3927,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -3950,7 +3947,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Dianne_Hesselbein",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dianne_Hesselbein",
      "website": "https://www.dianneforwi.com",
      "social": {
@@ -3986,7 +3983,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -4006,7 +4003,7 @@
      "name": "Gillian Battino",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Gillian_Battino",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Gillian_Battino",
      "website": "https://www.battinoforwisconsin.com/",
      "social": {
@@ -4036,7 +4033,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Cory_Tomczyk",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Cory_Tomczyk",
      "stances": {
       "messages": [
@@ -4081,7 +4078,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4102,7 +4099,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Jeff_Smith_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jeff_Smith_(Wisconsin)",
      "website": "https://www.togetherwithjeff.com/",
      "social": {
@@ -4130,7 +4127,7 @@
      "name": "Michele Magadance Skinner",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Michele_Magadance_Skinner",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Michele_Magadance_Skinner",
      "website": "https://www.micheleskinner.com/",
      "social": {
@@ -4163,7 +4160,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -4183,7 +4180,7 @@
      "name": "Mike Van Someren",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Mike_Van_Someren",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Van_Someren",
      "stances": {
       "messages": [
@@ -4223,7 +4220,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Chris_Kapenga",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Chris_Kapenga",
      "website": "https://chriskapenga.com/",
      "social": {
@@ -4257,7 +4254,7 @@
       "name": "Wikipedia: 2026 Wisconsin Senate election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_Senate_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4277,7 +4274,7 @@
      "name": "Renee Paplham",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Renee_Paplham",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Renee_Paplham",
      "stances": {
       "messages": [
@@ -4313,7 +4310,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Joel_Kitchens",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joel_Kitchens",
      "website": "https://www.joelkitchens.com/",
      "social": {
@@ -4348,7 +4345,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4368,7 +4365,7 @@
      "name": "Alicia Saunders",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Alicia_Saunders",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alicia_Saunders",
      "stances": {
       "messages": [
@@ -4406,7 +4403,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Shae_Sortwell",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shae_Sortwell",
      "website": "https://www.votesortwell.com/",
      "social": {
@@ -4442,7 +4439,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4462,7 +4459,7 @@
      "name": "Michael Goodwin",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Michael_Goodwin_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Michael_Goodwin_(Wisconsin)",
      "website": "https://goodwinforwi.com/",
      "social": {
@@ -4482,7 +4479,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Ron_Tusler",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ron_Tusler",
      "website": "https://rontuslerforassembly.com/",
      "social": {
@@ -4516,7 +4513,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4536,7 +4533,7 @@
      "name": "Alexia Unertl",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Alexia_Unertl",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alexia_Unertl",
      "social": {
       "facebook": "https://www.facebook.com/alexiaforwi/",
@@ -4562,7 +4559,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/David_Steffen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/David_Steffen",
      "website": "https://legis.wisconsin.gov/assembly/04/steffen",
      "social": {
@@ -4594,7 +4591,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4614,7 +4611,7 @@
      "name": "Justin Schumacher",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Justin_Schumacher",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Justin_Schumacher",
      "website": "https://www.justinschumacherforwisconsin.org/",
      "social": {
@@ -4635,7 +4632,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Joy_Goeben",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joy_Goeben",
      "website": "https://www.joygoeben.com/",
      "social": {
@@ -4662,7 +4659,7 @@
      "name": "David Schupbach",
      "party": "Green",
      "profile": "https://ballotpedia.org/David_Schupbach",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/David_Schupbach",
      "stances": {
       "messages": [
@@ -4704,7 +4701,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4724,7 +4721,7 @@
      "name": "Shirley Hinze",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Shirley_Hinze",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shirley_Hinze",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61591147061872"
@@ -4743,7 +4740,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Elijah_Behnke",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Elijah_Behnke",
      "website": "https://elijahbehnke.com/",
      "social": {
@@ -4777,7 +4774,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -4798,7 +4795,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Karen_Kirsch",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Karen_Kirsch",
      "website": "https://www.karenforassembly.com/",
      "social": {
@@ -4827,7 +4824,7 @@
      "name": "Lee Whiting",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Lee_Whiting",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Lee_Whiting",
      "website": "https://www.leewhitingforassembly.com",
      "social": {
@@ -4859,7 +4856,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -4879,7 +4876,7 @@
      "name": "Ismael Luna",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Ismael_Luna",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ismael_Luna",
      "stances": {
       "messages": [
@@ -4918,7 +4915,7 @@
      "name": "Angel Sanchez",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Angel_Sanchez",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Angel_Sanchez",
      "social": {
       "facebook": "https://www.facebook.com/angel.sanchez.75641297/"
@@ -4944,7 +4941,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_renomination"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -4964,7 +4961,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Priscilla_Prado",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Priscilla_Prado",
      "website": "https://www.priscillaforassembly.com/",
      "social": {
@@ -4991,7 +4988,7 @@
      "name": "Samuel Guerrero",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Samuel_Guerrero",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Samuel_Guerrero",
      "website": "https://guerreroforwisconsin.com",
      "social": {
@@ -5026,7 +5023,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5047,7 +5044,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Darrin_Madison_Jr.",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Darrin_Madison_Jr.",
      "website": "https://www.darrinmadison.com/",
      "social": {
@@ -5069,7 +5066,7 @@
      "name": "Robert Longwell-Grice",
      "party": "Green",
      "profile": "https://ballotpedia.org/Robert_Longwell-Grice",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Robert_Longwell-Grice",
      "stances": {
       "messages": [
@@ -5097,7 +5094,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5118,7 +5115,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Sequanna_Taylor",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Sequanna_Taylor",
      "stances": {
       "messages": [
@@ -5153,7 +5150,7 @@
      "name": "Shandowlyon Hendricks Reaves",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Shandowlyon_Hendricks_Reaves",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shandowlyon_Hendricks_Reaves",
      "stances": {
       "messages": [
@@ -5199,7 +5196,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5220,7 +5217,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Russell_Goodwin_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Russell_Goodwin_(Wisconsin)",
      "stances": {
       "messages": [
@@ -5265,7 +5262,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5285,7 +5282,7 @@
      "name": "Amy Zimmerman",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Amy_Zimmerman_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Amy_Zimmerman_(Wisconsin)",
      "stances": {
       "messages": [
@@ -5319,7 +5316,7 @@
      "name": "Mike Morgan",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mike_Morgan_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Morgan_(Wisconsin)",
      "stances": {
       "messages": [
@@ -5357,7 +5354,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -5377,7 +5374,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Angelito_Tenorio",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Angelito_Tenorio",
      "website": "https://www.angelitotenorio.com/",
      "social": {
@@ -5406,7 +5403,7 @@
      "name": "AmyRose Murphy",
      "party": "Republican",
      "profile": "https://ballotpedia.org/AmyRose_Murphy",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/AmyRose_Murphy",
      "stances": {
       "messages": [
@@ -5440,7 +5437,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5460,7 +5457,7 @@
      "name": "Stephen Tryon",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Stephen_Tryon_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Stephen_Tryon_(Wisconsin)",
      "website": "https://stephentryon4wisconsin.com",
      "social": {
@@ -5489,7 +5486,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Adam_Neylon",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Adam_Neylon",
      "website": "https://www.adamneylon.com/",
      "social": {
@@ -5525,7 +5522,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -5546,7 +5543,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Kalan_Haywood",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Kalan_Haywood",
      "website": "https://haywoodforwi.com/",
      "social": {
@@ -5575,7 +5572,7 @@
      "name": "Alciro Deacon",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Alciro_Deacon",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alciro_Deacon",
      "social": {
       "facebook": "https://www.facebook.com/DeaconForSenate/"
@@ -5600,7 +5597,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5621,7 +5618,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Supreme_Moore_Omokunde",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Supreme_Moore_Omokunde",
      "website": "https://www.supremeforassembly.com/",
      "social": {
@@ -5652,7 +5649,7 @@
      "name": "Charlene Abughrin",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Charlene_Abughrin",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Charlene_Abughrin",
      "website": "https://votecharlenefordistrict17.org/",
      "social": {
@@ -5685,7 +5682,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5706,7 +5703,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Margaret_Arney",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Margaret_Arney",
      "website": "https://www.votearney.com/",
      "social": {
@@ -5733,7 +5730,7 @@
      "name": "Joel Richmond",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Joel_Richmond",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joel_Richmond",
      "website": "https://joelrichmondforassembly.com/",
      "social": {
@@ -5758,7 +5755,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5779,7 +5776,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Ryan_Clancy",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ryan_Clancy",
      "stances": {
       "messages": [
@@ -5816,7 +5813,7 @@
      "name": "Yasmine Outlaw",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Yasmine_Outlaw",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Yasmine_Outlaw",
      "stances": {
       "messages": [
@@ -5858,7 +5855,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5879,7 +5876,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Christine_Sinicki",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christine_Sinicki",
      "website": "https://www.votesinicki.org/",
      "social": {
@@ -5908,7 +5905,7 @@
      "name": "Kyle Cleary",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Kyle_Cleary",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Kyle_Cleary",
      "website": "https://www.clearyforwisconsin.com/",
      "money": {
@@ -5931,7 +5928,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -5951,7 +5948,7 @@
      "name": "Dan Bukiewicz",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Dan_Bukiewicz",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dan_Bukiewicz",
      "website": "https://www.danbukiewicz.com",
      "social": {
@@ -5977,7 +5974,7 @@
      "name": "Dylan Pfaffenbach",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Dylan_Pfaffenbach",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dylan_Pfaffenbach",
      "website": "https://www.dylanforassembly.com/",
      "social": {
@@ -6013,7 +6010,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -6032,7 +6029,7 @@
      "name": "Dana Glasstein",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Dana_Glasstein",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dana_Glasstein",
      "stances": {
       "messages": [
@@ -6068,7 +6065,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Paul_Melotik",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Paul_Melotik",
      "website": "https://melotikforassembly.com/",
      "social": {
@@ -6102,7 +6099,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6123,7 +6120,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Deb_Andraca",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Deb_Andraca",
      "stances": {
       "messages": [
@@ -6162,7 +6159,7 @@
      "name": "Aleaner Pabonnie",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Aleaner_Pabonnie",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Aleaner_Pabonnie",
      "photo": {
       "file": "kyb-photos/wisconsin/aleaner-pabonnie-sldl-23.jpg",
@@ -6190,7 +6187,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -6210,7 +6207,7 @@
      "name": "Matt Brown",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Matt_Brown_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Matt_Brown_(Wisconsin)",
      "website": "https://www.mattforwisconsin.com/",
      "social": {
@@ -6231,7 +6228,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Daniel_Knodl",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Daniel_Knodl",
      "website": "https://www.danknodl.org/",
      "social": {
@@ -6265,7 +6262,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6285,7 +6282,7 @@
      "name": "Christopher Able",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Christopher_Able",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christopher_Able",
      "website": "https://able.vote/",
      "social": {
@@ -6306,7 +6303,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Paul_Tittl",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Paul_Tittl",
      "website": "https://www.tittlassembly.com/",
      "social": {
@@ -6341,7 +6338,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6362,7 +6359,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Joe_Sheehan_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joe_Sheehan_(Wisconsin)",
      "website": "https://sheehanforassembly.com",
      "social": {
@@ -6391,7 +6388,7 @@
      "name": "John Belanger",
      "party": "Republican",
      "profile": "https://ballotpedia.org/John_Belanger",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Belanger",
      "website": "https://www.belangerforassembly.com/",
      "social": {
@@ -6423,7 +6420,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -6444,7 +6441,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Lindee_Brill",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Lindee_Brill",
      "website": "https://www.lindeeforwiassembly.com/",
      "social": {
@@ -6479,7 +6476,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -6499,7 +6496,7 @@
      "name": "Robin Lillesve",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Robin_Lillesve",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Robin_Lillesve",
      "website": "https://www.robin4wisconsin.com/",
      "social": {
@@ -6526,7 +6523,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Rob_Kreibich",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rob_Kreibich",
      "website": "https://www.kreibichforassembly.com/",
      "social": {
@@ -6559,7 +6556,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6579,7 +6576,7 @@
      "name": "Chris Danou",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Chris_Danou",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Chris_Danou",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61592870112191",
@@ -6605,7 +6602,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Treig_Pronschinske",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Treig_Pronschinske",
      "website": "https://legis.wisconsin.gov/assembly/29/Pronschinske",
      "social": {
@@ -6637,7 +6634,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6657,7 +6654,7 @@
      "name": "Kevin Knoke",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Kevin_Knoke",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Kevin_Knoke",
      "website": "https://www.kevinknoke.com/",
      "social": {
@@ -6685,7 +6682,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Shannon_Zimmerman_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shannon_Zimmerman_(Wisconsin)",
      "website": "https://www.shannonzimmerman.com/",
      "social": {
@@ -6720,7 +6717,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6740,7 +6737,7 @@
      "name": "John Perryman",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/John_Perryman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Perryman",
      "stances": {
       "messages": [
@@ -6777,7 +6774,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Tyler_August",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tyler_August",
      "website": "https://tyleraugust.com/",
      "social": {
@@ -6812,7 +6809,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6832,7 +6829,7 @@
      "name": "Greg Miller",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Greg_Miller_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Greg_Miller_(Wisconsin)",
      "website": "https://gregmiller32assembly.com",
      "social": {
@@ -6853,7 +6850,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Amanda_Nedweski",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Amanda_Nedweski",
      "website": "https://www.nedweski4assembly.com",
      "social": {
@@ -6887,7 +6884,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -6907,7 +6904,7 @@
      "name": "Maria Elena Bisabarros",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Maria_Elena_Bisabarros",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Maria_Elena_Bisabarros",
      "website": "https://bisabarrosforassembly33.com/",
      "social": {
@@ -6932,7 +6929,7 @@
      "name": "Steve Wicklund",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Steve_Wicklund",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Steve_Wicklund",
      "stances": {
       "messages": [
@@ -6976,7 +6973,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -6995,7 +6992,7 @@
      "name": "Merlin Van Buren",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Merlin_Van_Buren",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Merlin_Van_Buren",
      "website": "https://www.vanburen4wi.com/",
      "social": {
@@ -7016,7 +7013,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Rob_Swearingen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rob_Swearingen",
      "website": "https://www.robswearingen.com/",
      "social": {
@@ -7051,7 +7048,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7071,7 +7068,7 @@
      "name": "Elizabeth McCrank",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Elizabeth_McCrank",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Elizabeth_McCrank",
      "website": "https://www.mccrankforthepeople.com/",
      "social": {
@@ -7098,7 +7095,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Calvin_Callahan",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Calvin_Callahan",
      "stances": {
       "messages": [
@@ -7142,7 +7139,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7163,7 +7160,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Jeffrey_Mursau",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jeffrey_Mursau",
      "website": "https://legis.wisconsin.gov/assembly/36/mursau/",
      "social": {
@@ -7189,7 +7186,7 @@
      "name": "Shena Chapman",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Shena_Chapman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shena_Chapman",
      "stances": {
       "messages": [
@@ -7230,7 +7227,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7250,7 +7247,7 @@
      "name": "LaToya Bates",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/LaToya_Bates",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/LaToya_Bates",
      "website": "https://latoyabates.com",
      "social": {
@@ -7281,7 +7278,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Mark_Born_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Born_(Wisconsin)",
      "website": "https://legis.wisconsin.gov/assembly/37/born",
      "social": {
@@ -7314,7 +7311,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7334,7 +7331,7 @@
      "name": "Terri Wenkman",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Terri_Wenkman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Terri_Wenkman",
      "stances": {
       "messages": [
@@ -7372,7 +7369,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/William_Penterman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/William_Penterman",
      "website": "https://legis.wisconsin.gov/assembly/38/penterman",
      "social": {
@@ -7405,7 +7402,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7425,7 +7422,7 @@
      "name": "Michael Skivington",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Michael_Skivington",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Michael_Skivington",
      "website": "https://www.skivington4wi.com/",
      "social": {
@@ -7446,7 +7443,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Alex_Dallman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alex_Dallman",
      "website": "https://alexdallman.com/",
      "social": {
@@ -7481,7 +7478,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7502,7 +7499,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Karen_DeSanto",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Karen_DeSanto",
      "website": "https://karendesantoforassembly.com/",
      "social": {
@@ -7529,7 +7526,7 @@
      "name": "Julie Helmer",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Julie_Helmer",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Julie_Helmer",
      "stances": {
       "messages": [
@@ -7570,7 +7567,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7590,7 +7587,7 @@
      "name": "Zach Commons",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Zach_Commons",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Zach_Commons",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61589519518618"
@@ -7609,7 +7606,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Tony_Kurtz",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tony_Kurtz",
      "website": "https://kurtzforassembly.com/",
      "social": {
@@ -7644,7 +7641,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -7665,7 +7662,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Maureen_McCarville",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Maureen_McCarville",
      "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2887",
      "social": {
@@ -7692,7 +7689,7 @@
      "name": "Keith Miller",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Keith_Miller_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Keith_Miller_(Wisconsin)",
      "website": "https://www.keithmillerforassembly.com/",
      "social": {
@@ -7711,7 +7708,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7732,7 +7729,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Brienne_Brown",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Brienne_Brown",
      "website": "https://brienneforwisconsin.com/",
      "social": {
@@ -7756,7 +7753,7 @@
      "name": "Paul McGraw",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Paul_McGraw",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Paul_McGraw",
      "stances": {
       "messages": [
@@ -7798,7 +7795,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7819,7 +7816,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Ann_Roe",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ann_Roe",
      "stances": {
       "messages": [
@@ -7857,7 +7854,7 @@
      "name": "Ron Woodman",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Ron_Woodman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ron_Woodman",
      "website": "https://ronwoodman.com/",
      "social": {
@@ -7883,7 +7880,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7904,7 +7901,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Clinton_Anderson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Clinton_Anderson",
      "website": "https://www.clintonforassembly.com/",
      "social": {
@@ -7932,7 +7929,7 @@
      "name": "Jocelyn Jordan",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jocelyn_Jordan",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jocelyn_Jordan"
     }
    ],
@@ -7947,7 +7944,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -7968,7 +7965,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Joan_Fitzgerald",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joan_Fitzgerald",
      "website": "https://www.joanfitzgeraldforassembly.com/",
      "social": {
@@ -7995,7 +7992,7 @@
      "name": "John Donohue",
      "party": "Republican",
      "profile": "https://ballotpedia.org/John_Donohue",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Donohue",
      "website": "https://www.votejohndonohue.com/",
      "social": {
@@ -8028,7 +8025,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -8049,7 +8046,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Randy_Udell",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Randy_Udell",
      "stances": {
       "messages": [
@@ -8086,7 +8083,7 @@
      "name": "Sandy Bakk",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Sandy_Bakk",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Sandy_Bakk",
      "social": {
       "facebook": "https://www.facebook.com/Sandy-Bakk-for-Assembly-District-47-61591386217668/"
@@ -8111,7 +8108,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -8132,7 +8129,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Andrew_Hysell",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Andrew_Hysell",
      "website": "https://hysellforassembly.com/",
      "social": {
@@ -8160,7 +8157,7 @@
      "name": "Mark Kjorlie",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mark_Kjorlie",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Kjorlie",
      "website": "https://markkjorlie.com/",
      "social": {
@@ -8187,7 +8184,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -8207,7 +8204,7 @@
      "name": "John Rindy",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/John_Rindy",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Rindy",
      "stances": {
       "messages": [
@@ -8243,7 +8240,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Travis_Tranel",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Travis_Tranel",
      "website": "https://travistranel.com",
      "social": {
@@ -8279,7 +8276,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -8299,7 +8296,7 @@
      "name": "Bill Oemichen",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Bill_Oemichen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bill_Oemichen",
      "stances": {
       "messages": [
@@ -8335,7 +8332,7 @@
      "name": "Jon Aleckson",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jon_Aleckson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jon_Aleckson",
      "stances": {
       "messages": [
@@ -8378,7 +8375,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -8397,7 +8394,7 @@
      "name": "Ben Gruber",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Ben_Gruber",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ben_Gruber",
      "website": "https://www.ben-gruber.com/",
      "social": {
@@ -8425,7 +8422,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Todd_Novak",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Todd_Novak",
      "website": "https://www.novakforwisconsin.com/",
      "social": {
@@ -8454,7 +8451,7 @@
      "name": "Nathan Tataje",
      "party": "American Solidarity",
      "profile": "https://ballotpedia.org/Nathan_Tataje",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Nathan_Tataje",
      "website": "https://www.tatajeforassembly.com/",
      "social": {
@@ -8487,7 +8484,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -8508,7 +8505,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Lee_Snodgrass",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Lee_Snodgrass",
      "website": "https://www.votesnodgrass.com/",
      "social": {
@@ -8537,7 +8534,7 @@
      "name": "Reive Pullen",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Reive_Pullen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Reive_Pullen",
      "website": "https://pullen4wi.com/",
      "social": {
@@ -8573,7 +8570,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -8593,7 +8590,7 @@
      "name": "Becky Nichols",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Becky_Nichols",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Becky_Nichols",
      "website": "https://www.beckynicholsforassembly.com/",
      "social": {
@@ -8620,7 +8617,7 @@
      "name": "David Daniels",
      "party": "Republican",
      "profile": "https://ballotpedia.org/David_Daniels_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/David_Daniels_(Wisconsin)",
      "website": "https://daviddanielsforassembly.com/",
      "social": {
@@ -8646,7 +8643,7 @@
      "name": "Rachael Dowling",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Rachael_Dowling",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rachael_Dowling",
      "stances": {
       "messages": [
@@ -8693,7 +8690,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -8713,7 +8710,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Lori_Palmeri",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Lori_Palmeri",
      "website": "https://www.palmeriforassembly.com/",
      "social": {
@@ -8741,7 +8738,7 @@
      "name": "Tim Paterson",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Tim_Paterson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tim_Paterson",
      "website": "https://www.timpatersonforassembly.com/",
      "social": {
@@ -8767,7 +8764,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -8787,7 +8784,7 @@
      "name": "Alex Corrigan",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Alex_Corrigan",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alex_Corrigan",
      "website": "https://www.alexfor55th.com/",
      "social": {
@@ -8801,7 +8798,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Nate_Gustafson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Nate_Gustafson",
      "website": "https://www.gus4.us/",
      "social": {
@@ -8836,7 +8833,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -8855,7 +8852,7 @@
      "name": "Grace Abitz",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Grace_Abitz",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Grace_Abitz",
      "website": "https://www.graceabitz.com/",
      "social": {
@@ -8876,7 +8873,7 @@
      "name": "Anthony Phillips",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Anthony_Phillips_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Anthony_Phillips_(Wisconsin)",
      "website": "https://phillipsforwisconsin.com/",
      "social": {
@@ -8909,7 +8906,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -8928,7 +8925,7 @@
      "name": "Joey Marschall",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Joey_Marschall",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joey_Marschall",
      "stances": {
       "messages": [
@@ -8963,7 +8960,7 @@
      "name": "Kevin Krentz",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Kevin_Krentz",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Kevin_Krentz",
      "website": "https://www.krentzforassembly.com/",
      "social": {
@@ -8996,7 +8993,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -9015,7 +9012,7 @@
      "name": "Dennis Degenhardt",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Dennis_Degenhardt",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dennis_Degenhardt",
      "website": "https://www.degenhardt4assembly.com/",
      "social": {
@@ -9034,7 +9031,7 @@
      "name": "Bernie Newman",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Bernie_Newman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bernie_Newman",
      "stances": {
       "messages": [
@@ -9076,7 +9073,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -9095,7 +9092,7 @@
      "name": "Jack Holzman",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Jack_Holzman",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jack_Holzman",
      "website": "https://www.jackforwi.com/",
      "social": {
@@ -9120,7 +9117,7 @@
      "name": "Bradley Petersen",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Bradley_Petersen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bradley_Petersen",
      "website": "https://votebradleypetersen.com/",
      "social": {
@@ -9147,7 +9144,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -9166,7 +9163,7 @@
      "name": "Marty Ryan",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Marty_Ryan",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Marty_Ryan",
      "website": "https://martyforassembly.com/",
      "social": {
@@ -9186,7 +9183,7 @@
      "name": "Tiffany Brault",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Tiffany_Brault",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tiffany_Brault",
      "website": "https://www.tiffanybraultforwi.com/",
      "social": {
@@ -9223,7 +9220,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -9242,7 +9239,7 @@
      "name": "Ben Brist",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Ben_Brist",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ben_Brist",
      "stances": {
       "messages": [
@@ -9280,7 +9277,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Robert_G._Donovan_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Robert_G._Donovan_(Wisconsin)",
      "website": "https://www.donovanforassembly.com/",
      "social": {
@@ -9314,7 +9311,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -9335,7 +9332,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Angelina_Cruz",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Angelina_Cruz",
      "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2893",
      "social": {
@@ -9362,7 +9359,7 @@
      "name": "Mike Bellagio",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mike_Bellagio",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Bellagio",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61589763536855"
@@ -9387,7 +9384,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -9407,7 +9404,7 @@
      "name": "Eddie Phanichkul",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Eddie_Phanichkul",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Eddie_Phanichkul",
      "stances": {
       "messages": [
@@ -9445,7 +9442,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Robert_Wittke",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Robert_Wittke",
      "website": "https://wittkeforassembly.com/",
      "social": {
@@ -9479,7 +9476,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -9500,7 +9497,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Tip_McGuire",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tip_McGuire",
      "website": "https://legis.wisconsin.gov/assembly/64/mcguire",
      "social": {
@@ -9520,7 +9517,7 @@
      "name": "Ed Hibsch",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Ed_Hibsch",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ed_Hibsch",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61590474760835",
@@ -9547,7 +9544,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -9568,7 +9565,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Ben_DeSmidt",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ben_DeSmidt",
      "website": "https://www.benforwisconsin.com/",
      "social": {
@@ -9594,7 +9591,7 @@
      "name": "Valerie Kretchmer",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Valerie_Kretchmer",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Valerie_Kretchmer",
      "website": "https://vkretchmer4district65.com/",
      "social": {
@@ -9628,7 +9625,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -9649,7 +9646,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Greta_Neubauer",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Greta_Neubauer",
      "website": "https://votegreta.com/",
      "social": {
@@ -9677,7 +9674,7 @@
      "name": "Gina Cefalu Paulick",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Gina_Cefalu_Paulick",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Gina_Cefalu_Paulick",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61589691380635",
@@ -9713,7 +9710,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -9733,7 +9730,7 @@
      "name": "Indiana Thompson",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Indiana_Thompson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Indiana_Thompson",
      "stances": {
       "messages": [
@@ -9769,7 +9766,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/David_Armstrong_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/David_Armstrong_(Wisconsin)",
      "website": "https://legis.wisconsin.gov/assembly/67/armstrong",
      "social": {
@@ -9803,7 +9800,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -9823,7 +9820,7 @@
      "name": "Elisha King",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Elisha_King",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Elisha_King",
      "website": "https://elishakingforassembly.org/",
      "social": {
@@ -9845,7 +9842,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Rob_Summerfield",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Rob_Summerfield",
      "website": "https://www.robsummerfield4assembly.org/",
      "social": {
@@ -9879,7 +9876,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -9899,7 +9896,7 @@
      "name": "Roger Halls",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Roger_Halls",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Roger_Halls",
      "website": "https://hallsforwi.com/",
      "social": {
@@ -9926,7 +9923,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Karen_Hurd",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Karen_Hurd",
      "website": "https://docs.legis.wisconsin.gov/2025/legislators/assembly/2868",
      "social": {
@@ -9953,7 +9950,7 @@
      "name": "Joshua Kelley",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Joshua_Kelley_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Joshua_Kelley_(Wisconsin)",
      "money": {
       "source": "WISC",
@@ -9975,7 +9972,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -9995,7 +9992,7 @@
      "name": "Stephanie Stuve Bodeen",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Stephanie_Stuve_Bodeen",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Stephanie_Stuve_Bodeen",
      "stances": {
       "messages": [
@@ -10032,7 +10029,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Nancy_VanderMeer",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Nancy_VanderMeer",
      "website": "https://www.nancyforwisconsin.com/",
      "social": {
@@ -10064,7 +10061,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -10085,7 +10082,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Vinnie_Miresse",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Vinnie_Miresse",
      "website": "https://vinnieforassembly.com",
      "social": {
@@ -10105,7 +10102,7 @@
      "name": "Jeff Disher",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jeff_Disher",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jeff_Disher",
      "website": "https://www.disherforassembly.com/",
      "social": {
@@ -10132,7 +10129,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10152,7 +10149,7 @@
      "name": "Christine Maltese",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Christine_Maltese",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christine_Maltese",
      "stances": {
       "messages": [
@@ -10189,7 +10186,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Scott_Krug",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Scott_Krug",
      "website": "https://krugforwisconsin.com/",
      "social": {
@@ -10223,7 +10220,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -10244,7 +10241,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Angela_Stroud",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Angela_Stroud",
      "website": "https://stroudforwisconsin.com",
      "social": {
@@ -10272,7 +10269,7 @@
      "name": "Frank Kostka",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Frank_Kostka",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Frank_Kostka",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61564206027091"
@@ -10297,7 +10294,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10317,7 +10314,7 @@
      "name": "Paul Johnson",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Paul_Johnson_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Paul_Johnson_(Wisconsin)",
      "website": "https://pauljohnsonforwisconsin.com/",
      "social": {
@@ -10343,7 +10340,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Chanz_Green",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Chanz_Green",
      "website": "https://greenforassembly.com/",
      "social": {
@@ -10376,7 +10373,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -10396,7 +10393,7 @@
      "name": "Keith Mogel",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Keith_Mogel",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Keith_Mogel",
      "stances": {
       "messages": [
@@ -10433,7 +10430,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Duke_Tucker",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Duke_Tucker",
      "website": "https://dukeforwisconsin.com/",
      "social": {
@@ -10444,8 +10441,7 @@
       "credit": "Ballotpedia",
       "link": "https://ballotpedia.org/Duke_Tucker",
       "from": "https://s3.amazonaws.com/ballotpedia-api4/files/thumbs/200/300/DukeTucker2024.jpg"
-     },
-     "issuesUrl": "https://dukeforwisconsin.com/the-issues/"
+     }
     }
    ],
    "writeIn": true,
@@ -10459,7 +10455,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -10479,7 +10475,7 @@
      "name": "Dina Nina Martinez-Rutherford",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Dina_Nina_Martinez-Rutherford",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dina_Nina_Martinez-Rutherford",
      "stances": {
       "messages": [
@@ -10509,7 +10505,7 @@
      "name": "Nina Chat",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Nina_Chat",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Nina_Chat",
      "money": {
       "source": "WISC",
@@ -10532,7 +10528,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Seeking_other_office"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -10552,7 +10548,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Renuka_Mayadev",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Renuka_Mayadev",
      "website": "https://mayadevforwi.com/",
      "social": {
@@ -10580,7 +10576,7 @@
      "name": "Jane McCormick",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jane_McCormick",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jane_McCormick",
      "website": "https://www.janefordane.com/",
      "social": {
@@ -10608,7 +10604,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10629,7 +10625,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Shelia_Stubbs",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Shelia_Stubbs",
      "website": "https://www.sheliastubbsforassembly.com/",
      "social": {
@@ -10657,7 +10653,7 @@
      "name": "Henry Johnson",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Henry_Johnson_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Henry_Johnson_(Wisconsin)",
      "money": {
       "source": "WISC",
@@ -10685,7 +10681,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10706,7 +10702,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Lisa_Subeck",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Lisa_Subeck",
      "website": "https://lisasubeck.com/",
      "social": {
@@ -10734,7 +10730,7 @@
      "name": "John Fons",
      "party": "Republican",
      "profile": "https://ballotpedia.org/John_Fons",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Fons",
      "website": "https://johnthefons.com/",
      "social": {
@@ -10767,7 +10763,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10788,7 +10784,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Mike_Bare",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mike_Bare",
      "website": "https://www.votebare.com/",
      "social": {
@@ -10817,7 +10813,7 @@
      "name": "Simran Arora",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Simran_Arora",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Simran_Arora",
      "website": "https://simran4state.com/",
      "social": {
@@ -10851,7 +10847,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10872,7 +10868,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Alex_Joers",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Alex_Joers",
      "stances": {
       "messages": [
@@ -10910,7 +10906,7 @@
      "name": "Mark Maier",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Mark_Maier",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Mark_Maier",
      "website": "https://www.maierforassembly.com/",
      "photo": {
@@ -10939,7 +10935,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -10959,7 +10955,7 @@
      "name": "Bryson Reyes",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Bryson_Reyes",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bryson_Reyes",
      "website": "https://www.brysonforwisconsin.com/",
      "social": {
@@ -10984,7 +10980,7 @@
      "ballot": 2,
      "name": "Rico Camacho",
      "party": "Democratic",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "website": "https://www.camachoforwi.com/",
      "social": {
       "facebook": "https://www.facebook.com/votericocamacho",
@@ -11017,7 +11013,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27"
+     "asOf": "2026-11-28"
     }
    ]
   },
@@ -11037,7 +11033,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Dave_Maxey",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Dave_Maxey",
      "website": "https://www.maxeyforassembly.com/",
      "social": {
@@ -11072,7 +11068,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11093,7 +11089,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Chuck_Wichgers",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Chuck_Wichgers",
      "website": "https://www.chuckwichgers.com/",
      "social": {
@@ -11129,7 +11125,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11149,7 +11145,7 @@
      "name": "John Kroll",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/John_Kroll",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Kroll",
      "website": "https://www.krollforwi.com/",
      "social": {
@@ -11178,7 +11174,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Patrick_Snyder",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Patrick_Snyder",
      "website": "https://patsnyder85th.com/",
      "social": {
@@ -11213,7 +11209,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -11233,7 +11229,7 @@
      "name": "Andy Wuethrich",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Andy_Wuethrich",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Andy_Wuethrich",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61565256222482",
@@ -11259,7 +11255,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/John_Spiros",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/John_Spiros",
      "website": "https://www.spirosforassembly.com/",
      "social": {
@@ -11295,7 +11291,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -11315,7 +11311,7 @@
      "name": "Bob Look",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Bob_Look",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bob_Look",
      "social": {
       "facebook": "https://www.facebook.com/bob.look/",
@@ -11341,7 +11337,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Brent_Jacobson_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Brent_Jacobson_(Wisconsin)",
      "website": "https://legis.wisconsin.gov/assembly/87/jacobson",
      "social": {
@@ -11407,7 +11403,7 @@
       ],
       "seat": "House District 87",
       "source": "Wisconsin Legislature, via govbot",
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-28"
      }
     }
    ],
@@ -11422,7 +11418,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -11442,7 +11438,7 @@
      "name": "Brandy Tollefson",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Brandy_Tollefson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Brandy_Tollefson",
      "website": "https://www.brandyforwisconsin.com/",
      "social": {
@@ -11469,7 +11465,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Benjamin_Franklin_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Benjamin_Franklin_(Wisconsin)",
      "website": "https://www.franklinforwisconsin.com/",
      "social": {
@@ -11504,7 +11500,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -11525,7 +11521,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Ryan_Spaude",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Ryan_Spaude",
      "website": "https://www.standwithspaude.com/",
      "social": {
@@ -11554,7 +11550,7 @@
      "name": "Bobby Lindsey",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Bobby_Lindsey",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bobby_Lindsey",
      "website": "https://www.lindseyforassembly.com/",
      "social": {
@@ -11586,7 +11582,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11607,7 +11603,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Amaad_Rivera-Wagner",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Amaad_Rivera-Wagner",
      "website": "https://www.amaadforgb.com/",
      "social": {
@@ -11636,7 +11632,7 @@
      "name": "Jessica Henderson",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jessica_Henderson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jessica_Henderson",
      "website": "https://www.henderson4wisconsin.com/",
      "social": {
@@ -11669,7 +11665,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11690,7 +11686,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Jodi_Emerson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jodi_Emerson",
      "website": "https://www.emersonforassembly.com/",
      "social": {
@@ -11717,7 +11713,7 @@
      "name": "Bruce Stabenow",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Bruce_Stabenow",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Bruce_Stabenow",
      "website": "https://www.votebrucestabenow.com/",
      "social": {
@@ -11749,7 +11745,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11769,7 +11765,7 @@
      "name": "Jeremiah Fredrickson",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Jeremiah_Fredrickson",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jeremiah_Fredrickson",
      "website": "https://www.jeremiahfredricksonforstateassembly.com/",
      "social": {
@@ -11796,7 +11792,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Clint_Moses",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Clint_Moses",
      "website": "https://www.mosesforwi.com/",
      "social": {
@@ -11831,7 +11827,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Lost_re-election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -11852,7 +11848,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Christian_Phelps",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Christian_Phelps",
      "website": "https://phelpscampaign.com/",
      "social": {
@@ -11881,7 +11877,7 @@
      "name": "Michael Ayala",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Michael_Ayala_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Michael_Ayala_(Wisconsin)",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61591926664027"
@@ -11906,7 +11902,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -11927,7 +11923,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Steve_Doyle",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Steve_Doyle",
      "website": "https://www.doyleforassembly.com/",
      "social": {
@@ -11954,7 +11950,7 @@
      "name": "Keith Purnell",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Keith_Purnell",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Keith_Purnell",
      "website": "https://www.keithpurnellassembly.com/",
      "social": {
@@ -11986,7 +11982,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -12007,7 +12003,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Jill_Billings",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jill_Billings",
      "website": "https://jillbillingsforassembly.com/",
      "social": {
@@ -12034,7 +12030,7 @@
      "name": "Cedric Schnitzler",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Cedric_Schnitzler",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Cedric_Schnitzler",
      "website": "https://www.schnitzlerforassembly.com/",
      "social": {
@@ -12053,7 +12049,7 @@
      "name": "Paul Weber",
      "party": "Independent",
      "profile": "https://ballotpedia.org/Paul_Weber",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Paul_Weber",
      "social": {
       "facebook": "https://www.facebook.com/paulmichael.weber.1"
@@ -12071,7 +12067,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -12092,7 +12088,7 @@
      "party": "Democratic",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Tara_Johnson_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Tara_Johnson_(Wisconsin)",
      "website": "https://www.taraforwisconsin.com/",
      "social": {
@@ -12112,7 +12108,7 @@
      "name": "Jim Green",
      "party": "Republican",
      "profile": "https://ballotpedia.org/Jim_Green_(Wisconsin)",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jim_Green_(Wisconsin)",
      "social": {
       "facebook": "https://www.facebook.com/profile.php?id=61590136121782"
@@ -12137,7 +12133,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -12158,7 +12154,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Cindi_Duchow",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Cindi_Duchow",
      "website": "https://www.cindiduchow.com/",
      "social": {
@@ -12195,7 +12191,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election#Retirements"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -12215,7 +12211,7 @@
      "name": "Matt Philibert",
      "party": "Democratic",
      "profile": "https://ballotpedia.org/Matt_Philibert",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Matt_Philibert",
      "stances": {
       "messages": [
@@ -12253,7 +12249,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Jim_Piwowarczyk",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Jim_Piwowarczyk",
      "website": "https://jimforwi.com/",
      "social": {
@@ -12289,7 +12285,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 2
     }
    ]
@@ -12310,7 +12306,7 @@
      "party": "Republican",
      "incumbent": true,
      "profile": "https://ballotpedia.org/Barbara_Dittrich",
-     "ballotpediaRead": "2026-11-27",
+     "ballotpediaRead": "2026-11-28",
      "ballotpedia": "https://ballotpedia.org/Barbara_Dittrich",
      "website": "https://www.dittrich4wi.com/",
      "social": {
@@ -12346,7 +12342,7 @@
       "name": "Wikipedia: 2026 Wisconsin State Assembly election",
       "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_State_Assembly_election"
      },
-     "asOf": "2026-11-27",
+     "asOf": "2026-11-28",
      "ballot": 1
     }
    ]
@@ -14178,7 +14174,13 @@
  ],
  "news": [
   {
-   "at": "2026-11-27T16:45:00.000Z",
+   "at": "2026-11-28T14:00:00.000Z",
+   "title": "Petty Wisconsin Democrats",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQejM0RERpNFFSMTBWRlh1TW5iSE1BVUcta1VHTk4wSkpTSUhJTXZBUG4weHlzU1ZXZjMycW9LYzNZUzRwZFZwUDB2RVN5a2F1OHRFWUpCQXE1RmNxc1dDSGJ5cTY5OHBnNWlmdUhYQ0tFVkN5QUhvUldTZjRYWFhkemthVjNsSWlwbTFvNHNEdTUyM2dWcTQyMS1kOHJkQ0NVTTNhTHV5cw?oc=5",
+   "source": "Townhall"
+  },
+  {
+   "at": "2026-11-28T11:00:21.000Z",
    "title": "Wisconsin Midterm Elections 2026: Live Results",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16LXVQNkpxaU5MZkdHTU5YbS1jbm83VzlEUnI2TFVRSWFzdmZ0a2hmcV9vOW9sWFlYWDBucWlJYmhDbHFvTVlzVm9FUHhVNk1HSmNTTXJWOGZGTXhiWVNKMGxBanNqUFZEcl80QXNrVmZZWkk?oc=5",
    "source": "NBC News"
@@ -14190,61 +14192,16 @@
    "source": "Wisconsin State Journal"
   },
   {
-   "at": "2026-11-25T13:02:00.000Z",
-   "title": "Just how big is ‘Big Plastic’?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDMzdl93cFJRb2JtcDdXMk9BLVV1SlFSbW12OTROenRITzRoTVRqSUZKd3VjZHNfc1hPbkxPM1VYRF9yaE44ZEtzZ1p1RXFmZmJvVEVnei00X3Bodzg3VFhubDU0YVBIbnl6ZVYxWDZWdzdBMmMxcUczWVFVaXpGQjNxcDlhYUZuZzY0amwxd1drdXFGS0JUV3Vnb2hpUkFr?oc=5",
-   "source": "Plastics News",
-   "topic": "money"
-  },
-  {
-   "at": "2026-11-25T02:18:09.000Z",
-   "title": "Wisconsin Launches Shop Small Season Tour",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSzVjX1N2ZUsxUE5QVkFwY1FlbkpBVk1DOGs5LU90MjlucXBpaHZPVUtmdWthaFhiUlNscmFhVHJya3p6Vm1RZnpEWU1pOWZyQW1BTEl1c0pvWWh4RWdZRTRoR2dvajN5c2h0YTFGbWJjWFVCWE9OQ0RzS2NBOWJGVUowN3RyMXljakNobUlCZmgwNnc?oc=5",
-   "source": "Wisevoter",
-   "topic": "money"
-  },
-  {
-   "at": "2026-11-25T02:18:05.000Z",
-   "title": "Wisconsin Measles Deaths Rise to Three",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbVFoSXFHamdxMzYwQW5ETWlqUXQyWmF3OEpKanBMSUh2RXljOVh5aTFxdzVVbjVtTVpZRUtkN3VtSUtxM3FLQ3pGUFJRLUwyMlNUZG9odktrY290Zm50RzVVZFdxZFFmRDZqYVJobjM5ZlBKNVJ5SUpPZmNVMUdsalQtN2lRRWM?oc=5",
-   "source": "Wisevoter",
-   "topic": "money"
-  },
-  {
-   "at": "2026-11-24T19:00:00.000Z",
-   "title": "Democrats get distracted by dessert in Phil Hands' cartoon",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcU1mdVhVMV9Ydl92MUdzOEpNZXZfLVZ5ZllUOE8xVG1CUDBvNmlnWUtpVm84dlBReEdoZkR2MEphN1hNOTBzV3JuTGxJaUlXSElRRUE5QmItMEhHOUQxUHJTMmI5b1dXS2tBNXl0ejAySWJhWlhXVTVDUVNsTVdPOEFwWEV6U1hIdk1FLW9n?oc=5",
+   "at": "2026-11-27T11:00:00.000Z",
+   "title": "Democratic majorities should hold businesses accountable | Kelly Passo-Fasel",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM055RVkxc0NDUVZ5a1lHTGdIT01KYngzZGV4SnZ6M0NqajNrWEIzU0c4RWpfOG40VjRMWTMwcnIxQzBYSUUtMDVzLWxzSUZYQ0R1dzEzRS0ybGtUM3J1VTZKOFZQX3FiNEZaMkhsem1iSUtlaXkxNFh4dFlacTFTay1CZjBoTmxfUkxLSm1R?oc=5",
    "source": "Wisconsin State Journal"
   },
   {
-   "at": "2026-11-24T18:08:59.000Z",
-   "title": "Ballot language: How government jargon may have tripped up Wisconsin voters in midterm elections",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSjBXa1ppcThhVVpiMnJPbWRiYVI1TWV3MjBuYkVVRmJSTDhBUTZmam8tS3prb2w2cFB0OWRVY0dTV2Y1bVBqV3NLRkkxNnpxNlE1TkFsWFdoRUpiUm9MRlcxRERiQ2M4bFlBYmJqTmFpNmVsUnpRNGh2emVSaEtzQ21CMndSYXpXWXQtR3RHVDRHTGZtOG04YW05a3k3ZWwwcEt5S3g2bDFWajB6TVVvRWpLZlB2ZlRJUEpHY19vOS1QTVBrdm1BT1pzXzJSbU5ZckM0b0JnYl94UU9wV3dRRw?oc=5",
-   "source": "The Badger Herald"
-  },
-  {
-   "at": "2026-11-24T15:47:00.000Z",
-   "title": "Could Wisconsin's blue wave have overcome past gerrymandered maps?",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdVhXODZrTkFyOXhqbEhaN0RGenlkSU5iRUtfVlNtQVM3MXQ5VTZRa0JPc3VDZWVHVC1qV3A2RzRjZWxjV1pqZkpSSUNVMFlyNGZUMUR4NlJrRXJ3aURDN1Jrek83N09vOENVLW5NdVpoYVNDaHdBT2k2Smg2R2J6eVdEQU53bWlUdUFRRlhzbGthdkxGM05TQWRuWXpIZElIUVlZTG5GOGFxLUEtZnVkTC05MFVKN3U1TVFyck04OWtBWWhma3V2Qm9KSlQ2VTBVYlZaYTNQeGF3cUE?oc=5",
-   "source": "Milwaukee Journal Sentinel"
-  },
-  {
-   "at": "2026-11-24T09:50:56.000Z",
-   "title": "Analyses find old Assembly map would have protected Wisconsin Republicans from ‘blue tsunami’",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckY3czBBdlh6aHpKZUdndDFLQnplZXdvOFMzbkpjT3h2NGJ0d0NTUUtldmlTZXEzOWZBTTVuNWZxWVpjbTdmOVo2OTBqQldEbE5WMlVwMXIyS3RqMmxsTEk1OU93aHhiT2NpbGZaWXdpYUpaMjNrcjI5ZmR5ekhZSlpRUzhfR1JfQ01USVdLV3F3OWpMU3owU3M0NUQzelhabEMxSVloRE1UM1ROT0FQSElXVW9sZ2czemo2UVZvWlpfdG9mZW0wMmJGY1JOQQ?oc=5",
-   "source": "Wisconsin Examiner"
-  },
-  {
-   "at": "2026-11-24T09:06:22.000Z",
-   "title": "Commentary: This was a healthcare election — and the polling proves it",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVJob0pEdEJFcWdtNUNRdkVRRXNuNmpJLWIyOXpWS2NLdzlwV2FjVzd3c1R1RDF1VmJWSnVpeXYzTk1pYndzc29BTlRqRjh0cjg0Z2wyUHZqYmNiLXg4WnB0RW94Sll4OW11ZWhLZGp1aUdQSGQ1ZEx3Qm95bDliNkNfQ0RVN3gyUi13dWZVT0U0ckd3SEFpQmZtY01LUUE?oc=5",
-   "source": "Wisconsin Examiner"
-  },
-  {
-   "at": "2026-11-23T17:00:00.000Z",
-   "title": "Wisconsin students again face long lines to vote as officials grapple with campus wait times",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEI2ODhQaG5JN2lTM2hkYjFkN3U3VFduS2NVTy1mOE1ZYjRBN1ZnWk11V185bnJwQU5YRVdHT21hNWRMQUlwYnlLSEJsWUh4TExYMXN3QmhXalpLc0FEcjdWaEIzVHY0bk5ZTjNLZ1UxazU2d1JpeENXMmZxamVEazlZdnJNYl9GT1AzWDBRRklxQW9BYkxwWFl6WW9XTVNqMjJiYnF3a1BBS0MyRTdXZWFKeXV1MWx3ZWhHX21tZlZBNGlzanZya0tB?oc=5",
-   "source": "Wisconsin Watch"
+   "at": "2026-11-23T16:25:13.000Z",
+   "title": "Law Forward: New analysis: Not even a historic wave could have beaten Wisconsin's unconstitutional gerrymander",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLWhNMFFmWHYybzFQbjZNSzhycTBjcEh6bDNFdnBqTDU3RHdfd184RnVYdHI4OHdacm9rNEJoSS1VZF9PQlRabjlscVhkdk1JbDhLclBmZUpQM0UyRjRTR3dISFUzSzBZSEhvZ1JZTGotLUFZYmdOVFRBUEFGRTlNR3A5TVlTdWZReDFydC02dE5qbGU5RW1wWXlCZTI4VkVjZDV5OTRMM0J1a0RYVXVNaHpqMkVRRDB6V01hRFpyZmlQVHVYMGIyQnVyQ3pObC1rY1U3MlVCRmM?oc=5",
+   "source": "WisPolitics"
   },
   {
    "at": "2026-11-23T16:08:00.000Z",
@@ -14254,22 +14211,10 @@
    "topic": "money"
   },
   {
-   "at": "2026-11-23T11:41:54.000Z",
-   "title": "Analysis: Old Assembly map would have saved Wisconsin Republicans from blue wave",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS1loazR6bFpFSUU0akowcm8yZW9yVUh1elhVR1VnWmlSQThYWkdfZGl5WVpzbks4cnNHV2VrSHRCZEczTWoxV0thcGNlRlJ3MHdBQ1ZFS0tGdnNEcDhTcE5Qc3FXR0VTZ0wzUVJvSGI0SHpVTU4wN0l4czJmSjR4LThPQ1VSOTJXbTg4S0tGTEttQ2s?oc=5",
-   "source": "WPR"
-  },
-  {
    "at": "2026-11-23T08:00:00.000Z",
    "title": "State Legislatures | 2026 State Election Results",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeFR0TkJmT0h6dHNtWDlIVDhxcHV4c1QtdWNJa1dWVHBxUXd4blRpbm9KQ3h2N0xKNEZGU0o3Y0VJZ2Y0NERkYTRvZnJNQWV4RnE3UjQtLVloQ1lXMGZ2ZGt0aGVPSlRXWldRNnBCTXJfZE1VWThPbWJ2bEswSmltNThWM2t4c05mRXc?oc=5",
    "source": "MultiState"
-  },
-  {
-   "at": "2026-11-21T00:02:14.000Z",
-   "title": "How Wisconsin Voted in the 2026 Election by Race, Gender, Age and Education",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHlWWlpoSWxyQ1ltSmxPUndaSmJJeDdiZlB0cFl5RE5qUjBjZkI4MUhKcnZYZEFTZ2c0cEtVWC1UUG83U3EwcDlNZ0tpbElKY0R5LW94bmtUOTl2VU9GblhTTGlUUFZsSGtoWm9md3BXVlp5MkZIRmJGNk80VVB4N2tVX1k?oc=5",
-   "source": "The New York Times"
   },
   {
    "at": "2026-11-20T21:39:19.000Z",
@@ -14286,6 +14231,18 @@
    "topic": "money"
   },
   {
+   "at": "2026-11-20T08:00:00.000Z",
+   "title": "Wisconsin Governor Election Results",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONm1iZHA4R2d2aXFrWE9VUEhsdDlsT09Ha21ONTZ0R2YxMFdQWUNQa3E2dlNmcWhLRkUtY1F1dnNDM2RxbTB2Y21JZWFIRENHVWlUeWdjV2Y5ZjBuTWpPWHNvc3dCSk9jZ3U0VEFuSFdKUndkeWh4VXFvbHFod2RCMS1pUXFzdmVqQkFKMGpYSWs5dFNpcVE?oc=5",
+   "source": "The New York Times"
+  },
+  {
+   "at": "2026-11-20T08:00:00.000Z",
+   "title": "How Wisconsin Voted in the 2026 Election by Race, Gender, Age and Education",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHlWWlpoSWxyQ1ltSmxPUndaSmJJeDdiZlB0cFl5RE5qUjBjZkI4MUhKcnZYZEFTZ2c0cEtVWC1UUG83U3EwcDlNZ0tpbElKY0R5LW94bmtUOTl2VU9GblhTTGlUUFZsSGtoWm9md3BXVlp5MkZIRmJGNk80VVB4N2tVX1k?oc=5",
+   "source": "The New York Times"
+  },
+  {
    "at": "2026-11-19T08:00:00.000Z",
    "title": "Wisconsin Governor Election 2026 Live Results: David Crowley Wins",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iXzZhU3VFc2JNb1NaSFFBdUtyZUduM2pLc3I5cHo2bFNGY0cyb2NFaTdBZU9NZXlZMkNyazRvX2MwNW5TRlhDcTZRYy1BN0UyYTJ0OXlSVVdLTUJkYkdqR1BVZ05xVHBOWENBN2NBdEV4N0JiejE0dmhiaE1tMVk?oc=5",
@@ -14298,12 +14255,6 @@
    "source": "The New York Times"
   },
   {
-   "at": "2026-11-17T08:00:00.000Z",
-   "title": "Wisconsin Election Results Set Stage for Significant Changes at the Capitol",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWlfbzdrQWRYdGMwSTUzQm5qVmJRNGZSUkpyUV9BeWRLRkZZTzZGNHZadFVHckpWWmNJYVp2azNnRVY5V1p3RzRPZ01rWmpFaDNNV3lqbWdaclVEdnRBNTRCNnZYMjFFQW15OU5UdUxXMUxXemp6WjlaRDRVVnl6VERqd05yMmw4TE9QSGVQRVpyZ0VDM1hRRDVNRHg1a0REcHZQN1NMVEhuTW8?oc=5",
-   "source": "NFIB"
-  },
-  {
    "at": "2026-11-12T21:54:46.000Z",
    "title": "Money Talks: The 2026 Elections & What's Next",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFE0R0pMZ1pLT1VTTWZ5MnBiVUlfS2U5M3YwMlZIdVI4X001Z2RwY085SktVbXVxUlhhT0FvWlF1eFk3SGl0UHNKdGlLS0s3TWtDQXNmeVhDMnR5V2E2S3hMTzkzbGhUdDRZWlppTkpLNllVbTVaQUtXd1pJaUhCWi1aQzh6Y0EtNWFLQ2pORlV3cDJ2YVlXNnZ6ejI4elBhcG82OXBJejJ5aWNZYXZlN0tB?oc=5",
@@ -14312,9 +14263,10 @@
   },
   {
    "at": "2026-11-12T08:00:00.000Z",
-   "title": "2026 Wisconsin Midterm Election Results",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4OHJrUkdqV2tySFVjYjVMRDBZNGVOOEtubml2M1NtZEVva2RnRWFheEhhSV9jUUlKUGcxUE85eUljOFZBak83WHFxWkZuMTgtcjBWdVpqOTlUbHRpVTBFMGR6Z1RJYVlHQ01CMnBn?oc=5",
-   "source": "AP News"
+   "title": "About those David Crowley mailers",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0ZDQVBrZHh6UnZ3ZjdqMjRjMm94TG5mYUZ4SmY5TjJ5aWJ6SVpicjB6RlFGVmJOUnlZMjNHZjVYd1NKWXVSLXVkVFVubWN4RXpOMjluRzYxei1ZeV9Oclo0RkVvVUYwNXRNakZJRTRmcmZEb29FNDdkQWdkSkhPN0VQTDA?oc=5",
+   "source": "The Badger Herald",
+   "topic": "money"
   },
   {
    "at": "2026-11-12T08:00:00.000Z",
@@ -14324,27 +14276,28 @@
   },
   {
    "at": "2026-11-12T08:00:00.000Z",
-   "title": "2026 State Supreme Court Elections: Ohio, Texas & Wisconsin",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHg4NjdWNEIxQ3NOYkJ2OUltT2NxR2RWZGJsd1FRRkdPallvbl84REthYTRNUVc4Zm1QUk9jR0JrajJHSnNFUzVqTzYtOGVZVV9iaF9ObjA5THh4dUJXYlRRbEthcHpjcVN0WlNBeUh3NEV5eWJTTDhydGdWenZpVVRxNlpuOVNMeTlVUXRpSUFKblVrSlZjY1dLUEJKenhSa3gyX1Nn?oc=5",
-   "source": "MultiState"
-  },
-  {
-   "at": "2026-11-12T08:00:00.000Z",
-   "title": "Elections recap: Wisconsin Democrats win big, make history in midterm elections",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzd3aWYyaF8tRVZiNTZUZFhoN2d5RW5tVElYUlRBekFqaDloZnQzM1Y5YzFTcXBDeWdlUFVsNFdfTmliZE9IMk5La3VQTEFLZlpSNkhDRmtxZUQtU2phX3pObURFbVVQRzZkZ001b0twNVdJcHB3MElxVlJ5Q1ozQnMxLW9sMkZkTDFYZEQzOTZfeVYxQkw1ZjhDRzlPemExSFcxR2ZlMm52M2ZmbzhodFR6LUR2Wnl1VkFaR3BVM20?oc=5",
-   "source": "The Daily Cardinal"
-  },
-  {
-   "at": "2026-11-12T08:00:00.000Z",
    "title": "2027 Legislative Leadership Changes by State",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5PUVhGV3NaNl9oQlNYdUdEbWN3c0VJV3VDZkp1bVBRT3luOHZMRWwxdzNub2o1YXRQWEhubDM1X0h4RjFZN1Z0RU5FblFFTW5fQUZIUV91MW9pUGo2NG1MNlppWVJnZUpwbTdrbDR4X0ZFdFNScGJMMm5sVQ?oc=5",
    "source": "MultiState"
   },
   {
-   "at": "2026-11-09T08:00:00.000Z",
-   "title": "How Wisconsin Democrats want to transform election law after flipping the Legislature",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmFiRDJOVFViQTFaREp0c2x0XzJyclN5dXpySXdmMUVMUGsxb2c0QjBXRzZXdWRzWTcxZlZ5b0wyRHhMV0loLXBvYWlKY3U3aUx6LW5wemxxTko1QTlBb2Q1RGNlOTFDM0MyZm9UaS12cURKZVRReW00NHIzYlphV3F6d0RoR21LQ3NVRV9oR3E0VUFtS1RobXBEdnpoOXBaRUZlc1IyMDAwS0xRRnY1Z2dpSQ?oc=5",
-   "source": "Wisconsin Watch"
+   "at": "2026-11-11T08:00:00.000Z",
+   "title": "Who's behind Wisconsin's political ads? Following the money beyond the disclaimer",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2FXR3BGSkFHNGtsMU9XOUNFQUdKN00xckNNZ1JTX25NblNxVXFCSzBkbTRWeWJDdnNsLVZrTUhsZnR3YUF5OHUwYS0waDVfMlI5OXNWNXBvanNLT0FXUm05bE5ZVkk4QXp2ODZuM1FHbXJtYndxTHBpN3RPcVZka2h3SkNFa0RlQTVvamt5elpmTkNSMGhQaXJhN25vQl9QOVVOcVlHR2V2dk1aMmstNDM5akhCYjA?oc=5",
+   "source": "Civic Media",
+   "topic": "money"
+  },
+  {
+   "at": "2026-11-10T08:00:00.000Z",
+   "title": "2026 Wisconsin Election: Live Results & Maps",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWFVTb3hQV3I1MjNNSzZXZko2YXp0YVpDZVZzREZCejlSdEY1Q1A0T2liSmc4SllLWVBldzNEQW1pbm5OcFpyYjQ2aTk3cU4zTTdFYWZUWVh1OEFUbW1OczZBY0NQLXREalo2bQ?oc=5",
+   "source": "Milwaukee Journal Sentinel"
+  },
+  {
+   "at": "2026-11-10T08:00:00.000Z",
+   "title": "Democrats have gained control in more states. That could change the way the US elects its president",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kVzNhek0taGl6OHdPVFNZUFI3cVJ2aDJyNC1LSk5yRnNGTFBsbXNCTTJ3NU5IZmJkN1Q1YUYzMUVFMFlGZkpZRlNfQ1VpVVMyTkEyd1BOQ1BFeFNpOW9wY1U4dlh1LUJza0JCbjFnNA?oc=5",
+   "source": "WUWM"
   },
   {
    "at": "2026-11-09T08:00:00.000Z",
@@ -14353,34 +14306,23 @@
    "source": "Royal Purple News"
   },
   {
-   "at": "2026-11-08T08:00:00.000Z",
-   "title": "Democrats gained a majority in the general election for Wisconsin State Assembly on Nov. 3",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkhDTzZkdzV5OVd1RlgyclA0RXJPZFpwNG8wcWpVdlZIT0l6Ml9CN2JvcEZhTXNGRkdUTTd3M3BzODJqS0ZSOVE3MnVvSm5lR0hrR01LbHhmODV5NVlmM0Zxakw0cG51aE1hal90YnhVRm1UZjNDYl9GbWUxdm1HalpEbUNiSG9ocmxJRks5WVJ6QmotN0lrUGRQUHprSDJLS0dZd3VEUW4xZk42eU1nMmtYOUtOckhOU2h2NnptTU92RnpGaHA1LWtR?oc=5",
-   "source": "Ballotpedia News"
-  },
-  {
-   "at": "2026-11-08T08:00:00.000Z",
-   "title": "Democrats gained a majority in the general elections for the Wisconsin State Senate on Nov. 3",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOWNUcktUalMwVHVreDFHaHppV2oxOTdzZzQ4bVB0bzRDR1h4MHVZejlwb1hOalh6Y2l4UFBZUm05ejhOVXotdUdyb2hoX3dWdHBOaEduQ1VFdWFuTzBtQlFtd0hnUzBxQVdXM2FTcjBiYWwzczJnYlNseU1wa3ZhY1k1azRfTU9pV2Jndi1kUmJhSHJxZzNXV3BCRVI4Ry1ESWRfRWwzREpVVENqVkdOWEJJaWNxZUFCejM1VVZlV1ZwYjNvSWFFRVVUNE9aUQ?oc=5",
-   "source": "Ballotpedia News"
-  },
-  {
    "at": "2026-11-07T14:32:46.000Z",
    "title": "Crowley elected governor",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakNzVDMwdzVucDRNYWprR0FteFZlMEFRbzdIOHNaaFBQd2VuMENpQnNGOTMyZjBjTkh6QkVwclNCVnJKUWVHZ21MRHdXWjNISkNTS010dzBEMEthcHlteW5zN3JUTnZPOTdGQXFhdE5DVWlqQUkzR3d6aEVlckEzMTFmS0ZzZ2J1dElNQmZRWURjV0hxYUtqWkkxLWhuREhFSGxiUWRsY0VPZG1pSVpObVFfY09wdFE?oc=5",
    "source": "Greater Milwaukee Today"
   },
   {
-   "at": "2026-11-07T08:00:00.000Z",
-   "title": "Election Day errors add to Milwaukee’s history of messy elections",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGJoNExyYTh0OUZPY2QyekdsU0JDeDNmUS1GRjdyWlBWejB3TXFLdHVoUnd6T2Q5SjNPY01DMmNRTzB6Nk1ucEYyRzZ6Z1RyQk9HMkdnY0c5clMwT3dOUUQ4ZTJKNUt6RXhpU1hYdUc4Mk5WSlgzano2V1E3aFdOYy16X2xGc0Z2Um5WT25TOE5peF93ZUpCeFRYRy04MVRJWjNaMHhrV0VOOXhVT2NTVDM0LVp2dGN1MzM5NkhscVZ6UE1H?oc=5",
-   "source": "Wisconsin Watch"
-  },
-  {
    "at": "2026-11-06T08:00:00.000Z",
    "title": "The 2026 Democratic wave sent a message, and shook up power",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LUk5OQWRWRVZaZ1hNRDgxTkwwWXR5T1QtNWtmTGN4aTN6QmpIZWtFSGRzanFHTklCNl9vakNmdS1sOHA1VXdPLXV3eFZrZjVlbGhfWGlkU1lmR3ZGYThtZC1iVW9TZDJCVVR6c0kzRE9nZw?oc=5",
    "source": "WPR",
+   "topic": "money"
+  },
+  {
+   "at": "2026-11-06T08:00:00.000Z",
+   "title": "Wisconsin’s election was held without a hitch, but Dems have plans for reform",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWJSbG5GR2V4SWNSWEk3ZWN4aGY0Vlp2N3h0b0tlWS1FU2pES0hUNmxfRE4zMEpWRmpZSjJyR2ZsbTgtb1JFaWFnVUdIeU0xb1ZTUU5lTHd3N1IwRXBQcGF6NUJXVkVhaFdSRy1lMHBjWTBLUXNrSFR5eFdpNzRVMXZCSUdSSnFFdFpwY2hKS0Q4LVBxWHFwTFM5ZTlqZGV4a1NUSDBnVVlDZURMUEg4ZHozcEVvXzF3?oc=5",
+   "source": "Wisconsin Examiner",
    "topic": "money"
   },
   {
@@ -14397,18 +14339,6 @@
   },
   {
    "at": "2026-11-06T08:00:00.000Z",
-   "title": "DataWatch: How Wisconsin’s political landscape changed this election",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa19KSkJGVE1QU2ZnMG54MjZnN1NvRzVuWG5fOUEtQV9JWXlFejBxYXZISXp5VkZSMFJ0NnBkNV9JN2M3NXZBbXh1WGtSMGIxQlpSVTRJQTNtNXJpTENGdU84Y0R4X1RxU3RyZXB0WlJkc2h4ZGgzX1p1azdYY3dJMXR0T29IeEdEVTM0MTduZjItUFVoejlWcURvd3RweWFxMTNmbjZzTFBoNFExM0lQemtMbw?oc=5",
-   "source": "Wisconsin Watch"
-  },
-  {
-   "at": "2026-11-06T08:00:00.000Z",
-   "title": "Wisconsin’s election was held without a hitch, but Dems have plans for reform",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWJSbG5GR2V4SWNSWEk3ZWN4aGY0Vlp2N3h0b0tlWS1FU2pES0hUNmxfRE4zMEpWRmpZSjJyR2ZsbTgtb1JFaWFnVUdIeU0xb1ZTUU5lTHd3N1IwRXBQcGF6NUJXVkVhaFdSRy1lMHBjWTBLUXNrSFR5eFdpNzRVMXZCSUdSSnFFdFpwY2hKS0Q4LVBxWHFwTFM5ZTlqZGV4a1NUSDBnVVlDZURMUEg4ZHozcEVvXzF3?oc=5",
-   "source": "Wisconsin Examiner"
-  },
-  {
-   "at": "2026-11-06T08:00:00.000Z",
    "title": "2-1 count on constitutional referendums",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PQWJ0NkNEaWRyVUFYMzh5SGhCMUNmUzBRanlBQ3BvMVZPc21ZVUhlUnEtd0lPa1RQNHotTWd2Z3lIZWlfUU9xR0dBYTg2QkxFdzcxZzJIejJUNm16SUhCU1JnZEFRUHkwbjJFeHFvTWpKbEdtWEwtN3NB?oc=5",
    "source": "Isthmus | Madison, Wisconsin"
@@ -14420,18 +14350,6 @@
    "source": "Ballotpedia News"
   },
   {
-   "at": "2026-11-06T08:00:00.000Z",
-   "title": "Democratic leaders share priorities for next state Legislature under trifecta control",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjhwQXhGXzdlZDA1ZmJoMjhmNjc1OUVEanJ3V09hT3hSOElZV3hxM0ZOZ3dSd0JWMEdYdmFzV2NVSFBDUlJQdVdXU28ycUdwMENRa1NGUWp4T1g1aXhsZTc5YlhVcUhEMnBVOVRNcW5reXIyemFWU2xPVlZwV0J2eFhDOUtjSG1TWjhfYVI2b1NHd2hLd3hR?oc=5",
-   "source": "WPR"
-  },
-  {
-   "at": "2026-11-05T15:50:33.000Z",
-   "title": "Amy Zimmerman wins Assembly District 13 seat",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXFkeFBIajkzOUpJZ3Y2NXh5V2JpcHF1dmJHN1dwM21KSHhndnpLYkJaS2ZqUzNoaThMS2Yza0RIMkJkVDhuOFFpVVNfYzl1Z3BNcHZWNFNLVExGSGNaMmlMQU9TalFmWV9Tc0FyTVlmSnl1QWlpSWQ3UXJ3ZU5wNHNIQUFONHhIeW95NU83ZUhQT1pXUFZBUXNCZER5aXNaSW5aRGZMSlBtZUNFc191cHlnVUpRMTFmVjhKdVpkUGRPUQ?oc=5",
-   "source": "Greater Milwaukee Today"
-  },
-  {
    "at": "2026-11-05T08:00:00.000Z",
    "title": "The price of democracy: Elon Musk and his dangerous campaign donations",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd3VrR2lNQW1SbDZjYjdrbGZBeHpWbW5GcVJTSkp5M3RYNjZSRGtDTElnYmZWa1FLSUd6dk5RYm5UNzZwY2JrZE5Uaml1WmY3WUx3bHRmYW1HR040MVNmb0trYzlXaUpUbEF4ajVwT2ZvRFhvUlJmWE9Yek5FMk5ydGgyWTVEV1JPMGJtNC1rVVlKY3J1ckw1Ni1xc3hkUFJiWG9UZWM0SXRWbjlLNWttSkV2WlpZUQ?oc=5",
@@ -14439,22 +14357,24 @@
    "topic": "money"
   },
   {
-   "at": "2026-11-05T08:00:00.000Z",
-   "title": "As Milwaukee struggles to run a smooth election, experts wonder how many errors are too many",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX1B2SWk3Qzg2MHdZUFhHUGNuYmZ0dFdlYTJSN1RZZ2ZOM1FkLWdGc1FsN3RJa2plSHRIWnNwUGJOZlh0cUpVWlQwQXBmNTllWGhlM2lEak5Pc0phV3hESlViWUFFN0ZaeEEwQW1UTVM5aUVRWlg0RDg5aUZmbjkyNVBUNVpEOVNrZEd6aGFzSWt3Nl8tSnc?oc=5",
-   "source": "Votebeat"
+   "at": "2026-11-04T20:24:55.000Z",
+   "title": "Josh Kaul wins reelection as Wisconsin attorney general over Eric Toney",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOYmU5SFZxTWpkdjI4ODdNM3BZUUFYOVBONHVaRkFQWGU5VUlKN2ZZeEhhSFI0Und3dUFSVUpmandPR2JXVWNWRHNNVjhZOV9Eb2FpcW5YVExvbHdmU1lQQTNRb1E4QjRSLVEtMEJnRk9aeUpkQkdZcExsWG81akdRbHV6X1RtM1JhLUgxb01jVFdYSExET2FzMGNIQkE2U2FoM2xtMklYbXJKV2xRVVV1MDJTZWJoa3gzUTI5bkJlNUhsRVg4Z2Zva3Rlc2ZMMkhBdnUtdXJaODZaM2Mwd0w0dVJrd2N5Sk5ZcWszSA?oc=5",
+   "source": "WKOW"
   },
   {
-   "at": "2026-11-05T08:00:00.000Z",
-   "title": "Commentary: Wisconsin’s blue wave and the post-Trump era",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTZudmQ4eV82ckNBUnBBSl8yRUM0U2FQeTJZSEpVaUNSeG1IZ1M4NWpUc19zVnRScXVSVFExcXpWTTB3aUVyZDMxVVdCSThfQi1sMG1fQlFTUkhfWXNEaHBxRXFtR2RWeDZlVFFSVlZwX1NHSDNvS0o3T2N6LVhsSG16a1dhVDlsZVBnZi1R?oc=5",
-   "source": "Wisconsin Examiner"
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Democrat Rebecca Cooke defeats GOP Rep. Derrick Van Orden in key congressional race",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXlzUldwVDhUWmtMbHc4N2ZiZFJ0ZDNZSG90djBYMGh0bEtFOFZUQ1ZxM0dGUVJ2U1JaNG1jNmZUTWpUdEhjRmlMZEJSb25tOUNWbkcyZzRnWThpcWlaRmhlNnc4VDdKQkhhbmJXMllEZjdJRHlkaFVBYndYMVYzMUdZTmhONGE2YnVlUWhtSGc2QjVDNGkwYlBvdw?oc=5",
+   "source": "WPR",
+   "topic": "money"
   },
   {
-   "at": "2026-11-05T08:00:00.000Z",
-   "title": "Victorious Wisconsin Democrats lay out their plans",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMFdvRFI3R1ZMZ042Yl92c0IyRi1FM3lkM1ZFN0JabVNjdjBDYWdpdXFwVnNITF80OHlQUkV2T19SZXpHRGx3TFFfTGZnWUt4blBMMmVjSlNEWl92UzQ5a3J2MlNDX0ZyYTg1U2ttZ1EyUzlNdjcyb3pmcmRoMkVPMnZEOFBJVW1uSTBYM19LSUJuN3NvYWtn?oc=5",
-   "source": "Wisconsin Examiner"
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "How school referendums fared in these southeast Wisconsin communities",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41SXZOaUttQlN1Qi1BcnpPT3VGdGhWYl9aazZMTUpwLS02SEx5TUZhZ2k4QlhYQlU4VmRVZVhfa2tyVnpZSTBGdkxCMzhFQTJ2ODI5VDNXZ2dSSEluVEV0XzVaNGpJX0twSzlXMnpfcnNOc2txalp0cTh2cV9PQQ?oc=5",
+   "source": "FOX6 News Milwaukee",
+   "topic": "money"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
@@ -14476,12 +14396,6 @@
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Democrats flip Wisconsin Legislature, setting up single-party control",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBIS1lkY2N1cHhNZ3FZSWJvQ2RkUmdNcFhmczkwaVhQTm5CTDhOMy05X216WnVIaW1CT2p1MmN4Y0lpazgyUHJrV3VxTHljWjQwb3Nfa24tMVNhWXFCUFJGTTNEbkg0OUhsSzdES1ZOdU1CU0hpMkFXal8waUo?oc=5",
-   "source": "WPR"
-  },
-  {
-   "at": "2026-11-04T08:00:00.000Z",
    "title": "Four things we learned from Tuesday’s Democratic tsunami in Wisconsin",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTQ2RHNjNlViaEprRjJsYzFnZ1RxYkV5LXVSOVB5eWo2a0RWUDRodERDMnRFejllcGM0SU5PUGhoREdCaWFUZjZDbDctdnlFN3JsWE9uS0JOaEN2YTZzaXJGa2VnQk8wRXZJZWpkQXdtclFDTlNhbXdhY055WmpNUXU2dUo3YzY0S01sd2ZfM0xidkdhWHpzN1NrM2E5YTV1NTdIdVM1M0pzbkU?oc=5",
    "source": "Wisconsin Watch"
@@ -14494,39 +14408,93 @@
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Josh Kaul wins third term as Wisconsin attorney general",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbEhzRUNVbmVSZV8zcUE0WUM3dzlfLUZjQnFrQUZyRjduSERBeHljMktpYW11NTRvQTlRd0JQb2wtNXI5TlZOOXU5c3g0S19iZTV2WVo0TFNBZXNCNVdiVmNzZ1VPSURnY1A2Tk10a05oRm5fNTA0anJ0MkhWUW9hQUNPb1BKalVWeGFiSFZB?oc=5",
-   "source": "WPR"
+   "title": "Democrat David Crowley defeats Trump loyalist to become Wisconsin’s first Black governor",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGFOYWFENFVtbThMMmQ4a0ZVS3gxMFI4QUNEY0pWcG1pUlZDb1g4d3ExN04tUUhieEl2T0JsNmZvYk44T3drelVEbERDX0pHNXYybTJJLWJmMWJ4N1VNcEZNUlFhc0ZZM05WQnFzYjZRbDl4eEx1aTRocTJBd1Z3SnFiUDhLT2xBbEFBX1VzNFBYSnZtNmVzdjR3?oc=5",
+   "source": "AP News"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Wisconsin’s House delegation now evenly split after Democrats flip 2 seats",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZDhld2hGMXNsMDRQdXA4RDFOUDA0N19TenRzcFBsUGJ1VnBXcG1yQzlnbVpyalZxUDV6VU9GMzBzTWFsOVZtck9xeWFjZzNMN0FadnBLUlEwanJibzk4c3QzWFNtSWdPNFlFelZON0wwa2pWZ1BEZnhYT1N3NG1KQjRCZEV5UQ?oc=5",
-   "source": "WPR"
+   "title": "Crowley beats Tiffany to become first Black governor in Wisconsin history",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVJUUk1MMjdnTkhIdGdBOF81QTQ3U21oQm0yekpzR1FUa1NnemRTejMtSkFJYlN3OW82M1VKV1FXc3E1cmN5eGRoYnE5Sk5ZeHpYdTdDcVljZ0NVeE9JSWFnMVQ4NFVhUkhGSVFJVVNFQk50R2dlVFpUdGJDVkJ0anpuc25GTWs4bFdpVzcwT3dBZXR6TnBTampyV25IWUowTjRWV3pIbWo2MGc?oc=5",
+   "source": "WisPolitics"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Live Wisconsin election results: David Crowley defeats Trump ally Tom Tiffany in Wisconsin governor's race, ABC News projects",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSVc4b3VzZjJtX21aN1pzd2JhTndsZEhQSkxHRjl1T05XWG9ZUXJ0ejV0dE1sYVAwQmR5WmttM1FZS3FrRGlmY3pTOWZZMHdKZDU3dkRJMkJMa2hKamE5cnRqc2xNYThFYUdPLXR3bnczMjRQeGRUMUlmNWY3ckhOR2FrY1NuVTYwUXd2QlZxNEtsZFRlM255UERhTlZrbGhkZWVYblc4X1FBcTNZRVQwUWlwSEZySE0tdXdlMGxINl84X212QktwNlBHY21HRVNRUHhJU2RlZ3RHUVo2bk1KZtIB5gFBVV95cUxPY3lBUjlwenVRRGFHcXhFaTlkVy1wZ28zWjRXdkh1QjR1U2tPcmVtQ1p3cEpSXzgxU0VUWUItMDNoSGt6ZGVsdUEtbmJCS0VVaXl4MUFXZ1FpVnFBckJSQm5NdUJadVJPcFJLVkhCWjlpUE9Lb0dmQVh3bUc1T2Y3bUZCUVR0ZmRpSllvcW9UUDkweWtRYXdYTXNiRXVIZW8tcFczSmZTTWwyVmRKRTg5cTlObVZ6YW5UU2pJTTIzWngtYnZPR0NKZFQxZkJhOEZ2cTNaaS1tLTBDV3I2YnRIMmdGOVlSUQ?oc=5",
-   "source": "ABC7 Chicago"
+   "title": "Who won Wisconsin's governor race? See race results here",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMll0UThNN25tWWZoNmltbjZfSVppQm40YXdwQURsMmk0WU5fQ01qV1NhS3NweklDa1hWWUFfNXZkMmlGV0Q3ZzlEdFdKOGpLUUktSm1VUk4wYjBQWl8wbi0zbWJkY0RxVFZoSXVUNF9GWjNLM0ZfTnJEUU1EcHZYTENlMFI0QQ?oc=5",
+   "source": "FOX6 News Milwaukee"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Maps: How did your county vote? See Wisconsin election results",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jV21UTjNvV095X0pRdmF1WHlZUmV1Yl9oX2k0cnVKNmZSOXlmaEl1NFc0RENaejFrQ29obGs2RGNpdm1ZNDFJdzl6bG9jbk4xZkx4MFU5ZldCc3FDbmRUT2FJQmlHOVgyVm5nMTljN0xTYUV3S2d4NnFIcGl0QQ?oc=5",
-   "source": "FOX 9 Minneapolis-St. Paul"
+   "title": "Milwaukee County Executive David Crowley wins Wisconsin governor's race over Rep. Tom Tiffany",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQN3RaV0R6dVV6Y1ZxZS12YVNSaGRaRjRibFVyZktTY2ZkWUtvUW1uWjhSMnAzVUJaaFZvdE9uN0Y3T240eUowYWo4eXAyMF91UHItbXFvUFRNVTQ1NngwWnpsVHc0aEt3NGhGUS1IbTlINjM0TzFzZjM2dDhWRDcwTzhfa0JtRWs1MXh4WlZTV21WT1pyY2JjZUdESVFhU1Q3UFZkb2xIQnRPSTV3OUJqX0lUTS1VRERld1F4M2llaUlYdG9mSzFxY19zRjhhYmhXb1dQMmVkUWk1aXJsR1Fsa1lxX1NWeTZPZC0xb01sLXp3SnhXNmlzbDA5blBFQlFMVWFwVFAtUzF1aVpiU2c?oc=5",
+   "source": "WKOW"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Democrat Mitchell Berman defeats US Rep. Bryan Steil to flip Wisconsin's 1st Congressional District",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlNOejR6ZEY4TWgtX3NkNXRFQmVZNVlQemVBbExFaU9ydmFNbnRSdEdpckNRMW92YXo4UUR2cG9XaWRMN04zZU9IdnZzblM5eFRwUGRyUmNmVkRwSzBUeTNPV29KcFJGaEloa1RVNjV2VzVmNnZETDdjU1hXN1pNeHIyUTE3dXdlblg0dGF3?oc=5",
-   "source": "WPR"
+   "title": "David Crowley is projected to make history as the first Black governor of Wisconsin",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMXJnZnpCTTNOQzNaQU42ZnRtcWdRQkdmeVVRaUhOVUFIWDBubkw1dmJMMmRZbDVOUjdaUXo2aC0xXzhYWmltZElENFh1Y24tR1B6YXR5UmhDZ1JpSF9lSjNYSVZBUE5hRWhBMlRnWDlDaTE1QnA5MWlaWHpZQlJIcmRTVEpUNkhiNWwyRHZWcDVRTVpoX2ZB?oc=5",
+   "source": "WISN"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Beyond the governor’s race: Wisconsin election results",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOWtIMkEtQ1hQMTZPMlRkZzlnNTRTLThmOGkwYlhzUkZjbXhCeFd0OHpEaGVUWWZHQ3QtaTllRHpqNDFfdHgweklneVM0ZnNaQVhnN3JPLVBaR0JFRW5BMmtlYzJERk9yLW95Q0VXU3EzN1VaZ2plXzNvQXlQSVphTXZQQWxiVUMwMS1vOEJKMmM2Y0NtNm1oUzA4dHNXMUMtT0VDSEJ3?oc=5",
-   "source": "The Badger Herald"
+   "title": "Tiffany takes responsibility for loss to Crowley in race for Wisconsin governor",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1JyanZUelhrU0xZckltQ2FMM1dydEUwWmRjeFVSTHJvYjJmYm45c0RFakdtUzBzZG5WUEI3VzVZQi1KTTROUHQ0N2czdWxWSGZaUDNMZUxBbklwRnJJMTdteHp1c0l1QWlHYms3NTR5RVdtal9oSnpWRFZHZ18wdE8yeDg5UXVkR1hYNkVybWhoMHBtR0hYRmxoZExSMjEwbm9IMXNVN01QQmhtcGFWQWdOM1RWSkRJ?oc=5",
+   "source": "WLUK"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin Democrats win governor’s race and majorities in state Legislature",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa3NNdmZLVlJOTWMtcGc1TndHRjhyeWhpWFhaUzdlMHZYNUNlT09rWUM3WVNvUWlmamJjckkybktNVTk4czdNa2dxSnl6UTJ4cTFVY0Y5VEF2eXJhTFZyUUZESzFKRjd0dFRRMzFtN0JRdjlKZ1gyb29selV6RFBoUFZpbktTd2RONE92eEJSc2E2b3h6blZDbEtBUFBlNDR6ZjczV0o4RG5aSUNmQUh3alljcDBlWmta?oc=5",
+   "source": "The Wisconsin Independent"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin election results by county in governor race",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSGZJQnpIdGJrZzZmLTd4bHhoMjlyNm5QZXdHWVVBeGRXSUM5Tmg5SVBXRDdVT1k4YnZmS1dNRHhzX1UyQm5wMTI5b3BtZTFKTkpOYkd4WWtQUGVKTllxRWVNQ2pLeFZ1MnJHZGp0YXA2WVpjRE41WWVyR281RkFKeF9YWi02UVR1X0pSWEU1R3RRMUtwMkwwYWhwT1g1dFM3cTdRUVVhU2hsc2ZtV0xjcXpyQmttbGpqWERtczVIeXppbGJIQnViSWNmd2U1SVB4TU9scng3N055Y25Ib3RVcw?oc=5",
+   "source": "Milwaukee Journal Sentinel"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Democrat Crowley wins Wisconsin governor's race on renewables-friendly platform",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZHE4R0dyZ3d3YjY1dUVDUG5pMEJVNHIzU2xmdTdxMFU0NFVEZW1tOGVXNEowR3dDQ3N4TUYza1k5Sk1MSlJORFJhWTRpQlphempyNVExT1VyNGtRSGEwaGFMZ3pyOVVQVDhQTmpEZmVkdE1TbDh3Umgwb0FwdDFFTkRPYW1OMVpFVWtybUdfRFY4WVdwZlJ6OVNlVjBaNjhtZG9Za29ORUh5TTFjQmVNeVRWNktVR3NDMjRzZEhna0tMZmh6SWhQT1BVVG13a19tOVFpTmlLV3A3dVo3dF9NUXlLRDFsZVVzUkloVy1LTXdqd3M?oc=5",
+   "source": "S&P Global"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "David Crowley wins, will become Wisconsin's first Black governor",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHpFNHdEcmN5N19SQTk4VEZBUWlkSGJLUUFlM2dTMUxoeEFsQXo3bG1EdjVOT2U1RTFNeE9kaG94UTBrdzUyVHlPdXdfZ2t3ZXRhaTlPWU9SakQzRzJwajFvNjB3Sl9jOGpPcm40NmRLcjJYUE05U1ZqQVFkSWx6RXN6eTZidGpKSl9ManBNdjd2N1BuQUcyMHhNWW9mSzAySFp4M1JYSXFqSVhON1BCM3RJN2NWSjFnSTdzZ1RBdVJ0MWtQV0NLWFo5MGR2MnhlTUd1X2FzZW5kTHUwSUNlczdn?oc=5",
+   "source": "The Capital Times"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Crowley lays out plans for Wisconsin as governor",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWcwZ1lIbzhudnhreHJ6WWR2bEgyc2JjZEJYYm5RZDFjWmNrbG9jelVONjdEMEZOS0VMX285M3VJRzdxMTVoOXY2dUdaRmxieEM2NEZnSUF4c1ZxT2xucmQ0VktyZjJrMmIyUGowcm1nQWFZSWVlZ2Y5clhoSHdoSlRKR2g2Mld6SlR4NXdYb0F2SlRLdzUyam1IWk9kSG93Rko5UTYyS1pXWE43LWVFREZVejlHUGNK?oc=5",
+   "source": "WLUK"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Milwaukee's David Crowley to become first Black governor of Wisconsin after defeating Trump loyalist",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR0lEclJXNWY1dTZpQV9JeUhISW13cWsxX25OY3lxNGdOaUgwcTBMS1daejN0aF8yUHIyNW9XdVJ3TGUzZnc0QjZHM21qb2ZNVTNvVDJGZ0JoZERBQjJUb3lVaUdrNVEtU3gzU3JfbktfVUFaZXhLQmlRaXJsa1RYam1vUnY1bzhncmxwb2pMYWJfV3NNWTZCMGtYVWpYeEpIYnYyMHhtZm05T1A5RE5HamwxMHl3TXN3OHJEME1Id1MyM1RaODN1V2kzczJyakk?oc=5",
+   "source": "Milwaukee Independent"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Crowley defeats Tiffany in governor’s race",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NYnFrVmpva0tDNWkzUHk3Tjc2ck15RkFZeG4zWVRraU9mLUdhY1l1aHJFVGhYLUxwYWktNjIzQ00wSXlLUm5RQUQ3LVJkZ1E1RmMyTXFGTUNoX1RBX3hGMFMydFJEVVphRmkzQUVHRWx3dw?oc=5",
+   "source": "In Business Madison"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin election: Governor-elect David Crowley outlines priorities",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV29yT3JxbG50YTN0TWFBdDZqQmdhODNEU0NQY194MGw4Q2l5MHE3VHZESVJCREZsRjh2Q1lfQ1VYSkNkaHVhU3FWejZVVm1ldUpMR2Z4MUotMXJXNUNSbkdQcHlZTW56eWZxcS1lVHZYaERyNXhNZWlLQXY5Z292bDFQMEs2bHQwelJoQlliMmlIamRqVlJYbUFVdmY?oc=5",
+   "source": "FOX6 News Milwaukee"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Democrat David Crowley was elected governor of Wisconsin, beating Republican Tom Tiffany, a three-term US Representative endorsed by Trump, and becoming the first black politician to hold the office. | via ANC 24/7 Link to full story in the comments sectio",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX1pjTGhVUF9JYjYwbGhyWGxXSGRROG5IbHF0TkpzdVVsc0taNXYzZF8tMUpBX2VnYnl5aWozQTdObmZnMXdaXzJtWmFYbVRpaG5HS1BaSVNQeU9CLXJ3OHdyQm5GWmQ1b0lPbHlENzg3eDVUNUM3a0ZLNlFHVkM3N3hpY0RraTRIbktjZ25NZ3ZJUUhGQ2dnNEZOQkZEOTdhVkpyWFlCRnczbHVHaS1FcFRkQjZtNkM0ZlltVFZmb2tFUmg0X1JWcHpvbkRvcnBlalZ3Uzl1OA?oc=5",
+   "source": "Facebook"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
@@ -14536,15 +14504,45 @@
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "COMPLETE RESULTS: Wisconsin elections, statewide races November 2026",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9PRlZSckI4bk1FZmEwdUZGbEJENXhyZUhnbkhzeE9jeWJURVlsNkNWVVdFTGxuUDg1SlR1X3VYOUhVUlVDOUdDbFZKdnpYNy1fbEVGTmZQTlRDeHJRZDNhWmtuWTRLZEdxb0NfNk9razdlajR5elVvTA?oc=5",
-   "source": "FOX6 News Milwaukee"
+   "title": "VICTORY: WILL-Backed Constitutional Amendments Ratified by Wisconsin Voters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ0tFZUs3T01rcXhTT3IyTXNUcTgya3hHRE52TjRpbnZLeGFoTlozSEFsbHVTbGJBQmh5QS1WYVlWbUItUVdFRmk4Z0FETllYM3hMWmpNeDFsOGlEUmpraTdyOF90S3FxUjJuVEh1MnctMVk5Qks3ZndmeERHZnJ4MGJ1bk83YXFnS21KT1o3bHVtMUFVTl9BdTZycno?oc=5",
+   "source": "Wisconsin Institute for Law & Liberty"
   },
   {
    "at": "2026-11-04T08:00:00.000Z",
-   "title": "Wisconsin votes: Election Day in photos",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XbE9vZDJaQUJiakpPbmxzQlhsWG9neXhVMjhYX2FvdUNtWFF0YXFpNGhnYVNUNkx4ODFuSlhrZERBMGVERElCRzM3X0hZT3dKNndOZ0hJVi1EZEtCVUcxOFpxeVMwOS0wR2h4RE4xOTRxUnlueGItSEV4WXZDdnM?oc=5",
+   "title": "Wisconsin votes to pass anti-DEI, partial veto limitation amendments",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWGhDMlA1SFpSMkV6NHV3MHMxbkt6WEtXNTJmcW9GOF9CdXBoVmlfV3pURkc2X2tZbnF5RWh1eFZDWnNBaHl4TkV5NWtLNFEzVDBVM2FfNmxlWFlmTVNkdkhyTFQ5SlNOSFZtdG44emppMHhCYVQ0ZHVuNUhFMnBDT2REUnYweVQyYkhXb1hyaUotcUtjbEh5ZjJrMW16VWJDTWtlcUprbHk1alVjcVI0RFZrYw?oc=5",
+   "source": "The Daily Cardinal"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Two Republican constitutional amendments pass, one fails. Here’s what that means.",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlJrN04wM0ZQRWl1RklWSzFuYThVQ3dabzlxNXNVSURaWnJKRXd6NHZBYmpEZkFQd3czOG9VeTNGT2FkMmNDRndwQzFZM1pIbnRLdFNlZjZwaEYzU252RWVyRDNaazEtMUF4anlmeTMtZzUwNTZ1YzNLRVpUc3FmYnJYOEVKVVY4R3BuXzNIN2s1N1R0Z1VMUGpoMlIxR2dHMms0?oc=5",
    "source": "Wisconsin Watch"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin voters approve two constitutional amendments, reject a third",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ2MyRUtnUnlqYkRVRDdrbS1Hc19pRkZzSlJSR2RYRkZ6NkRZaGlPMk9wNzN1NFM5QUhBczJuOW1kY0U5ZmxpeUxVRTlIVTJ6b05KY1lFR3gtTHBPbXhYWGNzTHh6ZGN3QlUyaUg4MGplek05Nkl3a3JORWFpN25UOUFlNE4wcnNwYzFqc1N4NGo2WmZXS29KS3NfVTZxWEY5aHRrVXZrbnNIWlhyNzlCU01UYWFLVkk3QlMzWDBSWEtQQzBYc21ZSVRIc2hneUdDNWdnb2VLbDYxTlQ5VzZ0emhxeXlSbHd0R09J?oc=5",
+   "source": "The Capital Times"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Voters pass 2 out of 3 constitutional amendments on the ballot",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS1hhU0phemZuWkVieDNKSEFSbmlWdVpjd3FtNTdMb1prMnRaS2JrNUNFdWd0Um5VSzlxME5FT0ZFaG1rbHVmd0V1c1dPMUtQX09FYnAweFlkUnJROG92ZlluV1labVFfMkNGdTdaenpaUENLTmMwRDFQNGxWdVFGemRma2JZcnQ3QVg1cTlJOFpwZDl1RUtPUDdfSE1nVW1TRUJaVjJQbW1GekczOVREcTc1c2c?oc=5",
+   "source": "Spectrum News"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin voters decide on three constitutional amendments",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3dJeTI1bU0yX0gtcktUcExLVTVTcmNST1NmWno4TTRqazRhZkVVUndFSWpLNVg5SkhvNWM5Mk5CcHJVaEZORzJXM3YxSm52eWRrSlRsLVBORk1fSnhRZXpHdnZVTjA0X1ZqTjFVbHJYT2ZIQ25lYXlEQlBfQlIyWnhielg3VkNLc1dsRmJpVENQZ9IBpgFBVV95cUxOd2ZtaTJmRDExWFA5cVJSMURtOUNFYUFUTTJZdDBrRk5JX2gwMFNsSWRiLUdDNGFMTWlzcG9aQXJKVHEwNWdJYW8zRnpjZXY1cW9yREY5TDJEdGs5SVVzQlNTU1lBUTBQNnJidms0cEZlOEN6UzRna2E4VjlwN0RjM1J3XzZhSUd6U1hieGFRQllHd2RrbXdUTHpnalhSaEdna0NGSUtR?oc=5",
+   "source": "WBAY"
+  },
+  {
+   "at": "2026-11-04T08:00:00.000Z",
+   "title": "Wisconsin voters approve three constitutional amendments",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXF0Wkp4MWlwb0pMb0R1MkJnanpRdkVPdUR6MjVLZUtRZExZdUtDQ3UtM29LV2hEU3BXUlc2Qzh1SjA3LXhuWEdPajdqVU5RS2xfWWx0aDc2X3FOd0VSLXhGUTg0bkxtWVE0OHpxeWtYbXgtWEVIMGRuTkpqZlM0QlN3ZkdfQVZwRm5hcFFrQUVJbV9JS29raGRUUQ?oc=5",
+   "source": "WBAY"
   }
  ],
  "laws": [],
