@@ -1,8 +1,8 @@
 name: Daily data · 2027-02 Chicago
 
 # Rebuilds src/data/chicago-2027 for the Feb 23, 2027 city election: the
-# Board of Elections' newest candidate list (its address comes from the
-# committed src/data/illinois/ballot.json), who holds each seat, campaign
+# Board of Elections' newest candidate list (found on its candidates page by
+# this build; it needs no other workflow), who holds each seat, campaign
 # money and donors from the State Board, and links. See scripts/chicago-2027.mjs.
 # Commits the result; Vercel redeploys the site from main. One workflow per
 # election, so each can be run, paused (Actions → this workflow → Disable) or
@@ -11,7 +11,7 @@ name: Daily data · 2027-02 Chicago
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 12 * * *' # daily, ~6:20am Chicago, after the Illinois refresh has committed
+    - cron: '23 12 * * *' # daily, ~6:20am Chicago
 
 permissions:
   contents: write

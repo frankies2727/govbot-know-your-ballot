@@ -4,9 +4,9 @@
 // keeps what the last build had):
 //   - Who's running: the Chicago Board of Election Commissioners' candidate
 //     list (a PDF, "Candidate Filings in Ballot Order"), names in ballot order
-//     with each filing's status. The newest list's address comes from the
-//     Illinois build, which finds it on the Board's page every morning
-//     (src/data/illinois/ballot.json, govbot.cityList), or from CITY_PDF.
+//     with each filing's status. This build finds the newest one on the
+//     Board's candidates page itself (or reads CITY_PDF), so it doesn't
+//     depend on the November 2026 Illinois build.
 //   - Who holds each seat now: the City's ward offices (Chicago Data Portal,
 //     with the City Clerk's official photo of each alderperson), the
 //     Community Commission for Public Safety and Accountability's page for
@@ -28,6 +28,8 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { namesAgree } from './ballotpedia-profiles.mjs';
 import { nameCase, parseCityList, stillFiled } from './illinois/city.mjs';
+import { electionDate, listFor, pdfLinks } from './illinois/lists.mjs';
+import { browserPage, closeBrowser } from './browser.mjs';
 import { addDonors, addStateMoney, ISBE_BASE, ISBE_FILES } from './illinois/isbe.mjs';
 import { addPhotos } from './illinois/photos.mjs';
 import { addSocial } from './illinois/social.mjs';
@@ -105,14 +107,48 @@ function raceFor(boardId) {
   return null;
 }
 
-/** The Board's newest list: its PDF's address and text. */
-async function boardList(work) {
-  const url = process.env.CITY_PDF ?? JSON.parse(readFileSync(new URL('src/data/illinois/ballot.json', ROOT), 'utf8')).govbot?.cityList?.url;
-  if (!url) throw new Error('no Feb 2027 candidate list: set CITY_PDF or run the Illinois build first');
-  const file = join(work, 'city.pdf');
-  writeFileSync(file, /^https?:/.test(url) ? await get(url, 'buffer') : readFileSync(url));
-  execFileSync('pdftotext', ['-layout', file, join(work, 'city.txt')]);
-  return { url, text: readFileSync(join(work, 'city.txt'), 'utf8') };
+/** The Board's candidates page; its bot check sometimes turns plain requests away, and a real browser gets through. */
+async function candidatesPage() {
+  const looksRight = (h) => pdfLinks(h).length > 0;
+  try { const html = await get(BOARD_CANDIDATES); if (looksRight(html)) return html; } catch { /* try the browser */ }
+  const html = await browserPage(BOARD_CANDIDATES, looksRight, UA);
+  if (!html) throw new Error(`${BOARD_CANDIDATES} never got past the bot check`);
+  return html;
+}
+
+/** A PDF's address and text. */
+function pdfText(work, url, buf, name) {
+  const file = join(work, `${name}.pdf`);
+  writeFileSync(file, buf);
+  execFileSync('pdftotext', ['-layout', file, join(work, `${name}.txt`)]);
+  return { url, text: readFileSync(join(work, `${name}.txt`), 'utf8') };
+}
+
+/**
+ * The Board's newest list for this election: its PDF's address and text. Found
+ * on the Board's candidates page by each PDF's own heading (never its file name,
+ * scripts/illinois/lists.mjs). If the page can't be read, the list this guide
+ * used last.
+ */
+async function boardList(work, prevUrl) {
+  if (process.env.CITY_PDF) {
+    const src = process.env.CITY_PDF;
+    return pdfText(work, src, /^https?:/.test(src) ? await get(src, 'buffer') : readFileSync(src), 'city');
+  }
+  try {
+    const found = [];
+    for (const [i, url] of pdfLinks(await candidatesPage()).entries()) {
+      try { const list = pdfText(work, url, await get(url, 'buffer'), `list${i}`); found.push({ ...list, date: electionDate(list.text) }); } catch (e) { console.warn(`Candidate list ${url}: ${e.message}; skipped`); }
+    }
+    console.log(`Candidate lists on the Board's page: ${found.map((f) => f.date ?? 'no election named').join(', ') || 'none'}`);
+    return listFor(found, ELECTION.date);
+  } catch (e) {
+    if (!prevUrl) throw e;
+    console.warn(`Board's candidates page: ${e.message}; using the last list (${prevUrl})`);
+    return pdfText(work, prevUrl, await get(prevUrl, 'buffer'), 'city');
+  } finally {
+    await closeBrowser();
+  }
 }
 
 /**
@@ -238,7 +274,7 @@ async function main() {
   let prev = null;
   try { prev = JSON.parse(readFileSync(new URL('ballot.json', OUT), 'utf8')); } catch { /* first build */ }
 
-  const list = await boardList(work);
+  const list = await boardList(work, prev?.sources?.candidates?.list);
   const { races, asOf, left, unknown } = racesFrom(list);
   const filed = races.reduce((n, r) => n + r.candidates.length, 0);
   console.log(`Board list (as of ${asOf}): ${races.length} races, ${filed} candidates`);
