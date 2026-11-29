@@ -7,6 +7,7 @@ import { defineConfig } from 'vite';
 import { llmsTxt, robotsTxt, sitemapXml, type SitePage, type StateFacts } from './scripts/seo/crawler-files';
 import { BODY_CSS, EXPLAIN, homeBody, jsonLd, jsonScript, llmsFull, readState, stateBody } from './scripts/seo/page-body';
 import { candidatePages, type CandidateGuide } from './scripts/seo/candidate-pages';
+import { searchIndex } from './scripts/seo/search-index';
 import { guideBody, guideLd, LATER_GUIDES, readGuide } from './scripts/seo/later-pages';
 import { PORTAL, STATE_SLUGS } from './src/seo/copy';
 import { GUIDE_CYCLE, guidePath, type GuideId } from './src/hosts';
@@ -97,6 +98,8 @@ function siteMeta() {
       writeFileSync(path.join(outDir, 'sitemap.xml'), sitemapXml(SITE, pages));
       writeFileSync(path.join(outDir, 'llms.txt'), llmsTxt(SITE, [...states, ...later.map(({ g, asOf }) => ({ slug: g.id, name: g.short, path: guidePath(g.id), asOf, portal: g.portal, what: g.what }))], people[0]?.path));
       writeFileSync(path.join(outDir, 'llms-full.txt'), llmsFull(SITE, pagesData));
+      // The home page's search over every guide's races and candidates (src/HomeSearch.tsx, fetched on first use).
+      writeFileSync(path.join(outDir, 'kyb-search.json'), JSON.stringify(searchIndex()));
       const shell = readFileSync(path.join(outDir, 'index.html'), 'utf8');
       // Each page: its own head tags, structured data, and the readable text inside the root (the app's first render replaces it).
       const readable = (html: string, body: string, ld: unknown) => html.replace('<div id="root"></div>', `<div id="root">${body}</div>`).replace('</head>', `${BODY_CSS}\n    ${jsonScript(ld)}\n  </head>`);

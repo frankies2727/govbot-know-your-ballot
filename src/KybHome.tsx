@@ -87,7 +87,7 @@ export function KybHome() {
     <GovbotChrome>
       <div className="kyb min-h-[100dvh] bg-[var(--gb-bg)] text-[var(--gb-text)]">
         <div className="mx-auto max-w-[1920px] px-4 pb-28 pt-3 sm:px-[clamp(1.5rem,4vw,4rem)] sm:pt-4">
-          <LandingBar items={PARTS} searchLabel="Search elections and state guides" search={(slot) => <HomeSearch {...slot} />} />
+          <LandingBar items={PARTS} searchLabel="Search candidates, races, elections and guides" search={(slot) => <HomeSearch {...slot} />} />
           <section id="kyb-intro" className={`mt-8 grid sm:mt-10 ${UNDER_BAR} items-center gap-8 lg:grid-cols-[minmax(0,6fr)_minmax(0,7fr)] lg:gap-12`}>
             <div className="max-w-[52ch] space-y-6 text-[17px] leading-relaxed">
               <h1 className="font-serif text-[2.6rem] font-medium leading-[1.05] tracking-tight text-balance sm:text-[3.4rem] lg:text-[3.9rem]">Everything on Your Ballot. All in One Place.</h1>

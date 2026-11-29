@@ -145,7 +145,11 @@ Every step is **fail-soft**: a source that can't be read today keeps yesterday's
 
 ### 🔄 The daily refresh
 
-Each election has its own workflow in `.github/workflows/`, named `kyb-<YYYY-MM>-<place>.yml` (e.g. `kyb-2027-02-chicago.yml`). They run every morning a few minutes apart, and each commits only its own election's data. To pause one, open **Actions → the workflow → Disable workflow**; **Run workflow** runs it by hand. `kyb-site.yml` runs after them all and refreshes the shared Govbot shell and these badges.
+Each election has its own workflow in `.github/workflows/`, named `kyb-<YYYY-MM>-<place>.yml` (e.g. `kyb-2027-02-chicago.yml`). They run every morning a few minutes apart, and each commits only its own election's data. To pause one, open **Actions → the workflow → Disable workflow**; **Run workflow** runs it by hand. `kyb-site.yml` runs after them all and refreshes the shared Govbot shell and these badges. After its election, a workflow stops rebuilding the ballot (it's final) and loses its schedule once the official results are in; the 2026-11 ones can still be run by hand.
+
+### 📝 The weekly brief refresh
+
+The candidates' briefs (facts, priorities, quotes, endorsements, support, campaign sites and hand-picked photos in `scripts/<guide>/*.json`) are researched once a week by a scheduled Claude Code session, not a GitHub Actions workflow, so it isn't listed under Actions. Each run fact-checks every addition against its source, rebuilds the guides, runs the tests and lands as two commits on `main`: "Weekly brief refresh (<date>): research inputs" and "…: rebuild the 2027 guides".
 
 ## 📚 Where the data comes from
 

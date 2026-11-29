@@ -1,16 +1,20 @@
 import { Search as SearchIcon } from 'lucide-react';
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
+import { candidatePath } from './lib/candidateLink';
 import { navigate } from './lib/router';
 import { ELECTIONS, STATE_INK, STATE_NAME, TYPE_NAME, when } from './electionIndex';
-import { GUIDE_STATES, type GuideState } from './hosts';
+import { GUIDE_STATES, guidePath, type GuideId, type GuideState } from './hosts';
 import type { SearchSlot } from './LandingBar';
 
-// The home page's search, in its pinned bar: the state guides and every
-// election in the index, by state, name, kind, date or what's on the ballot.
-// A guide opens; an election is picked on the index's timeline (Elections.tsx
-// follows the #el-<id> address and shows that election's card).
+// The home page's search, in its pinned bar: the state guides, every
+// election in the index, and every guide's races, candidates, seat holders,
+// judges up for retention and ballot questions (kyb-search.json, written at
+// build time by scripts/seo/search-index.ts and fetched only once someone
+// starts a search). A guide opens; a candidate opens their profile; a race,
+// judge or question opens on its guide's ballot (#race=<id>); an election is
+// picked on the index's timeline (Elections.tsx follows #el-<id>).
 
-interface Hit { id: string; title: string; detail: string; ink: string; text: string; go: () => void }
+interface Hit { id: string; title: string; detail: string; ink: string; text: string; go: () => void; /** For the guides' people and contests: its election hasn't happened yet. */ soon?: boolean; name?: string }
 
 const fold = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
@@ -53,19 +57,81 @@ const HITS: Hit[] = [
   })),
 ];
 
+// Each guide's colour, the same as its guide hit above.
+const GUIDE_INK: Record<GuideId, string> = {
+  ...Object.fromEntries(GUIDE_STATES.map((s) => [s, STATE_INK[s]])) as Record<GuideState, string>,
+  'chicago-2027': 'var(--chi-blue)', 'jacksonville-2027': STATE_INK.florida, 'denver-2027': STATE_INK.colorado,
+  'oak-park-2027': 'var(--op-gold)', 'wisconsin-2027': STATE_INK.wisconsin,
+};
+const KIND = ['race', 'judicial retention', 'ballot question'];
+
+interface SearchIndex { g: [GuideId, string, string][]; r: [number, string, string, number][]; c: [number, string, string, number?][] }
+
+/** Opens an address inside the app (a #race= link included), like navigate() but keeping the #. */
+const open = (url: string) => { history.pushState({}, '', url); dispatchEvent(new PopStateEvent('popstate')); };
+
+/** The guides' contests and people as hits: people first, so a name search leads with the person. */
+function guideHits({ g, r, c }: SearchIndex): Hit[] {
+  const today = new Date().toISOString().slice(0, 10);
+  const names = r.map(() => [] as string[]);
+  for (const [ri, name, , holder] of c) if (!holder) names[ri].push(name);
+  const people = c.map(([ri, name, party, holder], i): Hit => {
+    const [gi, raceId, title] = r[ri];
+    const [gid, label, day] = g[gi];
+    return {
+      id: `p${i}`, title: name, name: fold(name), soon: day >= today, ink: GUIDE_INK[gid] ?? 'var(--gb-text)',
+      detail: `${holder ? 'Holds the seat (not on this ballot)' : 'Candidate'}: ${title} · ${label}${party ? ` · ${party}` : ''}`,
+      text: fold(`${name} ${party} ${title} ${label} ${holder ? 'incumbent seat holder' : 'candidate'}`),
+      go: () => open(holder ? `${guidePath(gid, true)}#race=${encodeURIComponent(raceId)}` : candidatePath(gid, raceId, name)),
+    };
+  });
+  const contests = r.map(([gi, raceId, title, kind], i): Hit => {
+    const [gid, label, day] = g[gi];
+    const who = names[i];
+    return {
+      id: `r${i}`, title, name: fold(title), soon: day >= today, ink: GUIDE_INK[gid] ?? 'var(--gb-text)',
+      detail: `${label} · ${kind ? KIND[kind] : who.length ? `${who.length} candidate${who.length === 1 ? '' : 's'}: ${who.slice(0, 3).join(', ')}${who.length > 3 ? '…' : ''}` : 'no candidates yet'}`,
+      text: fold(`${title} ${label} ${KIND[kind]} ${who.join(' ')}`),
+      go: () => open(`${guidePath(gid, true)}#race=${encodeURIComponent(raceId)}`),
+    };
+  });
+  return [...people, ...contests];
+}
+
+// Fetched once per visit, on the first search; a failed fetch leaves the guides and elections searchable.
+let loading: Promise<Hit[]> | null = null;
+const loadGuideHits = () => (loading ??= fetch('/kyb-search.json').then((res) => (res.ok ? res.json() : null)).then((d: SearchIndex | null) => (d ? guideHits(d) : [])).catch(() => []));
+
+const MAX = 12;
+
 export function HomeSearch({ autoFocus, onClose }: SearchSlot) {
   const [q, setQ] = useState('');
   const [active, setActive] = useState(0);
+  const [more, setMore] = useState<Hit[] | null>(null);
   const list = useId();
+  // Start loading the guides' index as soon as there's a search to run.
+  useEffect(() => { if (q && !more) loadGuideHits().then(setMore); }, [q, more]);
   const hits = useMemo(() => {
     const words = fold(q).split(/\s+/).filter(Boolean);
-    return words.length ? HITS.filter((h) => words.every((w) => h.text.includes(w))).slice(0, 8) : [];
-  }, [q]);
+    if (!words.length) return [];
+    const match = (h: Hit) => words.every((w) => h.text.includes(w));
+    // A person or contest ranks by how well its own name matches (every word
+    // starting a word of it, then every word in it), then upcoming elections first.
+    const rank = (h: Hit) => {
+      const n = h.name ?? '';
+      const starts = ` ${n.replace(/[^a-z0-9]+/g, ' ')}`;
+      const inName = words.every((w) => n.includes(w)) ? (words.every((w) => starts.includes(` ${w.replace(/[^a-z0-9]+/g, ' ').trim()}`)) ? 2 : 1) : 0;
+      return inName * 2 + (h.soon ? 1 : 0);
+    };
+    const people = (more ?? []).filter(match).map((h, i) => ({ h, i, r: rank(h) })).sort((a, b) => b.r - a.r || a.i - b.i).map((x) => x.h);
+    // Guides first, then people and contests, then the election index.
+    return [...HITS.filter((h) => h.id.startsWith('guide-') && match(h)), ...people, ...HITS.filter((h) => !h.id.startsWith('guide-') && match(h))].slice(0, MAX);
+  }, [q, more]);
   const go = (h: Hit) => { setQ(''); onClose?.(); h.go(); };
 
   return (
     <div className="relative">
-      <label htmlFor="kyb-home-search" className="sr-only">Search elections and state guides</label>
+      <label htmlFor="kyb-home-search" className="sr-only">Search every guide: candidates, races, elections and states</label>
       <div className="relative">
         <SearchIcon className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-[var(--gb-text)]" aria-hidden="true" />
         <input
@@ -77,7 +143,7 @@ export function HomeSearch({ autoFocus, onClose }: SearchSlot) {
             if (e.key === 'Enter' && hits[active]) go(hits[active]);
             if (e.key === 'Escape') { if (q) setQ(''); else onClose?.(); }
           }}
-          placeholder="Search elections, states, dates…"
+          placeholder="Search candidates, races, elections…"
           className="min-h-[52px] w-full rounded-2xl border-2 border-[var(--gb-border)] bg-[var(--gb-surface)] pl-12 pr-4 font-bold text-[var(--gb-text)] focus:border-[var(--gb-blue-hi)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gb-text)]"
         />
       </div>
@@ -93,7 +159,7 @@ export function HomeSearch({ autoFocus, onClose }: SearchSlot) {
               </li>
             ))}
           </ul>
-          {!hits.length && <p className="px-4 py-3 text-[15px]" role="status">No election or guide matches “{q}”.</p>}
+          {!hits.length && <p className="px-4 py-3 text-[15px]" role="status">{more ? `No candidate, race, election or guide matches “${q}”.` : 'Searching every guide…'}</p>}
         </div>
       )}
     </div>
