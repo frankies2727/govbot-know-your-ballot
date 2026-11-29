@@ -2,8 +2,9 @@ name: Daily data · 2026-11 Illinois
 
 # After the Nov 3, 2026 election: refreshes the home page's turnout for all
 # four November states (src/data/turnout.json) and Illinois's results until the
-# State Board posts its official statewide totals; then retire it (remove the
-# schedule). The ballot itself is final and no longer rebuilt: run
+# State Board posts its official statewide totals. The run that commits those
+# totals disables this workflow (its last step). The ballot itself is final
+# and no longer rebuilt: run
 # scripts/illinois.mjs by hand if it ever needs a fix.
 # Commits the result; Vercel redeploys the site from main. One workflow per
 # election, so each can be run, paused (Actions → this workflow → Disable) or
@@ -16,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write # only to disable this workflow once the official totals are in
 
 concurrency:
   group: kyb-2026-11-illinois
@@ -44,3 +46,17 @@ jobs:
         with:
           paths: src/data/illinois/results.json src/data/turnout.json
           message: 'Daily data: 2026-11 Illinois'
+
+      # The State Board's official totals are in (results.json names it as a
+      # source): nothing is left to refresh, so the job turns itself off.
+      # Re-enable it from Actions if it's ever needed again.
+      - name: Retire once the official totals are in
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if node -e "const r = require('./src/data/illinois/results.json'); process.exit(r.sources.some((s) => s.name === 'Illinois State Board of Elections') ? 0 : 1)"; then
+            gh workflow disable kyb-2026-11-illinois.yml --repo "$GITHUB_REPOSITORY"
+            echo "::notice::The State Board's official totals are in; this workflow is now disabled."
+          else
+            echo "Official totals not posted yet; checking again tomorrow."
+          fi
