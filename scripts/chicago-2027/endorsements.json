@@ -291,11 +291,6 @@
  ],
  "alderperson-ward-32|Patrick Gilsenan": [
   {
-   "endorser": "Drake Warren, Democratic Nominee for Cook County Commissioner 10th District",
-   "kind": "other public figure",
-   "source": "https://patrickfor32.com/"
-  },
-  {
    "endorser": "Sam Schoenburg, 19th Police District Councilor",
    "kind": "elected official",
    "source": "https://patrickfor32.com/"
@@ -324,6 +319,16 @@
    "endorser": "32nd Ward Independent Political Organization",
    "kind": "party or political organization",
    "source": "https://patrickfor32.com/"
+  },
+  {
+   "endorser": "Better Streets Chicago Action Fund",
+   "kind": "advocacy or community group",
+   "source": "https://www.patrickfor32.com/"
+  },
+  {
+   "endorser": "Drake Warren, Cook County Commissioner-Elect 10th District",
+   "kind": "elected official",
+   "source": "https://www.patrickfor32.com/"
   }
  ],
  "alderperson-ward-33|Rossana Rodríguez Sánchez": [
@@ -469,6 +474,11 @@
    "endorser": "IL State Rep Nominee Paul Kendrick",
    "kind": "other public figure",
    "source": "https://www.bennettfor44.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Growth Project",
+   "kind": "party or political organization",
+   "source": "https://www.bennettfor44.com/endorsements"
   }
  ],
  "alderperson-ward-44|Dennis \"Dj\" Doran": [
@@ -499,6 +509,12 @@
    "kind": "advocacy or community group",
    "source": "https://www.sgdfor45.com/endorsements",
    "date": "2026-05-24"
+  },
+  {
+   "endorser": "Dick Simpson, better government advocate, former 44th Ward Alderman, Political Science Professor Emeritus at the University of Illinois at Chicago (UIC)",
+   "kind": "other public figure",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-11-23"
   }
  ],
  "alderperson-ward-46|Angela Clay": [
@@ -507,6 +523,12 @@
    "kind": "party or political organization",
    "source": "https://chicagodsa.org/2026/08/15/announcing-chicago-dsas-2027-endorsements/",
    "date": "2026-08-15"
+  },
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "advocacy or community group",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
   }
  ],
  "alderperson-ward-48|Leni Manaa-Hoppenworth": [
@@ -703,6 +725,16 @@
   {
    "endorser": "ONE People's Campaign",
    "kind": "party or political organization",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "Asian American Midwest Progressives",
+   "kind": "advocacy or community group",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "Better Streets Chicago",
+   "kind": "advocacy or community group",
    "source": "https://voteleni.com/"
   }
  ],
@@ -1071,6 +1103,130 @@
    "kind": "elected official",
    "source": "https://blockclubchicago.org/2026/11/04/3-file-to-fill-retiring-13th-ward-ald-marty-quinns-seat/",
    "date": "2026-11-04"
+  }
+ ],
+ "alderperson-ward-47|Matt Martin": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "advocacy or community group",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  }
+ ],
+ "alderperson-ward-49|Maria Hadden": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "advocacy or community group",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  }
+ ],
+ "police-district-council-17|Elizabeth \"Beth\" Rochford": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  },
+  {
+   "endorser": "33rd Ward Working Families",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Northwest Side",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Working Families - 50th Ward",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  }
+ ],
+ "police-district-council-17|Lisa Levy": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  },
+  {
+   "endorser": "33rd Ward Working Families",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Northwest Side",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Working Families - 50th Ward",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  }
+ ],
+ "police-district-council-17|Patrick \"Paddy\" Lindley": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  },
+  {
+   "endorser": "33rd Ward Working Families",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Northwest Side",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "United Working Families - 50th Ward",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  }
+ ],
+ "police-district-council-19|Sam Schoenburg": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  }
+ ],
+ "police-district-council-19|Jennifer Schaffer": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  }
+ ],
+ "police-district-council-19|Ridge Knapp": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
   }
  ]
 }

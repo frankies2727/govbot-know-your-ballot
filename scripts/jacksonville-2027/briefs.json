@@ -914,6 +914,10 @@
    {
     "text": "He is the author of the poetry book Living, Loving, Letting Go.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d14"
+   },
+   {
+    "text": "On Nov. 18, 2026 he presented a \"Yes in God's Backyard\" bill, which would allow affordable housing to be built on religious sites. The article said the bill was set to be filed that Friday, with Mayor Donna Deegan's backing.",
+    "source": "https://jaxtoday.org/2026/11/18/affordable-housing-could-be-built-on-religious-sites-under-jacksonville-proposal/"
    }
   ],
   "priorities": [
@@ -958,7 +962,7 @@
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d14"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-11-29"
  },
  "council-district-1|Ken Amaro": {
   "facts": [
@@ -1418,6 +1422,10 @@
    {
     "text": "The city's member page lists him on the Transportation, Energy & Utilities Committee, the Jacksonville Waterways Commission and the Neighborhoods, Community Services, Public Health & Safety Committee, with liaison roles including the Downtown Investment Authority, Downtown Vision and the Homelessness Initiatives Commission.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d07"
+   },
+   {
+    "text": "In November 2026 he and Council Member Moné Holder filed legislation proposing a one-year moratorium that would pause the acceptance, review and approval of data center development applications in Jacksonville.",
+    "source": "https://jaxtoday.org/2026/11/19/jacksonville-data-center-moratorium/"
    }
   ],
   "priorities": [
@@ -1510,7 +1518,7 @@
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d07"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-11-29"
  },
  "council-district-8|Reggie Gaffney, Jr.": {
   "facts": [
@@ -2328,5 +2336,43 @@
    "instagram": "https://www.instagram.com/theronarmstrong2027"
   },
   "asOf": "2026-11-22"
+ },
+ "mayor|Keith Brown": {
+  "facts": [
+   {
+    "text": "Wikipedia lists Keith Brown as a declared Republican candidate for Jacksonville mayor, citing an Oct. 6, 2026 Florida Politics article.",
+    "source": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "2027 Jacksonville mayoral election",
+    "publisher": "Wikipedia",
+    "date": "2026-11-23",
+    "url": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   }
+  ],
+  "asOf": "2026-11-29"
+ },
+ "mayor|Fitz Gerald Desprez": {
+  "facts": [
+   {
+    "text": "Wikipedia lists Fitz Gerald Desprez as a declared Republican candidate for Jacksonville mayor, citing an Oct. 6, 2026 Florida Politics article.",
+    "source": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "2027 Jacksonville mayoral election",
+    "publisher": "Wikipedia",
+    "date": "2026-11-23",
+    "url": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   }
+  ],
+  "asOf": "2026-11-29"
  }
 }

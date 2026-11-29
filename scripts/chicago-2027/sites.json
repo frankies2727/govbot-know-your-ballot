@@ -12,8 +12,8 @@
  },
  "alderperson-ward-15|Raymond A. Lopez": {
   "social": {
-   "facebook": "https://www.facebook.com/AldermanRaymondLopez",
-   "x": "https://x.com/RaymondALopez"
+   "x": "https://x.com/RaymondALopez",
+   "facebook": "https://www.facebook.com/AldermanRaymondLopez"
   }
  },
  "alderperson-ward-18|Joshua Barksdale": {
@@ -37,6 +37,7 @@
  },
  "alderperson-ward-18|Toni C. Galloway": {
   "social": {
+   "linkedin": "https://www.linkedin.com/in/toni-c-galloway-9372b479/",
    "instagram": "https://www.instagram.com/tonic.galloway/"
   }
  },
@@ -44,10 +45,18 @@
   "website": "https://votejillianrobinson.org/"
  },
  "alderperson-ward-20|Tshey Gebre": {
-  "website": "https://secure.actblue.com/donate/tshey-gebre-for-20th-ward"
+  "website": "https://secure.actblue.com/donate/tshey-gebre-for-20th-ward",
+  "social": {
+   "facebook": "https://www.facebook.com/people/Tshey-Gebre-for-20th-Ward-Alderman/61591738343301/",
+   "instagram": "https://www.instagram.com/candidate_for_20th_ward"
+  }
  },
  "alderperson-ward-20|Jarquetta Egeston": {
-  "website": "https://secure.actblue.com/donate/jarquettafor20"
+  "website": "https://secure.actblue.com/donate/jarquettafor20",
+  "social": {
+   "facebook": "https://www.facebook.com/jarquettafor20",
+   "instagram": "https://www.instagram.com/jarquettafor20/"
+  }
  },
  "alderperson-ward-24|Kiisha Smith": {
   "social": {
@@ -179,13 +188,22 @@
   }
  },
  "police-district-council-17|Elizabeth \"Beth\" Rochford": {
-  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1"
+  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1",
+  "social": {
+   "instagram": "https://www.instagram.com/theteamfor17/"
+  }
  },
  "police-district-council-17|Lisa Levy": {
-  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1"
+  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1",
+  "social": {
+   "instagram": "https://www.instagram.com/theteamfor17/"
+  }
  },
  "police-district-council-17|Patrick \"Paddy\" Lindley": {
-  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1"
+  "website": "https://secure.actblue.com/donate/rochford--levy---lindley-for-17-1",
+  "social": {
+   "instagram": "https://www.instagram.com/theteamfor17/"
+  }
  },
  "police-district-council-18|Karen Kane": {
   "website": "https://karenkane.carrd.co/"
@@ -194,19 +212,31 @@
   "website": "https://donorbox.org/support-brad-in-creating-a-safer-chicago"
  },
  "police-district-council-19|Sam Schoenburg": {
-  "website": "https://secure.actblue.com/donate/unitedfor19th"
+  "website": "https://secure.actblue.com/donate/unitedfor19th",
+  "social": {
+   "facebook": "https://www.facebook.com/19thTogether",
+   "instagram": "https://www.instagram.com/19thtogether/",
+   "x": "https://twitter.com/19thTogether"
+  }
  },
  "police-district-council-19|Jennifer Schaffer": {
-  "website": "https://secure.actblue.com/donate/unitedfor19th"
+  "website": "https://secure.actblue.com/donate/unitedfor19th",
+  "social": {
+   "facebook": "https://www.facebook.com/19thTogether",
+   "instagram": "https://www.instagram.com/19thtogether/",
+   "x": "https://twitter.com/19thTogether"
+  }
  },
  "alderperson-ward-34|Nathan Bean": {
   "social": {
-   "instagram": "https://www.instagram.com/votethebean/"
+   "instagram": "https://www.instagram.com/votethebean/",
+   "bluesky": "https://bsky.app/profile/votethebean.bsky.social"
   },
   "website": "https://www.instagram.com/votethebean/"
  },
  "alderperson-ward-31|Alonso Zaragoza": {
   "social": {
+   "facebook": "https://www.facebook.com/alonsochicago",
    "instagram": "https://www.instagram.com/belmontcraginunited/",
    "threads": "https://www.threads.net/@belmontcraginunited"
   }
@@ -221,7 +251,10 @@
   "website": "https://howardrayforalderman.com/"
  },
  "alderperson-ward-37|Kobey Lofton": {
-  "website": "https://votekobeylofton.com/"
+  "website": "https://votekobeylofton.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/people/Kobey-Lofton-Alderman-Candidate/61591564661495/"
+  }
  },
  "alderperson-ward-37|Michael Patrick Murphy": {
   "website": "https://michaelmurphyforchicago.com/"
@@ -234,5 +267,79 @@
  },
  "police-district-council-10|Kiisha Smith": {
   "website": "https://www.facebook.com/KiishaMonae"
+ },
+ "alderperson-ward-7|Samuel C. Sparks": {
+  "website": "https://sparksforchicago.org/"
+ },
+ "alderperson-ward-7|Cher Phillips": {
+  "website": "https://electcher7thward.com/"
+ },
+ "alderperson-ward-9|Cecelia Z. Harrison": {
+  "website": "https://ceceliaharrisonfor9thward.netlify.app/"
+ },
+ "alderperson-ward-13|Al Cacciottolo": {
+  "website": "https://citizensforal.com/"
+ },
+ "alderperson-ward-17|David H. Moore": {
+  "social": {
+   "facebook": "https://www.facebook.com/david.moore.982845"
+  }
+ },
+ "alderperson-ward-17|Raynetta Greenleaf": {
+  "website": "https://www.votegreenleaf.com/"
+ },
+ "alderperson-ward-17|Theodore Fulton Thompson": {
+  "website": "https://theoforchange.com/",
+  "social": {
+   "instagram": "https://www.instagram.com/theofor17thward/",
+   "x": "https://www.x.com/Theofor17thward"
+  }
+ },
+ "alderperson-ward-25|Byron Sigcho-Lopez": {
+  "website": "https://sigchofor25.com/",
+  "social": {
+   "instagram": "https://www.instagram.com/bslfor25/",
+   "facebook": "https://www.facebook.com/bslfor25/",
+   "tiktok": "https://www.tiktok.com/@sigchofor25",
+   "x": "https://x.com/ByronSigcho"
+  }
+ },
+ "alderperson-ward-27|Dan Olas": {
+  "website": "https://www.danolas.com/"
+ },
+ "alderperson-ward-28|Precious Joy Frasier": {
+  "website": "https://preciousfor28.com/"
+ },
+ "alderperson-ward-33|Michael Mogan": {
+  "website": "https://www.moganfor33.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61589183237349"
+  }
+ },
+ "alderperson-ward-35|Omari Bektemba": {
+  "website": "https://www.omari-for-35.com/",
+  "social": {
+   "instagram": "https://instagram.com/omarifor35",
+   "x": "https://x.com/Omarifor35",
+   "tiktok": "https://tiktok.com/@Omarifor35"
+  }
+ },
+ "alderperson-ward-36|Luis M. Gomez Jr": {
+  "social": {
+   "instagram": "https://www.instagram.com/lgomez915/"
+  }
+ },
+ "police-district-council-19|Ridge Knapp": {
+  "website": "https://www.19thtogether.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/19thTogether",
+   "instagram": "https://www.instagram.com/19thtogether/",
+   "x": "https://twitter.com/19thTogether"
+  }
+ },
+ "police-district-council-20|Eric Smith": {
+  "social": {
+   "instagram": "https://www.instagram.com/ericsmithforall/"
+  }
  }
 }

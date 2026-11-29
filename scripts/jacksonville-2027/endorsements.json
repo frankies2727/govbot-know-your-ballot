@@ -29,6 +29,12 @@
    "kind": "elected official",
    "source": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election",
    "date": "2026-10-02"
+  },
+  {
+   "endorser": "State Rep. Terrance Freeman",
+   "kind": "elected official",
+   "source": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election",
+   "date": "2026-11-23"
   }
  ],
  "mayor|Ron Armstrong": [
@@ -84,6 +90,11 @@
   },
   {
    "endorser": "Mike McCann Owner, JaxCo Furniture",
+   "kind": "individual",
+   "source": "https://theronarmstrong.com/endorsements/"
+  },
+  {
+   "endorser": "Justin Stewart, Entrepreneur, inventor, and business owner",
    "kind": "individual",
    "source": "https://theronarmstrong.com/endorsements/"
   }

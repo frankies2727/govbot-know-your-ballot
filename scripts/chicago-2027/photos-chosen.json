@@ -171,7 +171,7 @@
   "credit": "Patrick L. Pyszka / City of Chicago (CCPSA)"
  },
  "police-district-council-18|Karen Kane": {
-  "url": "https://ccpsa.chicago.gov/wp-content/uploads/2024/04/Kane-Karen-2023-004-1.jpg",
+  "url": "https://ccpsa.chicago.gov/wp-content/uploads/2024/04/Kane-Karen-2023-004-1-683x1024.jpg",
   "page": "https://ccpsa.chicago.gov/member/karen-kane/",
   "credit": "Patrick L. Pyszka / City of Chicago (CCPSA)"
  },
@@ -590,5 +590,66 @@
   "page": "https://blockclubchicago.org/2026/11/11/ald-michelle-harris-faces-4-challengers-in-8th-ward-race/",
   "credit": "Yolanda Mack",
   "crop": "320x320+560+190"
+ },
+ "alderperson-ward-17|Theodore Fulton Thompson": {
+  "url": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/11/Screenshot-2026-11-07-at-5.23.49-PM.png",
+  "page": "https://blockclubchicago.org/2026/11/10/ald-david-moore-faces-4-challengers-in-17th-ward-race/",
+  "credit": "Theo For a Change",
+  "crop": "700x700+180+60"
+ },
+ "alderperson-ward-18|Joshua Barksdale": {
+  "url": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/11/Screenshot-2026-11-08-at-6.51.06-PM.png",
+  "page": "https://blockclubchicago.org/2026/11/12/5-challengers-join-ald-derrick-curtis-in-18th-ward-race/",
+  "credit": "Joshua Barksdale"
+ },
+ "alderperson-ward-18|M. Artemiza \"Tammy\" Chavez": {
+  "url": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/11/images.jpg",
+  "page": "https://blockclubchicago.org/2026/11/12/5-challengers-join-ald-derrick-curtis-in-18th-ward-race/",
+  "credit": "Artemiza 'Tammy' Chavez"
+ },
+ "alderperson-ward-18|Toni C. Galloway": {
+  "url": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/11/Screenshot-2026-11-08-at-6.50.23-PM.png",
+  "page": "https://blockclubchicago.org/2026/11/12/5-challengers-join-ald-derrick-curtis-in-18th-ward-race/",
+  "credit": "Toni Galloway"
+ },
+ "alderperson-ward-27|Dan Olas": {
+  "url": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/10/Screenshot-2026-10-29-at-3.17.01-PM.png?resize=418%2C556&ssl=1",
+  "page": "https://blockclubchicago.org/2026/10/30/5-candidates-file-to-run-for-27th-ward-alderperson-challenging-burnett-familys-decades-long-hold-on-seat/",
+  "credit": "Campaign Website (via Block Club Chicago)"
+ },
+ "alderperson-ward-31|Alonso Zaragoza": {
+  "url": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/IMG_0003.jpeg?resize=609%2C609&ssl=1",
+  "page": "https://blockclubchicago.org/2026/11/20/31st-ward-ald-felix-cardona-up-against-2-challengers-in-reelection-bid/",
+  "credit": "Provided/Facebook (via Block Club Chicago)"
+ },
+ "alderperson-ward-35|Omari Bektemba": {
+  "url": "https://run.imgix.net/178d2199-bd69-4981-b543-52455e4841c5/ac059b07-1fc5-4423-ba2e-da738797a291/ac059b07-1fc5-4423-ba2e-da738797a291.jpg?ixlib=js-3.8.0&bri=0&con=0&sat=0&high=0&shad=0&usm=0&rect=0%2C53%2C1536%2C1536&auto=compress%2Cformat&fit=fillmax&w=640&q=75&s=2c3a28a594063a1095b7025f0b82a249",
+  "page": "https://www.omari-for-35.com/",
+  "credit": "Neighbors for Omari (campaign website)"
+ },
+ "alderperson-ward-48|Justin Carmien": {
+  "url": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/11/780727447_28131487359847960_3005220840381731723_n-1024x1024.jpg?resize=1024%2C1024&ssl=1",
+  "page": "https://blockclubchicago.org/2026/11/10/ald-leni-manaa-hoppenworth-to-face-2-challengers-in-48th-ward-race/",
+  "credit": "Facebook (via Block Club Chicago)"
+ },
+ "alderperson-ward-49|Dongbo Mark Su": {
+  "url": "https://i0.wp.com/bcc-newspack.s3.amazonaws.com/uploads/2026/03/mark-su.png?resize=960%2C956&ssl=1",
+  "page": "https://blockclubchicago.org/2026/11/10/ald-maria-hadden-to-face-3-challengers-in-49th-ward-race/",
+  "credit": "Provided (via Block Club Chicago)"
+ },
+ "police-district-council-17|Lisa Levy": {
+  "url": "https://static.wixstatic.com/media/8b829f_a059a228e0c8431486f17bdc80b8792d~mv2.jpeg/v1/crop/x_1400,y_300,w_2400,h_2400/fill/w_600,h_600,al_c,q_85/levy.jpeg",
+  "page": "https://www.theteamfor17.com/",
+  "credit": "The Team for 17 (Rochford, Levy and Lindley for 17)"
+ },
+ "police-district-council-17|Patrick \"Paddy\" Lindley": {
+  "url": "https://static.wixstatic.com/media/8b829f_1eda2cb56fe04096b9b30fbc00128fa4~mv2.jpeg/v1/crop/x_550,y_350,w_2300,h_2300/fill/w_600,h_600,al_c,q_85/lindley.jpeg",
+  "page": "https://www.theteamfor17.com/",
+  "credit": "The Team for 17 (Rochford, Levy and Lindley for 17)"
+ },
+ "police-district-council-19|Ridge Knapp": {
+  "url": "https://images.squarespace-cdn.com/content/v1/632f2fade168262ba8279346/7a721f0a-5391-47ef-baf0-311d6db373c6/DSC04091.jpeg",
+  "page": "https://www.19thtogether.com/",
+  "credit": "Neighbors for 19th District Council (19thtogether.com)"
  }
 }
