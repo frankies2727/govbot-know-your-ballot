@@ -260,6 +260,8 @@ Every race, candidate, judge and measure has a **Report a mistake** link. It ope
 
 **Setup:** set one secret in Vercel (Settings → Environment Variables): `GITHUB_REPORT_TOKEN`, a fine-grained token with **Issues: read and write** on this repository only. Without it, the form offers GitHub's own issue form instead.
 
+**Something hard to use?** [ACCESSIBILITY.md](ACCESSIBILITY.md) says what the site does for accessibility, what it doesn't yet, and how to report a barrier (email chn.govbot@gmail.com, or the "Accessibility barrier" issue form).
+
 <details>
 <summary><b>🔎 Search engines and AI assistants</b></summary>
 

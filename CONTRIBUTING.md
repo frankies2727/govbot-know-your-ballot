@@ -16,7 +16,7 @@ Run the five questions from [CLAUDE.md](CLAUDE.md) on your change and say what y
 
 1. Is it built in the most secure way? (No secrets; outside text rendered as text.)
 2. Is it built in the most efficient way?
-3. What regressions could it introduce? Prove it: `npm run lint`, `npm run build`, and click through both themes on a phone and a desktop.
+3. What regressions could it introduce? Prove it: `npm run lint`, `npm run build`, and click through both themes on a phone and a desktop. Include accessibility: keyboard alone, names a screen reader can read, 4.5:1 text contrast, reduced motion ([ACCESSIBILITY.md](ACCESSIBILITY.md)).
 4. Is there dead code, duplicate logic or an unused component?
 5. Is anything more complicated than it needs to be?
 

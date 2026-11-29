@@ -9,7 +9,9 @@ say what you found when you report back:
    browser; outside text escaped before it hits the page.
 2. **Is it built in the most efficient way?**
 3. **What regressions could it introduce?** Check the other pages, links and
-   features that touch the same data or helper, both themes, phone + desktop.
+   features that touch the same data or helper, both themes, phone + desktop,
+   and accessibility: keyboard alone, names a screen reader can read, 4.5:1
+   text contrast, reduced motion (ACCESSIBILITY.md).
    Prove it: run the tests (`npm run lint`, `npm run build`) and click through
    in a browser.
 4. **Is there dead code, duplicate logic or an unused component?** Delete
