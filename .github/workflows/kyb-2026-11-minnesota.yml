@@ -1,16 +1,16 @@
 name: Daily data · 2026-11 Minnesota
 
-# Rebuilds src/data/minnesota (candidates from Ballotpedia and Wikipedia, FEC
-# money, Census maps) and the election's results. See scripts/state.mjs and
-# scripts/minnesota/config.mjs.
+# After the Nov 3, 2026 election: refreshes the Secretary of State's results
+# only. The ballot itself is final and no longer rebuilt (run
+# `node scripts/state.mjs minnesota` by hand if it ever needs a fix).
 # Commits the result; Vercel redeploys the site from main. One workflow per
 # election, so each can be run, paused (Actions → this workflow → Disable) or
 # retired on its own.
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '47 11 * * *' # daily, ~7am St. Paul
+  # Retired (no daily schedule): the results have been final since the state
+  # canvass on Nov 24, 2026. Run it by hand (Actions → Run workflow) if needed.
 
 permissions:
   contents: write
@@ -27,11 +27,6 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: ./.github/actions/kyb-setup
-        with:
-          photos: true
-
-      - name: Build ballot data
-        run: node scripts/state.mjs minnesota
 
       # The Secretary of State's results files, matched to our races
       # (scripts/results.mjs). Fail-soft.
@@ -40,5 +35,5 @@ jobs:
 
       - uses: ./.github/actions/kyb-commit
         with:
-          paths: src/data/minnesota public/kyb-photos/minnesota
+          paths: src/data/minnesota/results.json
           message: 'Daily data: 2026-11 Minnesota'

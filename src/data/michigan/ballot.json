@@ -9715,7 +9715,13 @@
       "x": "https://x.com/JoshBurnsForMI",
       "linkedin": "https://www.linkedin.com/in/joshuadburns"
      },
-     "website": "https://joshburns.me/"
+     "website": "https://joshburns.me/",
+     "photo": {
+      "file": "kyb-photos/michigan/josh-burns-sldu-21.jpg",
+      "credit": "Josh Burns (their campaign site)",
+      "link": "https://joshburns.me/",
+      "from": "https://joshburns.me/joshburns-profile.jpg"
+     }
     }
    ],
    "writeIn": true,

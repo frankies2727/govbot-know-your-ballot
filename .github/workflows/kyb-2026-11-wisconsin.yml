@@ -8,8 +8,8 @@ name: Daily data · 2026-11 Wisconsin
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '53 11 * * *' # daily, ~7am Madison
+  # Retired after the Nov 3, 2026 election (no daily schedule): the ballot is
+  # final. Run it by hand (Actions → Run workflow) only to fix something.
 
 permissions:
   contents: write
