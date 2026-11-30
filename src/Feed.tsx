@@ -41,11 +41,16 @@ const KINDS: { id: Kind | 'all'; label: string; color: string }[] = [
 const KIND_LABEL: Record<Kind, string> = { ballot: 'Ballot', news: 'News', social: 'Social', official: 'Official', campaign: 'Campaign', money: 'Finances', bill: 'Bill', date: 'Key date' };
 
 const day = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric' });
-const when = (iso: string) => day.format(new Date(iso.length === 10 ? `${iso}T12:00:00` : iso));
+const dayYear = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+/** "Nov 26" this year, "Feb 23, 2027" any other year (key dates and old stories run across New Year). */
+const when = (iso: string) => {
+  const d = new Date(iso.length === 10 ? `${iso}T12:00:00` : iso);
+  return (d.getFullYear() === new Date().getFullYear() ? day : dayYear).format(d);
+};
 
 // A read time shows in Chicago time ("Nov 26, 2026, 3:42 PM CST"); a bare day as the day.
 const central = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/Chicago', timeZoneName: 'short' });
-const asOfText = (at: string) => (at.includes('T') ? central.format(new Date(at)) : longDate(at).replace(/^\w+, /, ''));
+export const asOfText = (at: string) => (at.includes('T') ? central.format(new Date(at)) : longDate(at).replace(/^\w+, /, ''));
 
 const safe = (u?: string) => (u && /^https:\/\//.test(u) ? u : undefined);
 

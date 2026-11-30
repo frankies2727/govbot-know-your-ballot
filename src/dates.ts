@@ -38,8 +38,8 @@ export const CITY_2027: KeyDate[] = [
 export const forVoter = (dates: KeyDate[], chicago: boolean) =>
   dates.filter((d) => !d.only || d.only === (chicago ? 'chicago' : 'suburbs'));
 
-const short = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', timeZone: 'UTC' });
-/** "Tue, Nov 3" for a YYYY-MM-DD date. */
+const short = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+/** "Tue, Nov 3, 2026" for a YYYY-MM-DD date: key dates run across New Year, so the year is always said. */
 export const dayLabel = (iso: string) => short.format(new Date(`${iso}T00:00:00Z`));
 
 // A plain .ics so the reminder lands in whatever calendar the voter uses.

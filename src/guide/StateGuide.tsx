@@ -5,7 +5,7 @@ import { BrowsingBadge, BrowsingNotice, Confetti, HowBallotWorks, Locating, Prog
 import { Group } from '../Calendar';
 import { GUIDES, guideUrl } from '../hosts';
 import { routeHref } from '../lib/router';
-import { billItems, billUrl, changeItems, dateItems, Feed, type FeedItem, moneyItems, newsItems, sourceItems } from '../Feed';
+import { asOfText, billItems, billUrl, changeItems, dateItems, Feed, type FeedItem, moneyItems, newsItems, sourceItems } from '../Feed';
 import { Laws } from '../Laws';
 import { ElectionTimeline } from './Timeline';
 import { Headliners } from '../Headliners';
@@ -422,7 +422,8 @@ export function StateGuide({ spec }: { spec: GuideSpec }) {
                 {wide && tools}
               </div>
             </div>
-              <div className="pt-5"><ElectionHeader date={data.election.date} name={copy.electionName} /></div>
+              <div className="pt-5 space-y-2"><ElectionHeader date={data.election.date} name={copy.electionName} />
+                {dataAsOf && <p className="inline-block rounded-full border-2 border-[var(--gb-blue-hi)] px-3 py-0.5 text-sm font-bold">Data as of {asOfText(dataAsOf)}</p>}</div>
               {!wide && <div className="pt-3"><ProgressLine done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} />{tools}</div>}
               {!wide && !saved.place && <BrowsingBadge region={region} onAddAddress={changeAddress} />}
             <div className="lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8 lg:items-start pt-4">
@@ -643,6 +644,7 @@ function Landing({ spec, everything, ballotHref, address, setAddress, status, on
           <p className="font-semibold">
             {daysLeft < 0 ? 'Election Day was ' : 'Election Day: '}{dayOf(data.election.date)}{daysLeft > 0 ? <> · <span className="rounded-full bg-[var(--gb-primary)] px-2.5 py-0.5 font-bold text-[var(--gb-on-primary)]">{daysLeft} days to go</span></> : daysLeft === 0 ? ' · Today!' : ''}
           </p>
+          {dataAsOf && <p className="inline-block rounded-full border-2 border-[var(--gb-blue-hi)] px-3 py-0.5 text-sm font-bold">Data as of {asOfText(dataAsOf)}</p>}
           <ul className="space-y-1 text-[15px] leading-relaxed max-w-[62ch]" aria-label={daysLeft < 0 ? 'What was on the ballot' : 'What you’ll vote on'}>
             {copy.bullets.map((b) => <li key={b} className="flex gap-2"><span aria-hidden="true" className="font-black text-[var(--gb-primary)]">&gt;</span><span>{b}</span></li>)}
           </ul>

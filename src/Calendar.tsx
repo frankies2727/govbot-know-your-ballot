@@ -20,7 +20,7 @@ export function Group({ title, dates, now, info }: { title: string; dates: KeyDa
           const days = daysUntil(d.date, now);
           return (
             <li key={d.id} className="flex items-center gap-3 px-4 py-3">
-              <div className="w-20 shrink-0">
+              <div className="w-24 shrink-0">
                 <p className="font-black text-[var(--gb-text)] leading-tight">{dayLabel(d.date).replace(/^\w+, /, '')}</p>
                 <p className={`text-sm font-bold ${days <= 1 ? 'text-[var(--gb-amber-hi)]' : 'text-[var(--gb-text)]'}`}>{when(days)}</p>
               </div>
