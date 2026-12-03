@@ -83,6 +83,17 @@ export const ANNOUNCED = [
   { race: 'village-trustee', name: 'Jim Farrell', source: 'https://www.oakpark.com/2026/09/14/jim-farrell-campaign/' },
   { race: 'village-trustee', name: 'Joseph Beer', source: 'https://www.oakpark.com/2026/09/29/joseph-beer-election/' },
   { race: 'village-trustee', name: 'Cory Wesley', source: 'https://www.oakpark.com/2026/11/10/cory-wesley-campaign-announcement/' },
+  // The Journal's list of the official candidates once filing closed (Nov 24, 2026).
+  { race: 'library-trustee', name: 'Kristina Rogers', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'library-trustee', name: 'Melanie Weiss', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'library-trustee', name: 'Bruce Brigell', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'library-trustee', name: 'Colette Marie Morrow', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'library-trustee', name: 'James Madigan', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'park-commissioner', name: 'Jack Alexander Kleinhans Eskin', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'park-commissioner', name: 'Kathleen “Kassie” Porreca', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'park-commissioner', name: 'Laura Stamp', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'park-commissioner', name: 'Jason Funk', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  { race: 'park-commissioner', name: 'Laura Adden', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
 ];
 
 /** The news article each candidate on file announced in, when there is one. */
