@@ -971,6 +971,10 @@
    {
     "text": "She is not listed among the current members on Triton College's Board of Trustees page, whose seats ending in 2027 are held by Tracy Jennings and Mark R. Stephens.",
     "source": "https://www.triton.edu/about/administration/board-of-trustees.html"
+   },
+   {
+    "text": "A lottery on Dec. 1, 2026 set the ballot order for the Triton College Trustee candidates who all filed at the same time on Nov. 16, 2026, at 8 a.m. It placed her second, after Bart Allan Smith and ahead of Tracy Jennings.",
+    "source": "https://www.triton.edu/images_documents/contentassets/board-of-trustees-documents/lottery_results_2026a.pdf"
    }
   ],
   "priorities": [],
@@ -985,9 +989,15 @@
     "title": "Board of Trustees",
     "publisher": "Triton College",
     "url": "https://www.triton.edu/about/administration/board-of-trustees.html"
+   },
+   {
+    "title": "Lottery Results",
+    "publisher": "Triton College",
+    "date": "2026-12-01",
+    "url": "https://www.triton.edu/images_documents/contentassets/board-of-trustees-documents/lottery_results_2026a.pdf"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-03"
  },
  "d97-board|Cheree Moore": {
   "facts": [
@@ -1863,7 +1873,7 @@
   ],
   "asOf": "2026-11-29"
  },
- "park-commissioner|Kassie Porreca": {
+ "park-commissioner|Kathleen “Kassie” Porreca": {
   "facts": [
    {
     "text": "Secretary of the Park District of Oak Park Board of Commissioners. The Park District's bio gives her name as Kathleen Porreca.",
@@ -1888,6 +1898,22 @@
    {
     "text": "Wednesday Journal's Nov. 24, 2026 list of official candidates names her (as Kathleen \"Kassie\" Porreca) as the only incumbent among five park district commissioner candidates.",
     "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Wednesday Journal's Nov. 24, 2026 list of official candidates names her as the only incumbent among five candidates for three positions on the Oak Park park district board.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Secretary of the Park District of Oak Park Board of Commissioners. She was first elected in April 2015 and re-elected in 2019 and 2023 to four-year terms.",
+    "source": "https://pdop.org/welcome/board-of-commissioners/"
+   },
+   {
+    "text": "A school administrator who moved to Oak Park in 2008. She served on the Park District Citizen Committee from 2011 to 2015 and on the Park District Comprehensive Plan Committee in 2010.",
+    "source": "https://pdop.org/welcome/board-of-commissioners/"
+   },
+   {
+    "text": "Received Master Board Member recognition from the Illinois Association of Park Districts in January 2019.",
+    "source": "https://pdop.org/welcome/board-of-commissioners/"
    }
   ],
   "priorities": [
@@ -1905,6 +1931,18 @@
    },
    {
     "text": "Balancing many uses on limited green space in a dense village (2023).",
+    "source": "https://www.activisttoolkit.org/kassie-porreca-2023-oak-park-park-district-commissioner"
+   },
+   {
+    "text": "Finding new ways to enhance offerings for all residents while being financially responsible, including reaching age and demographic groups the district's programs don't yet reach (from her 2023 campaign).",
+    "source": "https://www.activisttoolkit.org/kassie-porreca-2023-oak-park-park-district-commissioner"
+   },
+   {
+    "text": "Following the strategic plan's areas of focus: agency excellence, equity, financial responsibility and planning wisely (from her 2023 campaign).",
+    "source": "https://www.activisttoolkit.org/kassie-porreca-2023-oak-park-park-district-commissioner"
+   },
+   {
+    "text": "Balancing many uses on very limited green space in a village as dense as Chicago (from her 2023 campaign).",
     "source": "https://www.activisttoolkit.org/kassie-porreca-2023-oak-park-park-district-commissioner"
    }
   ],
@@ -1952,7 +1990,7 @@
     "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-03"
  },
  "library-trustee|Kristina Rogers": {
   "facts": [
@@ -2831,6 +2869,10 @@
    {
     "text": "He is not listed among the current members on Triton College's Board of Trustees page, whose seats ending in 2027 are held by Tracy Jennings and Mark R. Stephens.",
     "source": "https://www.triton.edu/about/administration/board-of-trustees.html"
+   },
+   {
+    "text": "A lottery on Dec. 1, 2026 set the ballot order for the Triton College Trustee candidates who all filed at the same time on Nov. 16, 2026, at 8 a.m. It placed him first, ahead of Nubia Duarte and Tracy Jennings.",
+    "source": "https://www.triton.edu/images_documents/contentassets/board-of-trustees-documents/lottery_results_2026a.pdf"
    }
   ],
   "priorities": [],
@@ -2845,8 +2887,273 @@
     "title": "Board of Trustees",
     "publisher": "Triton College",
     "url": "https://www.triton.edu/about/administration/board-of-trustees.html"
+   },
+   {
+    "title": "Lottery Results",
+    "publisher": "Triton College",
+    "date": "2026-12-01",
+    "url": "https://www.triton.edu/images_documents/contentassets/board-of-trustees-documents/lottery_results_2026a.pdf"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-03"
+ },
+ "library-trustee|Melanie Weiss": {
+  "facts": [
+   {
+    "text": "Filed for one of three open Oak Park Public Library Board of Trustees seats on the April 6, 2027 ballot. She is one of five official candidates.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "She filed at the opening of the filing period, so she was set for the Dec. 1, 2026 lottery for the top library ballot position, along with trustee Kristina Rogers.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "library-trustee|Bruce Brigell": {
+  "facts": [
+   {
+    "text": "Filed for one of three open Oak Park Public Library Board of Trustees seats on the April 6, 2027 ballot. He is one of five official candidates.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Ran for the library board in 2025 and was not elected.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Described as a retired librarian in Wednesday Journal's 2025 candidate questionnaire. He listed his political experience as campus coordinator for the Massachusetts Public Interest Research Group, member of the Marshfield, Mass. Democratic Town Committee, and member of the ACLU.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "Listed his community experience as president and treasurer of the Mews of Oak Park Condominium Board (2025).",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "Said in 2025 that, as a long-time library professional, he brings experience in public library management and finance, including managing library budgets.",
+    "source": "https://activisttoolkit.squarespace.com/bruce-c-brigell-2025-oak-park-library-board"
+   }
+  ],
+  "priorities": [
+   {
+    "text": "(2025 race) Would have the board and the library director communicate regularly and give feedback, from orientation through regular performance evaluations.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "(2025 race) Would have the library appraise its spaces and services, including upgrading the Veterans Room for performances and public events.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "(2025 race) Says politically organized book-banning campaigns should be rejected; the library already has a review process for book challenges from community members.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "(2025 race) Would resist outside attempts to erode the library's equity, inclusion and diversity principles.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "(2025 race) Wants the library to teach critical thinking and information literacy in an age of AI and deep fakes.",
+    "source": "https://activisttoolkit.squarespace.com/bruce-c-brigell-2025-oak-park-library-board"
+   }
+  ],
+  "quotes": [
+   {
+    "text": "The abrupt termination of the library director last year provided the impetus for my candidacy.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "The library is one of the few places in the community where all are welcome without membership or purchase.",
+    "source": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "text": "The decisions of the Library Board should be based on an evidence-based analysis of the facts of the topic in question.",
+    "source": "https://activisttoolkit.squarespace.com/bruce-c-brigell-2025-oak-park-library-board"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "title": "Bruce Brigell, Retired Librarian",
+    "publisher": "Wednesday Journal",
+    "date": "2025-03-10",
+    "url": "https://www.oakpark.com/2025/03/10/bruce-brigell-retired-librarian/"
+   },
+   {
+    "title": "Bruce C. Brigell | 2025 Oak Park Library Board",
+    "publisher": "Oak Park Activist Toolkit",
+    "date": "2025",
+    "url": "https://activisttoolkit.squarespace.com/bruce-c-brigell-2025-oak-park-library-board"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "library-trustee|Colette Marie Morrow": {
+  "facts": [
+   {
+    "text": "Filed for one of three open Oak Park Public Library Board of Trustees seats on the April 6, 2027 ballot. She is one of five official candidates.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "library-trustee|James Madigan": {
+  "facts": [
+   {
+    "text": "Filed for one of three open Oak Park Public Library Board of Trustees seats on the April 6, 2027 ballot. He is one of five official candidates.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Was the long-time deputy director of the Oak Park Public Library.",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "text": "Joined the Oak Park Public Library in 1994 as Coordinator of Administrative and Community Services. He later held several assistant director posts and became deputy director. After a quarter-century at the library, he was set to retire on Feb. 8, 2019.",
+    "source": "http://www.dom.edu/alumni/news/2019/jim-madigan"
+   },
+   {
+    "text": "A Dominican University alumnus (class of 1974; MLIS 2000). When he retired, the library created the Jim Madigan Oak Park Library Staff Education Fund with the Oak Park and River Forest Community Foundation.",
+    "source": "http://www.dom.edu/alumni/news/2019/jim-madigan"
+   },
+   {
+    "text": "His library job covered financial planning, budgeting and community outreach. He was closely involved in planning the new main library on Lake Street, including work to pass the referendum. He was project manager for the Maze branch renovation. One of the projects he is most proud of is the 2016 One Book/One Oak Park.",
+    "source": "https://www.oakpark.com/2022/07/05/from-librarian-to-poet-jim-madigan-invents-retirement/"
+   },
+   {
+    "text": "Before the library, he was briefly a corporate banker in the 1980s. He then managed the video collection at Facets Multimedia in Chicago, later becoming assistant director, and spent three years as executive director of an Easter Seals center in Oak Park.",
+    "source": "https://www.oakpark.com/2022/07/05/from-librarian-to-poet-jim-madigan-invents-retirement/"
+   },
+   {
+    "text": "Since retiring he has written poetry. As of 2022 he was working toward a master's in creative writing at the University of Illinois Chicago, where he received the inaugural Michael Anania Poetry Prize in late April 2022.",
+    "source": "https://www.oakpark.com/2022/07/05/from-librarian-to-poet-jim-madigan-invents-retirement/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [
+   {
+    "text": "Retirement is an opportunity to reinvent yourself.",
+    "source": "https://www.oakpark.com/2022/07/05/from-librarian-to-poet-jim-madigan-invents-retirement/"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   },
+   {
+    "title": "Jim Madigan ’74, MLIS ’00 honored by Oak Park Library",
+    "publisher": "Dominican University",
+    "date": "2019-02-05",
+    "url": "http://www.dom.edu/alumni/news/2019/jim-madigan"
+   },
+   {
+    "title": "From librarian to poet, Jim Madigan invents retirement",
+    "publisher": "Wednesday Journal",
+    "date": "2022-07-05",
+    "url": "https://www.oakpark.com/2022/07/05/from-librarian-to-poet-jim-madigan-invents-retirement/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "park-commissioner|Jack Alexander Kleinhans Eskin": {
+  "facts": [
+   {
+    "text": "Listed by Wednesday Journal as one of five official candidates for three positions on the Oak Park park district board in the 2027 municipal election; he is not an incumbent (Kassie Porreca is the only one).",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "park-commissioner|Laura Stamp": {
+  "facts": [
+   {
+    "text": "Listed by Wednesday Journal as one of five official candidates for three positions on the Oak Park park district board in the 2027 municipal election; she is not an incumbent (Kassie Porreca is the only one).",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "park-commissioner|Jason Funk": {
+  "facts": [
+   {
+    "text": "Listed by Wednesday Journal as one of five official candidates for three positions on the Oak Park park district board in the 2027 municipal election; he is not an incumbent (Kassie Porreca is the only one).",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
+ },
+ "park-commissioner|Laura Adden": {
+  "facts": [
+   {
+    "text": "Listed by Wednesday Journal as one of five official candidates for three positions on the Oak Park park district board in the 2027 municipal election; she is not an incumbent (Kassie Porreca is the only one).",
+    "source": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Official list of candidates for Oak Park 2027 municipal election",
+    "publisher": "Wednesday Journal",
+    "date": "2026-11-24",
+    "url": "https://www.oakpark.com/2026/11/24/2027-election-candidates/"
+   }
+  ],
+  "asOf": "2026-12-03"
  }
 }
