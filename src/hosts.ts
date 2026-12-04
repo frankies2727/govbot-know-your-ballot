@@ -37,4 +37,5 @@ export function guideUrl(id: GuideId): string {
 }
 
 /** govbot's legislation explorer: `#state=il&q=<name>` lists every bill carrying a name. */
-export const GOVBOT_LEGISLATION = 'https://chihacknight.github.io/govbot/dashboard/legislation.html';
+/** Govbot Explore Bills: every bill Govbot tracks (moved from govbot's dashboard/legislation.html, Dec 2026). */
+export const GOVBOT_LEGISLATION = 'https://frankies2727.github.io/govbot-explore-bills/';

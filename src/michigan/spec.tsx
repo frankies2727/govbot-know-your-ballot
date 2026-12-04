@@ -34,7 +34,7 @@ const sources = (d: StateData): SourceCard[] => {
       links: [['LWV Michigan', s.proposals.lwv], ['Ballotpedia', s.proposals.ballotpedia]] },
     { emoji: '🏛️', title: 'Lansing bills', status: 'Live · from govbot',
       body: 'Michigan bills on elections and schools with action in the last six months, plus the newest of the rest, from govbot’s open legislation data.',
-      links: [['govbot', 'https://chihacknight.github.io/govbot/dashboard/legislation.html']] },
+      links: [['govbot', 'https://frankies2727.github.io/govbot-explore-bills/']] },
     { emoji: '🗺️', title: 'District maps', status: 'Live',
       body: 'Congressional districts (120th Congress), the 2026 Michigan Senate and House maps and county lines from the Census Bureau. Your county sets your Court of Appeals district (MCL 600.302).',
       links: [['Census TIGERweb', 'https://tigerweb.geo.census.gov/']] },

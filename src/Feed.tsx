@@ -5,6 +5,7 @@ import type { Briefs } from './briefs';
 import type { Change, Law, NewsItem, Race } from './types';
 import type { KeyDate } from './dates';
 import { longDate } from './seo/format';
+import { GOVBOT_LEGISLATION } from './hosts';
 
 // "News Feed": one feed of everything that moved lately, newest first, each
 // item dated and sourced. Ballot changes the daily refresh noticed, news
@@ -56,7 +57,7 @@ const safe = (u?: string) => (u && /^https:\/\//.test(u) ? u : undefined);
 
 /** The bill's own card in govbot's catalog (its state's catalog opens underneath), else the legislature's page. */
 export const billUrl = (b: Law) => (b.state && b.session
-  ? `https://chihacknight.github.io/govbot/dashboard/legislation.html#bill=${[b.state, b.session, b.id].map(encodeURIComponent).join('~')}`
+  ? `${GOVBOT_LEGISLATION}#bill=${[b.state, b.session, b.id].map(encodeURIComponent).join('~')}`
   : safe(b.url));
 
 /** What a daily-refresh change says, and who it comes from. */

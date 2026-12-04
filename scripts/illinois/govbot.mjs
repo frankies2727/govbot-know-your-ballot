@@ -27,7 +27,7 @@ const aboutBallot = (b) => (BALLOT.test(b.title) && !LEGAL_SENSE.test(b.title)) 
 
 const keep = (o, keys) => Object.fromEntries(keys.filter((k) => o[k] != null).map((k) => [k, o[k]]));
 
-// state + session + id is the bill's key in govbot's catalog (legislation.html#bill=…).
+// state + session + id is the bill's key in govbot's catalog (Govbot Explore Bills' #bill=…).
 const LAW_FIELDS = ['state', 'session', 'id', 'title', 'url', 'tags', 'latest_action', 'latest_action_desc', 'hearing'];
 
 /** `state`'s bills with action in the last six months that bear on the ballot (see `aboutBallot`), newest first. */

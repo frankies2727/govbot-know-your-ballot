@@ -34,7 +34,7 @@ const sources = (d: StateData): SourceCard[] => {
       links: [['Ballotpedia', s.proposals.ballotpedia], ['Elections Commission', s.proposals.official]] },
     { emoji: '🏛️', title: 'Madison bills', status: 'Live · from govbot',
       body: 'Wisconsin bills on elections and schools with action in the last six months, plus the newest of the rest, from govbot’s open legislation data.',
-      links: [['govbot', 'https://chihacknight.github.io/govbot/dashboard/legislation.html']] },
+      links: [['govbot', 'https://frankies2727.github.io/govbot-explore-bills/']] },
     { emoji: '🗺️', title: 'District maps', status: 'Live',
       body: 'Congressional districts (120th Congress), the 2024 Wisconsin Senate and Assembly maps and county lines from the Census Bureau.',
       links: [['Census TIGERweb', 'https://tigerweb.geo.census.gov/']] },
