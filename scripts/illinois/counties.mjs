@@ -4,7 +4,7 @@
 // from the Census county map (actions/scrape-maps in
 // github.com/chihacknight/govbot) and publishes it in maps.json.
 
-const GOVBOT_MAPS = 'https://chihacknight.github.io/govbot/dashboard/maps.json';
+const GOVBOT_MAPS = 'https://getgovbot.org/dashboard/maps.json';
 const KIND = { us_house: 'cd', il_senate: 'sldu', il_house: 'sldl' };
 
 /** govbot's districts -> { "DuPage": ["cd:6", "sldu:21", ...], ... }, counties A–Z, districts in map order. */

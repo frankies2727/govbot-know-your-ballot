@@ -81,7 +81,7 @@ export function audit(races, members) {
   return log;
 }
 
-const ROSTER = 'https://chihacknight.github.io/govbot/dashboard/people.json';
+const ROSTER = 'https://getgovbot.org/dashboard/people.json';
 /** The state's sitting legislators, for `audit`; [] when the roster can't be read (the name checks then only use what's on the ballot). */
 export async function rosterMembers(state) {
   try {

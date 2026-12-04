@@ -107,7 +107,7 @@ export function jsonLd(site: string, f: StatePage | null, desc: string, states: 
   const website = { '@type': 'WebSite', '@id': `${site}/#website`, name: 'Govbot Know Your Ballot', url: `${site}/`, description: desc, inLanguage: 'en' };
   const org = {
     '@type': 'Organization', '@id': `${site}/#org`, name: 'Govbot Know Your Ballot', url: `${site}/`,
-    sameAs: ['https://github.com/frankies2727/govbot-know-your-ballot', 'https://chihacknight.github.io/govbot/'],
+    sameAs: ['https://github.com/frankies2727/govbot-know-your-ballot', 'https://getgovbot.org/'],
   };
   if (!f) {
     return { '@context': 'https://schema.org', '@graph': [website, org, { '@type': 'WebPage', '@id': `${site}/`, url: `${site}/`, name: 'Govbot Know Your Ballot', description: desc, isPartOf: { '@id': `${site}/#website` }, mainEntity: { '@type': 'FAQPage', mainEntity: homeFaq().map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } }, { '@type': 'ItemList', name: 'State guides', itemListElement: states.map((s, i) => ({ '@type': 'ListItem', position: i + 1, name: `Know Your ${s.name} Ballot`, url: `${site}/${s.slug}` })) }] };

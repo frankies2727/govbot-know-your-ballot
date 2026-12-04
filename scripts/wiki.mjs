@@ -11,7 +11,7 @@
 
 import { namesAgree } from './ballotpedia-profiles.mjs';
 
-export const ROSTER = 'https://chihacknight.github.io/govbot/dashboard/people.json';
+export const ROSTER = 'https://getgovbot.org/dashboard/people.json';
 const WIKI = 'https://en.wikipedia.org/w/index.php?action=raw&title=';
 const UA = 'chihacknight-civic-data/1.0 (https://github.com/frankies2727/frankie-labs; chn.govbot@gmail.com)';
 

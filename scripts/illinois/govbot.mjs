@@ -4,10 +4,10 @@
 // files twice a day; we keep only the slices (they run to megabytes whole).
 // https://github.com/chihacknight/govbot
 
-export const GOVBOT_ELECTIONS = 'https://chihacknight.github.io/govbot/dashboard/elections.json';
+export const GOVBOT_ELECTIONS = 'https://getgovbot.org/dashboard/elections.json';
 // A state's bills (govbot's legislation data): il_recent.json is Illinois'
 // bills with recent activity (~1.5 MB); other states have <state>.json whole.
-const GOVBOT_BILLS = 'https://chihacknight.github.io/govbot/dashboard/bills/';
+const GOVBOT_BILLS = 'https://getgovbot.org/dashboard/bills/';
 // Bills with action in the last six months that bear on the ballot: the
 // title has to say so (govbot's topic tags are keyword-based and, in
 // Michigan, label crime and sentencing bills "elections & voting"), or the

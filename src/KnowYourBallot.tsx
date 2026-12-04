@@ -61,7 +61,7 @@ const ELECTION_AUTHORITIES = 'https://www.elections.il.gov/ElectionOperations/El
 // govbot's list of every Illinois race, for browsing beyond Cook. When this
 // guide takes over govbot's elections.html, point this at the old page's new
 // name (elections-classic.html).
-const GOVBOT_ALL_RACES = 'https://chihacknight.github.io/govbot/dashboard/elections.html';
+const GOVBOT_ALL_RACES = 'https://getgovbot.org/dashboard/elections.html';
 // Illinois' 102 counties, from govbot's district maps; Cook first, the rest A–Z.
 const COUNTIES = data.counties ? ['Cook', ...Object.keys(data.counties).filter((c) => c !== 'Cook')] : [];
 const COUNTY_KEY = 'kyb-il-county';
@@ -835,7 +835,7 @@ function Landing({ address, setAddress, status, onSubmit, onLocate, onBrowse, on
             <span className="text-sm font-black uppercase tracking-[0.18em]">Beyond your ballot</span>
             <span className="h-[3px] flex-1 rounded-full bg-[var(--gb-text)]" />
           </div>
-          <Laws laws={data.govbot.laws} state={{ code: 'IL', name: 'Illinois', capital: 'Springfield', rss: 'https://chihacknight.github.io/govbot/dashboard/elections/springfield.xml' }} />
+          <Laws laws={data.govbot.laws} state={{ code: 'IL', name: 'Illinois', capital: 'Springfield', rss: 'https://getgovbot.org/dashboard/elections/springfield.xml' }} />
           <NextElectionNote city={data.govbot.city} listAsOf={data.govbot.cityList?.asOf} />
         </div>
       </div>

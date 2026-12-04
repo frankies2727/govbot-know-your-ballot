@@ -1,7 +1,7 @@
 # 🗳️ Govbot Know Your Ballot
 
 **Your exact ballot by address: every race, judge and question explained, who's running and who's funding them.**
-Free, open source, nonpartisan. Built on [Govbot](https://chihacknight.github.io/govbot/), Chi Hack Night's open civic data.
+Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi Hack Night's open civic data.
 
 [![Live site](public/badges/live-site.svg)](https://govbot-know-your-ballot.vercel.app)
 [![Last data refresh](public/badges/data-refreshed.svg)](https://github.com/frankies2727/govbot-know-your-ballot/commits/main)

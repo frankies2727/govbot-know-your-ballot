@@ -180,7 +180,7 @@ export function KybHome() {
             <div className="max-w-[56ch] space-y-5 text-[17px] leading-relaxed">
               <p>Everything shown comes from an official or documented public source, named next to it. Nothing is rated or editorialized.</p>
               <p>You can bring a state here sooner by researching where its candidate lists, campaign money and district maps live, adding a photo, translating a guide, or telling us when something is wrong. No code needed. <a className={LINK} href={`${REPO}/blob/main/CONTRIBUTING.md`} target="_blank" rel="noopener">How to contribute</a> or <a className={LINK} href={`${REPO}/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22`} target="_blank" rel="noopener">pick something to help with</a>.</p>
-              <p className="text-[15px]"><a className={LINK} href="https://chihacknight.github.io/govbot/" target="_blank" rel="noopener">Built on Govbot</a>, Chi Hack Night&rsquo;s open civic data.</p>
+              <p className="text-[15px]"><a className={LINK} href="https://getgovbot.org/" target="_blank" rel="noopener">Built on Govbot</a>, Chi Hack Night&rsquo;s open civic data.</p>
             </div>
           </section>
         </div>

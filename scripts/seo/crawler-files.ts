@@ -66,7 +66,7 @@ export function llmsTxt(site: string, states: StateFacts[], candidateExample?: s
     '',
     `- [Home](${site}/): pick a state.`,
     `- [Full text for AI assistants](${site}/llms-full.txt): every state's key dates, statewide races with candidates, what each office does, ballot questions and how the ballot works, in one file.`,
-    '- [Govbot](https://chihacknight.github.io/govbot/): the open civic data this is built on, from Chi Hack Night.',
+    '- [Govbot](https://getgovbot.org/): the open civic data this is built on, from Chi Hack Night.',
     '- [Source code and data pipeline](https://github.com/frankies2727/govbot-know-your-ballot): MIT licensed; corrections and new states welcome.',
     '',
   ].join('\n');

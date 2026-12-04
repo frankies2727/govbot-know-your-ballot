@@ -8,8 +8,8 @@
 
 import { sameName } from '../wiki.mjs';
 
-const GOVBOT_BILLS = 'https://chihacknight.github.io/govbot/dashboard/bills/';
-const ROSTER = 'https://chihacknight.github.io/govbot/dashboard/people.json';
+const GOVBOT_BILLS = 'https://getgovbot.org/dashboard/bills/';
+const ROSTER = 'https://getgovbot.org/dashboard/people.json';
 const SHOW = 5;
 
 const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
