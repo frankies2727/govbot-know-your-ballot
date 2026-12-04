@@ -63,6 +63,16 @@ const SRC = {
  * shows ending in 2027; the Park District's are the three its notice
  * announces, whose holders were elected in 2023.
  */
+/** Seat holders the news reports as not running again, once filing closed. */
+const SCHOOL_FILERS = 'https://www.oakpark.com/2026/11/24/contested-elections-for-april/';
+const LEAVING = {
+  'Cheree Moore': { note: 'Chose not to run again.', source: SCHOOL_FILERS },
+  'Jung Kim': { note: 'Chose not to run again.', source: SCHOOL_FILERS },
+  'Holly Spurlock': { note: 'Chose not to run again.', source: SCHOOL_FILERS },
+  'Tim Brandhorst': { note: 'Decided not to run for a second term.', source: SCHOOL_FILERS },
+  'Jonathan Livingston': { note: 'Decided not to run for a second term.', source: SCHOOL_FILERS },
+};
+
 export const RACES = [
   { id: 'village-trustee', office: 'Village Trustee (3 seats)', section: 'city', voteFor: 3, now: SRC.village, holders: ['Derek Eder', 'Brian D. Straw', 'Cory J. Wesley'] },
   { id: 'd97-board', office: 'District 97 Board of Education, 4-year term (4 seats)', section: 'school', voteFor: 4, now: SRC.d97, holders: ['Cheree Moore', 'Jung Kim', 'Gavin Kearney', 'Holly Spurlock'] },
@@ -94,6 +104,19 @@ export const ANNOUNCED = [
   { race: 'park-commissioner', name: 'Laura Stamp', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
   { race: 'park-commissioner', name: 'Jason Funk', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
   { race: 'park-commissioner', name: 'Laura Adden', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
+  // The Journal's list of school board filers once filing closed (Nov 24, 2026).
+  { race: 'd97-board-2-year', name: 'Gavin Kearney', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'Vincent Gay', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'Patrick Payne', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'James “Jimmy” Woyak', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'Georgina Swanson', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'Toby Harris', source: SCHOOL_FILERS },
+  { race: 'd97-board', name: 'Elise Coleman', source: SCHOOL_FILERS },
+  { race: 'd200-board', name: 'Graham Brisben', source: SCHOOL_FILERS },
+  { race: 'd200-board', name: 'Paul Noble', source: SCHOOL_FILERS },
+  { race: 'd200-board', name: 'Leslie Stephenshaw', source: SCHOOL_FILERS },
+  { race: 'd200-board', name: 'Tania Haigh', source: SCHOOL_FILERS },
+  { race: 'd200-board', name: 'David Nabwangu', source: SCHOOL_FILERS },
 ];
 
 /** The news article each candidate on file announced in, when there is one. */
@@ -181,7 +204,12 @@ async function main() {
     race.incumbents = def.holders.map((name) => {
       const on = race.candidates.find((c) => sameName(c.name, name));
       if (on) on.incumbent = true;
-      return { name, ...(on ? { ballot: 0 } : {}), ...(def.note ? { note: def.note } : {}), source: def.now, asOf: '2026-11-17' };
+      // A holder running for a different seat on the same board (D97's 2-year and 4-year seats).
+      const other = on ? null : races.find((r) => r !== race && r.candidates.some((c) => sameName(c.name, name)));
+      const left = on || other ? null : LEAVING[name];
+      const note = other ? `Running for the ${RACES.find((d) => d.id === other.id).office.replace(/\s*\(.*\)$/, '').split(', ').pop()} instead.` : left?.note ?? def.note;
+      const source = other ? other.candidates.find((c) => sameName(c.name, name)).profile ?? def.now : left?.source ?? def.now;
+      return { name, ...(on ? { ballot: 0 } : {}), ...(note ? { note } : {}), source, asOf: other || left ? '2026-11-24' : '2026-11-17' };
     });
   }
 
