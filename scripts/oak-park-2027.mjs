@@ -42,6 +42,7 @@ const PRECINCTS = `${GIS}/electionSrvcLite/MapServer/1`;
 const DISCLOSURE = 'https://www.elections.il.gov/CampaignDisclosure/CommitteeSearch.aspx';
 const ON_FILE = 'Listed with the State Board';
 const ANNOUNCED_STATUS = 'Announced';
+const CLERK_STATUS = 'Filed with the County Clerk';
 // When this run read its sources (the guide's "Data as of"), and its day.
 const readAt = new Date().toISOString();
 const today = readAt.slice(0, 10);
@@ -104,19 +105,6 @@ export const ANNOUNCED = [
   { race: 'park-commissioner', name: 'Laura Stamp', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
   { race: 'park-commissioner', name: 'Jason Funk', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
   { race: 'park-commissioner', name: 'Laura Adden', source: 'https://www.oakpark.com/2026/11/24/2027-election-candidates/' },
-  // The Journal's list of school board filers once filing closed (Nov 24, 2026).
-  { race: 'd97-board-2-year', name: 'Gavin Kearney', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'Vincent Gay', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'Patrick Payne', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'James “Jimmy” Woyak', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'Georgina Swanson', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'Toby Harris', source: SCHOOL_FILERS },
-  { race: 'd97-board', name: 'Elise Coleman', source: SCHOOL_FILERS },
-  { race: 'd200-board', name: 'Graham Brisben', source: SCHOOL_FILERS },
-  { race: 'd200-board', name: 'Paul Noble', source: SCHOOL_FILERS },
-  { race: 'd200-board', name: 'Leslie Stephenshaw', source: SCHOOL_FILERS },
-  { race: 'd200-board', name: 'Tania Haigh', source: SCHOOL_FILERS },
-  { race: 'd200-board', name: 'David Nabwangu', source: SCHOOL_FILERS },
 ];
 
 /** The news article each candidate on file announced in, when there is one. */
@@ -173,6 +161,13 @@ async function main() {
   const byId = new Map(races.map((r) => [r.id, r]));
 
   // Who's running: ISBE's files, Oak Park's bodies only.
+  // Filed with the Cook County Clerk (school boards): ./cook-clerk-filings.mjs, from a saved copy of the Clerk's page.
+  const clerk = JSON.parse(readFileSync(new URL('scripts/oak-park-2027/clerk-filings.json', ROOT), 'utf8'));
+  for (const f of clerk.filings) {
+    if (/withdrawn|removed/i.test(f.status)) { console.log(`  Cook County Clerk: ${f.name} (${f.race}) ${f.status.toLowerCase()}`); continue; }
+    byId.get(f.race).candidates.push({ ballot: 0, name: f.name, party: '', filing: CLERK_STATUS, profile: clerk.source });
+  }
+  console.log(`Cook County Clerk: ${clerk.filings.length} school board filings (read ${clerk.read})`);
   const dir = await soft('ISBE files', isbeFiles, null);
   const towns = new Map();
   const where = (r) => { const hit = raceFor({ office: r.Office, districtType: r.DistrictType, district: r.District }, r.City); if (hit) towns.set(r.ID, r.City); return Boolean(hit); };
@@ -189,7 +184,9 @@ async function main() {
     }
     console.log(`ISBE: ${filed.length} Oak Park candidates on file for Apr 2027`);
   } else if (prev) {
-    for (const r of races) r.candidates = (prev.races.find((x) => x.id === r.id)?.candidates ?? []).filter((c) => c.filing === ON_FILE);
+    for (const r of races) for (const c of prev.races.find((x) => x.id === r.id)?.candidates ?? []) {
+      if (c.filing === ON_FILE && !r.candidates.some((x) => sameName(x.name, c.name))) r.candidates.push(c);
+    }
   }
   // Announced in the news, not on file yet.
   for (const a of ANNOUNCED) {
