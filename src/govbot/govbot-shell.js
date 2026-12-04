@@ -13,7 +13,8 @@
   /* ---- skip link ---------------------------------------------------- */
   // "Skip to content" as the page's first stop for keyboard and screen-reader
   // users, past the header and its menus. Its target is the page's <main>, else
-  // the first block after the header and drawer. Moves focus without touching
+  // the first block after the header and drawer. The link lives inside the
+  // header (a landmark) rather than loose on <body>. Moves focus without touching
   // the address (pages read their own #hash links). A page that already has
   // one (Know Your Ballot's) keeps its own.
   (function () {
@@ -36,7 +37,8 @@
       target.focus({ preventScroll: true });
       target.scrollIntoView();
     });
-    document.body.insertBefore(skip, document.body.firstChild);
+    // Inside the banner landmark, so no content sits outside a landmark.
+    header.insertBefore(skip, header.firstChild);
   })();
 
   /* ---- theme -------------------------------------------------------- */
@@ -125,7 +127,12 @@
     menuBtn.addEventListener("click", function () { setOpen(!drawer.classList.contains("open")); });
     // Close on any link tap — including the icon/description spans inside a group item.
     drawer.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("a")) setOpen(false); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    // Escape closes the drawer and hands focus back to the button that opened it.
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape" || e.defaultPrevented || !drawer.classList.contains("open")) return;
+      setOpen(false);
+      menuBtn.focus();
+    });
   }
 
   /* ---- back to top -------------------------------------------------- */
@@ -167,7 +174,16 @@
   });
   if (dropdowns.length) {
     document.addEventListener("click", function () { closeDropdowns(null); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeDropdowns(null); });
+    // Escape closes an open dropdown; if focus was inside it, focus returns to its button.
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      var open = Array.prototype.slice.call(dropdowns).filter(function (d) { return d.classList.contains("open"); })[0];
+      if (!open) return;
+      var t = open.querySelector(".gb-nav-trigger");
+      var inside = open.contains(document.activeElement);
+      closeDropdowns(null);
+      if (inside && t) t.focus();
+    });
   }
 
   /* ---- a clear (×) button in every search box ------------------------- */
