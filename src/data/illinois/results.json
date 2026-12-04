@@ -1,17 +1,16 @@
 {
  "sources": [
   {
+   "name": "Illinois State Board of Elections",
+   "url": "https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx"
+  },
+  {
    "name": "Chicago Board of Elections",
    "url": "https://chicagoelections.gov/"
   },
   {
    "name": "Cook County Clerk",
    "url": "https://electionnight.cookcountyclerkil.gov/"
-  },
-  {
-   "name": "Associated Press (race calls and unofficial counts, as published by The New York Times)",
-   "url": "https://www.nytimes.com/interactive/2026/11/03/us/elections/results-illinois.html",
-   "calls": true
   }
  ],
  "asOf": "2026-11-17T23:21:18.000Z",
@@ -628,2694 +627,1366 @@
    }
   },
   "united-states-senator": {
-   "reporting": 8296,
-   "precincts": 8496,
-   "total": 4076979,
+   "total": 4233577,
    "votes": {
-    "1": 1510968,
-    "2": 2501456,
-    "3": 64555
+    "1": 1538203,
+    "2": 2627752,
+    "3": 67622
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:01:05.343166+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "governor-lieutenant-governor": {
-   "reporting": 8301,
-   "precincts": 8496,
-   "total": 4091178,
+   "total": 4246057,
    "votes": {
-    "4": 1495629,
-    "5": 2458101,
-    "6": 137448
+    "4": 1520909,
+    "5": 2582134,
+    "6": 143014
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:01:05.343166+00:00",
-    "won": [
-     5
-    ]
-   }
+   "official": true
   },
   "u-s-representative-1st-district": {
-   "reporting": 422,
-   "precincts": 422,
-   "total": 231193,
+   "total": 243816,
    "votes": {
-    "21": 65456,
-    "22": 165737
+    "21": 66964,
+    "22": 176852
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:59:10.469053+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-2nd-district": {
-   "reporting": 499,
-   "precincts": 533,
-   "total": 212750,
+   "total": 225228,
    "votes": {
-    "21": 57042,
-    "22": 155708
+    "21": 60503,
+    "22": 164725
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:55:50.491969+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-3rd-district": {
-   "reporting": 368,
-   "precincts": 369,
-   "total": 192427,
+   "total": 204917,
    "votes": {
-    "21": 44983,
-    "22": 147444
+    "21": 45981,
+    "22": 158936
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:00:22.921822+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-4th-district": {
-   "reporting": 354,
-   "precincts": 355,
-   "total": 157386,
+   "total": 164289,
    "votes": {
-    "21": 25328,
-    "22": 111873,
-    "23": 5643,
-    "24": 14542
+    "21": 25940,
+    "22": 117293,
+    "23": 6033,
+    "24": 15023
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:43:09.508297+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-5th-district": {
-   "reporting": 438,
-   "precincts": 438,
-   "total": 254154,
+   "total": 280550,
    "votes": {
-    "21": 60880,
-    "22": 193274
+    "21": 63675,
+    "22": 216875
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:09:53.406223+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-6th-district": {
-   "reporting": 493,
-   "precincts": 494,
-   "total": 259448,
+   "total": 268992,
    "votes": {
-    "21": 96429,
-    "22": 163019
+    "21": 99524,
+    "22": 169468
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:37:29.084506+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-7th-district": {
-   "reporting": 394,
-   "precincts": 394,
-   "total": 191651,
+   "total": 210254,
    "votes": {
-    "21": 20682,
-    "22": 170969
+    "21": 22380,
+    "22": 187874
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:54:26.470764+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-8th-district": {
-   "reporting": 424,
-   "precincts": 425,
-   "total": 213273,
+   "total": 217406,
    "votes": {
-    "21": 76460,
-    "22": 136813
+    "21": 77335,
+    "22": 140071
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:31:38.902768+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "u-s-representative-9th-district": {
-   "reporting": 436,
-   "precincts": 436,
-   "total": 250211,
+   "total": 265706,
    "votes": {
-    "21": 59489,
-    "22": 190722
+    "21": 61256,
+    "22": 204450
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:50:38.489845+00:00",
-    "won": [
-     22
-    ]
-   }
+   "official": true
   },
   "cd-10-usrepresentativethdistrict": {
-   "reporting": 459,
-   "precincts": 459,
-   "total": 233638,
+   "total": 243213,
    "votes": {
-    "1": 163526,
-    "2": 70112
+    "1": 171351,
+    "2": 71862
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:02:20.406969+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "cd-11-usrepresentativethdistrict": {
-   "reporting": 471,
-   "precincts": 472,
-   "total": 265901,
+   "total": 270404,
    "votes": {
-    "1": 170915,
-    "2": 94986
+    "1": 174344,
+    "2": 96060
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:38:18.281524+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "cd-12-usrepresentativethdistrict": {
-   "reporting": 765,
-   "precincts": 808,
-   "total": 279419,
+   "total": 283836,
    "votes": {
-    "1": 84768,
-    "2": 194651
+    "1": 86983,
+    "2": 196853
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:15:52.868513+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "cd-13-usrepresentativethdistrict": {
-   "reporting": 537,
-   "precincts": 537,
-   "total": 251178,
+   "total": 255105,
    "votes": {
-    "1": 157315,
-    "2": 93863
+    "1": 160590,
+    "2": 94515
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:45:48.073751+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "cd-14-usrepresentativethdistrict": {
-   "reporting": 451,
-   "precincts": 451,
-   "total": 245166,
+   "total": 250350,
    "votes": {
-    "1": 153408,
-    "2": 91758
+    "1": 157420,
+    "2": 92930
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:34:31.677559+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "cd-15-usrepresentativethdistrict": {
-   "reporting": 874,
-   "precincts": 892,
-   "total": 288061,
+   "total": 291990,
    "votes": {
-    "1": 95350,
-    "2": 192711
+    "1": 97229,
+    "2": 194761
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:40:32.965985+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "cd-16-usrepresentativethdistrict": {
-   "reporting": 641,
-   "precincts": 682,
-   "total": 294611,
+   "total": 297017,
    "votes": {
-    "1": 121383,
-    "2": 173228
+    "1": 122842,
+    "2": 174175
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:01:26.126443+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "cd-17-usrepresentativethdistrict": {
-   "reporting": 538,
-   "precincts": 626,
-   "total": 236027,
+   "total": 237764,
    "votes": {
-    "1": 142005,
-    "2": 94022
+    "1": 143279,
+    "2": 94485
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:48:54.093964+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "attorney-general": {
-   "reporting": 8283,
-   "precincts": 8496,
-   "total": 4067401,
+   "total": 4220692,
    "votes": {
-    "7": 1560740,
-    "8": 2506661
+    "7": 1589803,
+    "8": 2630889
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:55:36.009593+00:00",
-    "won": [
-     8
-    ]
-   }
+   "official": true
   },
   "state-senator-2nd-district": {
-   "reporting": 0,
-   "precincts": 172,
-   "total": 0,
+   "total": 48399,
    "votes": {
-    "32": 0
+    "32": 48399
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-3rd-district": {
-   "reporting": 0,
-   "precincts": 174,
-   "total": 0,
+   "total": 46894,
    "votes": {
-    "32": 0
+    "32": 46894
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-5th-district": {
-   "reporting": 0,
-   "precincts": 114,
-   "total": 0,
+   "total": 51061,
    "votes": {
-    "32": 0
+    "32": 51061
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-6th-district": {
-   "reporting": 0,
-   "precincts": 101,
-   "total": 0,
+   "total": 76167,
    "votes": {
-    "32": 0
+    "32": 76167
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-8th-district": {
-   "reporting": 135,
-   "precincts": 135,
-   "total": 57171,
+   "total": 60805,
    "votes": {
-    "31": 14886,
-    "32": 42285
+    "31": 15397,
+    "32": 45408
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:15:10.31154+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-9th-district": {
-   "reporting": 147,
-   "precincts": 147,
-   "total": 79398,
+   "total": 83119,
    "votes": {
-    "31": 15036,
-    "32": 64362
+    "31": 15510,
+    "32": 67609
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:10:14.405037+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-11th-district": {
-   "reporting": 0,
-   "precincts": 143,
-   "total": 0,
+   "total": 44610,
    "votes": {
-    "32": 0
+    "32": 44610
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-12th-district": {
-   "reporting": 0,
-   "precincts": 113,
-   "total": 0,
+   "total": 31690,
    "votes": {
-    "32": 0
+    "32": 31690
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-14th-district": {
-   "reporting": 149,
-   "precincts": 149,
-   "total": 62286,
+   "total": 65415,
    "votes": {
-    "31": 14818,
-    "32": 47468
+    "31": 15145,
+    "32": 50270
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:37:10.995044+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-15th-district": {
-   "reporting": 0,
-   "precincts": 66,
-   "total": 0,
+   "total": 57632,
    "votes": {
-    "32": 0
+    "32": 57632
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-17th-district": {
-   "reporting": 140,
-   "precincts": 140,
-   "total": 62687,
+   "total": 65634,
    "votes": {
-    "31": 8993,
-    "32": 53694
+    "31": 9169,
+    "32": 56465
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:47:50.68054+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-18th-district": {
-   "reporting": 141,
-   "precincts": 141,
-   "total": 66291,
+   "total": 74811,
    "votes": {
-    "31": 21924,
-    "32": 44367
+    "31": 24216,
+    "32": 50595
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:29:48.182715+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "state-senator-20th-district": {
-   "reporting": 0,
-   "precincts": 97,
-   "total": 0,
+   "total": 57132,
    "votes": {
-    "32": 0
+    "32": 57132
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "sldu-21-statesenatorstdistrict": {
-   "reporting": 220,
-   "precincts": 220,
-   "total": 85066,
+   "total": 85823,
    "votes": {
-    "1": 56697,
-    "2": 28369
+    "1": 57300,
+    "2": 28523
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:37:53.681512+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-23-statesenatorrddistrict": {
-   "reporting": 214,
-   "precincts": 214,
-   "total": 72977,
+   "total": 73173,
    "votes": {
-    "1": 46992,
-    "2": 25985
+    "1": 47146,
+    "2": 26027
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:40:36.239608+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-24-statesenatorthdistrict": {
-   "reporting": 232,
-   "precincts": 232,
-   "total": 82539,
+   "total": 82947,
    "votes": {
-    "1": 45251,
-    "2": 37288
+    "1": 45544,
+    "2": 37403
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:53:12.008705+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-26-statesenatorthdistrict": {
-   "reporting": 159,
-   "precincts": 159,
-   "total": 87083,
+   "total": 90105,
    "votes": {
-    "1": 50053,
-    "2": 37030
+    "1": 52253,
+    "2": 37852
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:17:12.264384+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-27-statesenatorthdistrict": {
-   "reporting": 116,
-   "precincts": 116,
-   "total": 67749,
+   "total": 70072,
    "votes": {
-    "1": 45050,
-    "2": 22699
+    "1": 46911,
+    "2": 23161
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:27:19.95039+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-29-statesenatorthdistrict": {
-   "reporting": 137,
-   "precincts": 137,
-   "total": 73905,
+   "total": 77356,
    "votes": {
-    "1": 52785,
-    "2": 21120
+    "1": 55558,
+    "2": 21798
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:11:48.889033+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-30-statesenatorthdistrict": {
-   "reporting": 0,
-   "precincts": 108,
-   "total": 0,
+   "total": 44322,
    "votes": {
-    "1": 0
+    "1": 44322
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-32-statesenatornddistrict": {
-   "reporting": 156,
-   "precincts": 156,
-   "total": 79167,
+   "total": 81196,
    "votes": {
-    "1": 41746,
-    "2": 37421
+    "1": 43139,
+    "2": 38057
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T20:44:10.837721+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-33-statesenatorrddistrict": {
-   "reporting": 143,
-   "precincts": 143,
-   "total": 82537,
+   "total": 84024,
    "votes": {
-    "1": 47946,
-    "2": 34591
+    "1": 48931,
+    "2": 35093
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:24:38.961008+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-36-statesenatorthdistrict": {
-   "reporting": 167,
-   "precincts": 190,
-   "total": 70208,
+   "total": 70465,
    "votes": {
-    "1": 42282,
-    "2": 27926
+    "1": 42468,
+    "2": 27997
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:57:28.642231+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-38-statesenatorthdistrict": {
-   "reporting": 177,
-   "precincts": 177,
-   "total": 77221,
+   "total": 78149,
    "votes": {
-    "1": 37066,
-    "2": 40155
+    "1": 37595,
+    "2": 40554
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-05T21:03:48.66195+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "state-senator-39th-district": {
-   "reporting": 0,
-   "precincts": 145,
-   "total": 0,
+   "total": 56062,
    "votes": {
-    "32": 0
+    "32": 56062
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     32
-    ]
-   }
+   "official": true
   },
   "sldu-41-statesenatorstdistrict": {
-   "reporting": 0,
-   "precincts": 218,
-   "total": 0,
+   "total": 53606,
    "votes": {
-    "1": 0
+    "1": 53606
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-42-statesenatornddistrict": {
-   "reporting": 139,
-   "precincts": 139,
-   "total": 71851,
+   "total": 72883,
    "votes": {
-    "1": 49428,
-    "2": 22423
+    "1": 50245,
+    "2": 22638
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:42:06.96156+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-44-statesenatorthdistrict": {
-   "reporting": 0,
-   "precincts": 204,
-   "total": 0,
+   "total": 69058,
    "votes": {
-    "1": 0
+    "1": 69058
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-45-statesenatorthdistrict": {
-   "reporting": 195,
-   "precincts": 195,
-   "total": 83756,
+   "total": 84095,
    "votes": {
-    "1": 33504,
-    "2": 50252
+    "1": 33688,
+    "2": 50407
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:08:47.555124+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldu-47-statesenatorthdistrict": {
-   "reporting": 0,
-   "precincts": 278,
-   "total": 0,
+   "total": 63105,
    "votes": {
-    "1": 0
+    "1": 63105
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-48-statesenatorthdistrict": {
-   "reporting": 193,
-   "precincts": 193,
-   "total": 76239,
+   "total": 76516,
    "votes": {
-    "1": 44894,
-    "2": 31345
+    "1": 45076,
+    "2": 31440
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:38:15.319137+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-50-statesenatorthdistrict": {
-   "reporting": 0,
-   "precincts": 272,
-   "total": 0,
+   "total": 69357,
    "votes": {
-    "1": 0
+    "1": 69357
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-51-statesenatorstdistrict": {
-   "reporting": 0,
-   "precincts": 252,
-   "total": 0,
+   "total": 68477,
    "votes": {
-    "1": 0
+    "1": 68477
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-53-statesenatorrddistrict": {
-   "reporting": 0,
-   "precincts": 250,
-   "total": 0,
+   "total": 65446,
    "votes": {
-    "1": 0
+    "1": 65446
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-54-statesenatorthdistrict": {
-   "reporting": 0,
-   "precincts": 240,
-   "total": 0,
+   "total": 71465,
    "votes": {
-    "1": 0
+    "1": 71465
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-56-statesenatorthdistrict": {
-   "reporting": 157,
-   "precincts": 157,
-   "total": 75444,
+   "total": 75968,
    "votes": {
-    "1": 39909,
-    "2": 35535
+    "1": 40265,
+    "2": 35703
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T08:13:48.278014+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-57-statesenatorthdistrict": {
-   "reporting": 144,
-   "precincts": 166,
-   "total": 73460,
+   "total": 74749,
    "votes": {
-    "1": 43974,
-    "2": 29486
+    "1": 44915,
+    "2": 29834
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:22:11.062215+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldu-59-statesenatorthdistrict": {
-   "reporting": 224,
-   "precincts": 239,
-   "total": 72501,
+   "total": 74984,
    "votes": {
-    "1": 25000,
-    "2": 47501
+    "1": 26139,
+    "2": 48845
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:23:15.664423+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "state-representative-1st-district": {
-   "reporting": 0,
-   "precincts": 53,
-   "total": 0,
+   "total": 17019,
    "votes": {
-    "42": 0
+    "42": 17019
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-2-staterepresentativenddistrict": {
-   "reporting": 64,
-   "precincts": 64,
-   "total": 25392,
+   "total": 26073,
    "votes": {
-    "1": 20809,
-    "2": 4583
+    "1": 21409,
+    "2": 4664
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:56:16.831425+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-3rd-district": {
-   "reporting": 0,
-   "precincts": 60,
-   "total": 0,
+   "total": 25097,
    "votes": {
-    "42": 0
+    "42": 25097
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-4th-district": {
-   "reporting": 0,
-   "precincts": 57,
-   "total": 0,
+   "total": 23493,
    "votes": {
-    "42": 0
+    "42": 23493
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-5th-district": {
-   "reporting": 0,
-   "precincts": 53,
-   "total": 0,
+   "total": 27658,
    "votes": {
-    "42": 0
+    "42": 27658
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-6th-district": {
-   "reporting": 0,
-   "precincts": 66,
-   "total": 0,
+   "total": 19346,
    "votes": {
-    "42": 0
+    "42": 19346
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-7-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 86,
-   "total": 0,
+   "total": 31929,
    "votes": {
-    "1": 0
+    "1": 31929
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-8th-district": {
-   "reporting": 0,
-   "precincts": 70,
-   "total": 0,
+   "total": 26152,
    "votes": {
-    "42": 0
+    "42": 26152
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-9th-district": {
-   "reporting": 0,
-   "precincts": 62,
-   "total": 0,
+   "total": 23348,
    "votes": {
-    "42": 0
+    "42": 23348
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-10th-district": {
-   "reporting": 0,
-   "precincts": 62,
-   "total": 0,
+   "total": 26902,
    "votes": {
-    "42": 0
+    "42": 26902
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-11th-district": {
-   "reporting": 0,
-   "precincts": 51,
-   "total": 0,
+   "total": 40773,
    "votes": {
-    "42": 0
+    "42": 40773
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-12th-district": {
-   "reporting": 52,
-   "precincts": 52,
-   "total": 32177,
+   "total": 40098,
    "votes": {
-    "41": 4629,
-    "42": 27548
+    "41": 5726,
+    "42": 34372
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:44:12.33122+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-13th-district": {
-   "reporting": 54,
-   "precincts": 54,
-   "total": 40355,
+   "total": 45868,
    "votes": {
-    "41": 3448,
-    "42": 36907
+    "41": 3782,
+    "42": 42086
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:25:13.959738+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-14th-district": {
-   "reporting": 0,
-   "precincts": 52,
-   "total": 0,
+   "total": 34783,
    "votes": {
-    "42": 0
+    "42": 34783
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-15th-district": {
-   "reporting": 0,
-   "precincts": 77,
-   "total": 0,
+   "total": 26349,
    "votes": {
-    "42": 0
+    "42": 26349
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-16th-district": {
-   "reporting": 0,
-   "precincts": 60,
-   "total": 0,
+   "total": 22254,
    "votes": {
-    "42": 0
+    "42": 22254
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-17-staterepresentativethdistrict": {
-   "reporting": 79,
-   "precincts": 79,
-   "total": 39473,
+   "total": 41107,
    "votes": {
-    "1": 30052,
-    "2": 9421
+    "1": 31466,
+    "2": 9641
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:35:14.243281+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-18th-district": {
-   "reporting": 73,
-   "precincts": 73,
-   "total": 39567,
+   "total": 41576,
    "votes": {
-    "41": 5661,
-    "42": 33906
+    "41": 5908,
+    "42": 35668
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:07:46.044773+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-19th-district": {
-   "reporting": 66,
-   "precincts": 66,
-   "total": 31565,
+   "total": 34442,
    "votes": {
-    "41": 7294,
-    "42": 24271
+    "41": 7560,
+    "42": 26882
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:32:07.610844+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-20th-district": {
-   "reporting": 0,
-   "precincts": 67,
-   "total": 0,
+   "total": 21237,
    "votes": {
-    "41": 0
+    "41": 21237
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     41
-    ]
-   }
+   "official": true
   },
   "state-representative-21st-district": {
-   "reporting": 70,
-   "precincts": 70,
-   "total": 26083,
+   "total": 27022,
    "votes": {
-    "41": 6378,
-    "42": 19705
+    "41": 6514,
+    "42": 20508
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:59:33.776447+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-22nd-district": {
-   "reporting": 0,
-   "precincts": 77,
-   "total": 0,
+   "total": 22052,
    "votes": {
-    "42": 0
+    "42": 22052
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-23rd-district": {
-   "reporting": 0,
-   "precincts": 38,
-   "total": 0,
+   "total": 12819,
    "votes": {
-    "42": 0
+    "42": 12819
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-24th-district": {
-   "reporting": 0,
-   "precincts": 49,
-   "total": 0,
+   "total": 18495,
    "votes": {
-    "42": 0
+    "42": 18495
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-25th-district": {
-   "reporting": 61,
-   "precincts": 61,
-   "total": 27010,
+   "total": 28903,
    "votes": {
-    "41": 1768,
-    "42": 25242
+    "41": 1855,
+    "42": 27048
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:46:36.240039+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-26th-district": {
-   "reporting": 0,
-   "precincts": 62,
-   "total": 0,
+   "total": 26762,
    "votes": {
-    "42": 0
+    "42": 26762
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-27th-district": {
-   "reporting": 0,
-   "precincts": 87,
-   "total": 0,
+   "total": 29911,
    "votes": {
-    "42": 0
+    "42": 29911
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-28th-district": {
-   "reporting": 0,
-   "precincts": 76,
-   "total": 0,
+   "total": 24847,
    "votes": {
-    "42": 0
+    "42": 24847
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-29th-district": {
-   "reporting": 0,
-   "precincts": 87,
-   "total": 0,
+   "total": 28798,
    "votes": {
-    "42": 0
+    "42": 28798
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-30-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 86,
-   "total": 0,
+   "total": 28284,
    "votes": {
-    "1": 0
+    "1": 28284
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-31st-district": {
-   "reporting": 0,
-   "precincts": 66,
-   "total": 0,
+   "total": 24158,
    "votes": {
-    "42": 0
+    "42": 24158
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-32nd-district": {
-   "reporting": 0,
-   "precincts": 64,
-   "total": 0,
+   "total": 20077,
    "votes": {
-    "42": 0
+    "42": 20077
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-33rd-district": {
-   "reporting": 0,
-   "precincts": 69,
-   "total": 0,
+   "total": 28808,
    "votes": {
-    "42": 0
+    "42": 28808
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-34th-district": {
-   "reporting": 0,
-   "precincts": 81,
-   "total": 0,
+   "total": 29691,
    "votes": {
-    "42": 0
+    "42": 29691
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-35th-district": {
-   "reporting": 77,
-   "precincts": 77,
-   "total": 34181,
+   "total": 40260,
    "votes": {
-    "41": 11211,
-    "42": 22970
+    "41": 12735,
+    "42": 27525
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:16:31.703969+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-36th-district": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 31700,
+   "total": 34114,
    "votes": {
-    "41": 10132,
-    "42": 21568
+    "41": 10824,
+    "42": 23290
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:06:42.062707+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-37-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 66,
-   "total": 0,
+   "total": 30032,
    "votes": {
-    "1": 0
+    "1": 30032
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-38-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 72,
-   "total": 0,
+   "total": 34383,
    "votes": {
-    "1": 0
+    "1": 34383
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-39th-district": {
-   "reporting": 52,
-   "precincts": 52,
-   "total": 27160,
+   "total": 30535,
    "votes": {
-    "41": 2823,
-    "42": 24337
+    "41": 2980,
+    "42": 27555
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:43:09.508297+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "state-representative-40th-district": {
-   "reporting": 0,
-   "precincts": 48,
-   "total": 0,
+   "total": 28865,
    "votes": {
-    "42": 0
+    "42": 28865
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-41-staterepresentativestdistrict": {
-   "reporting": 101,
-   "precincts": 101,
-   "total": 41235,
+   "total": 41904,
    "votes": {
-    "1": 27835,
-    "2": 13400
+    "1": 28370,
+    "2": 13534
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:44:33.413981+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-42-staterepresentativenddistrict": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 43702,
+   "total": 43790,
    "votes": {
-    "1": 28985,
-    "2": 14717
+    "1": 29055,
+    "2": 14735
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:20:16.127164+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-43-staterepresentativerddistrict": {
-   "reporting": 0,
-   "precincts": 52,
-   "total": 0,
+   "total": 18218,
    "votes": {
-    "1": 0
+    "1": 18218
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-44-staterepresentativethdistrict": {
-   "reporting": 55,
-   "precincts": 55,
-   "total": 24270,
+   "total": 25045,
    "votes": {
-    "1": 17777,
-    "2": 6493
+    "1": 18433,
+    "2": 6612
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:05:45.237485+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-45-staterepresentativethdistrict": {
-   "reporting": 73,
-   "precincts": 73,
-   "total": 41940,
+   "total": 42084,
    "votes": {
-    "1": 26120,
-    "2": 15820
+    "1": 26227,
+    "2": 15857
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:41:48.324128+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-46-staterepresentativethdistrict": {
-   "reporting": 64,
-   "precincts": 64,
-   "total": 31089,
+   "total": 31138,
    "votes": {
-    "1": 21350,
-    "2": 9739
+    "1": 21393,
+    "2": 9745
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:11:07.559065+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-47-staterepresentativethdistrict": {
-   "reporting": 80,
-   "precincts": 80,
-   "total": 45488,
+   "total": 45595,
    "votes": {
-    "1": 27014,
-    "2": 18474
+    "1": 27088,
+    "2": 18507
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:39:45.015036+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-49-staterepresentativethdistrict": {
-   "reporting": 63,
-   "precincts": 63,
-   "total": 32729,
+   "total": 33055,
    "votes": {
-    "1": 21574,
-    "2": 11155
+    "1": 21840,
+    "2": 11215
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:54:50.866108+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-50-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 53,
-   "total": 0,
+   "total": 21786,
    "votes": {
-    "1": 0
+    "1": 21786
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-51-staterepresentativestdistrict": {
-   "reporting": 80,
-   "precincts": 80,
-   "total": 42275,
+   "total": 43816,
    "votes": {
-    "1": 25523,
-    "2": 16752
+    "1": 26669,
+    "2": 17147
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:12:31.518752+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-52-staterepresentativenddistrict": {
-   "reporting": 82,
-   "precincts": 82,
-   "total": 44582,
+   "total": 46048,
    "votes": {
-    "1": 25085,
-    "2": 19497
+    "1": 26113,
+    "2": 19935
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:18:10.527162+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-53-staterepresentativerddistrict": {
-   "reporting": 60,
-   "precincts": 60,
-   "total": 32374,
+   "total": 33426,
    "votes": {
-    "1": 21395,
-    "2": 10979
+    "1": 22228,
+    "2": 11198
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:55:22.989617+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-54-staterepresentativethdistrict": {
-   "reporting": 63,
-   "precincts": 63,
-   "total": 35379,
+   "total": 36648,
    "votes": {
-    "1": 23769,
-    "2": 11610
+    "1": 24800,
+    "2": 11848
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:58:32.839484+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-55th-district": {
-   "reporting": 67,
-   "precincts": 67,
-   "total": 29114,
+   "total": 30116,
    "votes": {
-    "41": 10242,
-    "42": 18872
+    "41": 10441,
+    "42": 19675
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:38:37.173175+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-56-staterepresentativethdistrict": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 27616,
+   "total": 28394,
    "votes": {
-    "1": 18838,
-    "2": 8778
+    "1": 19477,
+    "2": 8917
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:50:57.701261+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-57-staterepresentativethdistrict": {
-   "reporting": 68,
-   "precincts": 68,
-   "total": 34379,
+   "total": 35615,
    "votes": {
-    "1": 23229,
-    "2": 11150
+    "1": 24200,
+    "2": 11415
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:12:52.357639+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-58-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 73,
-   "total": 0,
+   "total": 33743,
    "votes": {
-    "1": 0
+    "1": 33743
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-59-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 60,
-   "total": 0,
+   "total": 25818,
    "votes": {
-    "1": 0
+    "1": 25818
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-60-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 51,
-   "total": 0,
+   "total": 18678,
    "votes": {
-    "1": 0
+    "1": 18678
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-61-staterepresentativestdistrict": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 33084,
+   "total": 34373,
    "votes": {
-    "1": 22362,
-    "2": 10722
+    "1": 23355,
+    "2": 11018
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:22:34.120556+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-62-staterepresentativenddistrict": {
-   "reporting": 0,
-   "precincts": 64,
-   "total": 0,
+   "total": 26361,
    "votes": {
-    "1": 0
+    "1": 26361
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-63-staterepresentativerddistrict": {
-   "reporting": 0,
-   "precincts": 79,
-   "total": 0,
+   "total": 26303,
    "votes": {
-    "1": 0
+    "1": 26303
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-64-staterepresentativethdistrict": {
-   "reporting": 78,
-   "precincts": 78,
-   "total": 39379,
+   "total": 40385,
    "votes": {
-    "1": 18909,
-    "2": 20470
+    "1": 19568,
+    "2": 20817
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T20:43:07.448039+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-66-staterepresentativethdistrict": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 37488,
+   "total": 38230,
    "votes": {
-    "1": 23663,
-    "2": 13825
+    "1": 24157,
+    "2": 14073
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:48:51.596581+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-67-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 78,
-   "total": 0,
+   "total": 21049,
    "votes": {
-    "1": 0
+    "1": 21049
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-68-staterepresentativethdistrict": {
-   "reporting": 82,
-   "precincts": 82,
-   "total": 32905,
+   "total": 33086,
    "votes": {
-    "1": 20632,
-    "2": 12273
+    "1": 20752,
+    "2": 12334
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:12:06.760467+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-69-staterepresentativethdistrict": {
-   "reporting": 82,
-   "precincts": 82,
-   "total": 40287,
+   "total": 40939,
    "votes": {
-    "1": 19117,
-    "2": 21170
+    "1": 19523,
+    "2": 21416
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:05:27.431611+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-71-staterepresentativestdistrict": {
-   "reporting": 78,
-   "precincts": 101,
-   "total": 36474,
+   "total": 36705,
    "votes": {
-    "1": 15972,
-    "2": 20502
+    "1": 16118,
+    "2": 20587
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:50:15.381939+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-72-staterepresentativenddistrict": {
-   "reporting": 0,
-   "precincts": 93,
-   "total": 0,
+   "total": 26819,
    "votes": {
-    "1": 0
+    "1": 26819
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-73-staterepresentativerddistrict": {
-   "reporting": 99,
-   "precincts": 124,
-   "total": 43219,
+   "total": 43972,
    "votes": {
-    "1": 16009,
-    "2": 27210
+    "1": 16432,
+    "2": 27540
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:25:29.321888+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-74-staterepresentativethdistrict": {
-   "reporting": 131,
-   "precincts": 132,
-   "total": 37129,
+   "total": 37329,
    "votes": {
-    "1": 15676,
-    "2": 21453
+    "1": 15798,
+    "2": 21531
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:32:55.736991+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-75-staterepresentativethdistrict": {
-   "reporting": 76,
-   "precincts": 76,
-   "total": 40971,
+   "total": 41198,
    "votes": {
-    "1": 18749,
-    "2": 22222
+    "1": 18902,
+    "2": 22296
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:11:28.193791+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-76-staterepresentativethdistrict": {
-   "reporting": 101,
-   "precincts": 101,
-   "total": 35916,
+   "total": 36616,
    "votes": {
-    "1": 20568,
-    "2": 15348
+    "1": 20996,
+    "2": 15620
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:10:28.064894+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-77-staterepresentativethdistrict": {
-   "reporting": 58,
-   "precincts": 58,
-   "total": 22266,
+   "total": 22580,
    "votes": {
-    "1": 15972,
-    "2": 6294
+    "1": 16233,
+    "2": 6347
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:15:08.440423+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "state-representative-78th-district": {
-   "reporting": 70,
-   "precincts": 70,
-   "total": 39947,
+   "total": 42097,
    "votes": {
-    "41": 4644,
-    "42": 35303
+    "41": 4782,
+    "42": 37315
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:33:51.091054+00:00",
-    "won": [
-     42
-    ]
-   }
+   "official": true
   },
   "sldl-79-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 68,
-   "total": 0,
+   "total": 24591,
    "votes": {
-    "1": 0
+    "1": 24591
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-80-staterepresentativethdistrict": {
-   "reporting": 74,
-   "precincts": 74,
-   "total": 33491,
+   "total": 34373,
    "votes": {
-    "1": 21331,
-    "2": 12160
+    "1": 22025,
+    "2": 12348
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:28:25.939338+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-81-staterepresentativestdistrict": {
-   "reporting": 74,
-   "precincts": 74,
-   "total": 45042,
+   "total": 45180,
    "votes": {
-    "1": 29604,
-    "2": 15438
+    "1": 29709,
+    "2": 15471
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:10:16.711833+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-82-staterepresentativenddistrict": {
-   "reporting": 0,
-   "precincts": 82,
-   "total": 0,
+   "total": 27518,
    "votes": {
-    "1": 0
+    "1": 27518
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-83-staterepresentativerddistrict": {
-   "reporting": 71,
-   "precincts": 71,
-   "total": 40618,
+   "total": 41171,
    "votes": {
-    "1": 26938,
-    "2": 13680
+    "1": 27366,
+    "2": 13805
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:32:45.867169+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-84-staterepresentativethdistrict": {
-   "reporting": 53,
-   "precincts": 53,
-   "total": 31184,
+   "total": 31663,
    "votes": {
-    "1": 22235,
-    "2": 8949
+    "1": 22617,
+    "2": 9046
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:08:54.185924+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-85-staterepresentativethdistrict": {
-   "reporting": 51,
-   "precincts": 51,
-   "total": 31743,
+   "total": 32581,
    "votes": {
-    "1": 21648,
-    "2": 10095
+    "1": 22331,
+    "2": 10250
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:01:05.25566+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-86-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 58,
-   "total": 0,
+   "total": 24477,
    "votes": {
-    "1": 0
+    "1": 24477
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-87-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 105,
-   "total": 0,
+   "total": 34795,
    "votes": {
-    "1": 0
+    "1": 34795
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-88-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 103,
-   "total": 0,
+   "total": 33439,
    "votes": {
-    "1": 0
+    "1": 33439
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-89-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 114,
-   "total": 0,
+   "total": 36087,
    "votes": {
-    "1": 0
+    "1": 36087
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-90-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 86,
-   "total": 0,
+   "total": 29385,
    "votes": {
-    "1": 0
+    "1": 29385
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-91-staterepresentativestdistrict": {
-   "reporting": 0,
-   "precincts": 96,
-   "total": 0,
+   "total": 29561,
    "votes": {
-    "1": 0
+    "1": 29561
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-92-staterepresentativenddistrict": {
-   "reporting": 0,
-   "precincts": 73,
-   "total": 0,
+   "total": 24094,
    "votes": {
-    "1": 0
+    "1": 24094
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-93-staterepresentativerddistrict": {
-   "reporting": 0,
-   "precincts": 102,
-   "total": 0,
+   "total": 29766,
    "votes": {
-    "1": 0
+    "1": 29766
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-94-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 177,
-   "total": 0,
+   "total": 33347,
    "votes": {
-    "1": 0
+    "1": 33347
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-95-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 103,
-   "total": 0,
+   "total": 33825,
    "votes": {
-    "1": 0
+    "1": 33825
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-96-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 97,
-   "total": 0,
+   "total": 23756,
    "votes": {
-    "1": 0
+    "1": 23756
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-97-staterepresentativethdistrict": {
-   "reporting": 52,
-   "precincts": 52,
-   "total": 37664,
+   "total": 38927,
    "votes": {
-    "1": 23014,
-    "2": 14650
+    "1": 23924,
+    "2": 15003
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:51:38.96212+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-98-staterepresentativethdistrict": {
-   "reporting": 59,
-   "precincts": 59,
-   "total": 33399,
+   "total": 34366,
    "votes": {
-    "1": 23173,
-    "2": 10226
+    "1": 23977,
+    "2": 10389
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T03:53:23.352482+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-99-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 124,
-   "total": 0,
+   "total": 31356,
    "votes": {
-    "1": 0
+    "1": 31356
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-100-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 148,
-   "total": 0,
+   "total": 37816,
    "votes": {
-    "1": 0
+    "1": 37816
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-101-staterepresentativestdistrict": {
-   "reporting": 105,
-   "precincts": 105,
-   "total": 39112,
+   "total": 39513,
    "votes": {
-    "1": 13600,
-    "2": 25512
+    "1": 13836,
+    "2": 25677
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:47:09.175647+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-102-staterepresentativenddistrict": {
-   "reporting": 0,
-   "precincts": 151,
-   "total": 0,
+   "total": 35650,
    "votes": {
-    "1": 0
+    "1": 35650
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-103-staterepresentativerddistrict": {
-   "reporting": 0,
-   "precincts": 60,
-   "total": 0,
+   "total": 22874,
    "votes": {
-    "1": 0
+    "1": 22874
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-105-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 111,
-   "total": 0,
+   "total": 33715,
    "votes": {
-    "1": 0
+    "1": 33715
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-106-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 143,
-   "total": 0,
+   "total": 31997,
    "votes": {
-    "1": 0
+    "1": 31997
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-107-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 119,
-   "total": 0,
+   "total": 35844,
    "votes": {
-    "1": 0
+    "1": 35844
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-108-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 119,
-   "total": 0,
+   "total": 35110,
    "votes": {
-    "1": 0
+    "1": 35110
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-109-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 103,
-   "total": 0,
+   "total": 37147,
    "votes": {
-    "1": 0
+    "1": 37147
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-110-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 129,
-   "total": 0,
+   "total": 34752,
    "votes": {
-    "1": 0
+    "1": 34752
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-111-staterepresentativethdistrict": {
-   "reporting": 87,
-   "precincts": 87,
-   "total": 35399,
+   "total": 35527,
    "votes": {
-    "1": 15870,
-    "2": 19529
+    "1": 15945,
+    "2": 19582
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T08:12:15.708937+00:00",
-    "won": [
-     2
-    ]
-   }
+   "official": true
   },
   "sldl-112-staterepresentativethdistrict": {
-   "reporting": 82,
-   "precincts": 82,
-   "total": 39815,
+   "total": 40203,
    "votes": {
-    "1": 24842,
-    "2": 14973
+    "1": 25119,
+    "2": 15084
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T02:20:13.347083+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-113-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 88,
-   "total": 0,
+   "total": 30448,
    "votes": {
-    "1": 0
+    "1": 30448
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-115-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 115,
-   "total": 0,
+   "total": 34204,
    "votes": {
-    "1": 0
+    "1": 34204
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-116-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 135,
-   "total": 0,
+   "total": 33925,
    "votes": {
-    "1": 0
+    "1": 33925
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "sldl-117-staterepresentativethdistrict": {
-   "reporting": 0,
-   "precincts": 128,
-   "total": 0,
+   "total": 32935,
    "votes": {
-    "1": 0
+    "1": 32935
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T01:00:18.141538+00:00",
-    "won": [
-     1
-    ]
-   }
+   "official": true
   },
   "comptroller": {
-   "reporting": 8291,
-   "precincts": 8496,
-   "total": 4019713,
+   "total": 4168351,
    "votes": {
-    "11": 1565202,
-    "12": 2454511
+    "11": 1594539,
+    "12": 2573812
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:58:48.257312+00:00",
-    "won": [
-     12
-    ]
-   }
+   "official": true
   },
   "secretary-of-state": {
-   "reporting": 8273,
-   "precincts": 8496,
-   "total": 4064990,
+   "total": 4218495,
    "votes": {
-    "9": 1431489,
-    "10": 2633501
+    "9": 1456341,
+    "10": 2762154
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T04:52:59.749204+00:00",
-    "won": [
-     10
-    ]
-   }
+   "official": true
   },
   "treasurer": {
-   "reporting": 8288,
-   "precincts": 8496,
-   "total": 4026658,
+   "total": 4177042,
    "votes": {
-    "13": 1522986,
-    "14": 2503672
+    "13": 1550831,
+    "14": 2626211
    },
-   "call": {
-    "by": "AP",
-    "at": "2026-11-04T05:01:17.865338+00:00",
-    "won": [
-     14
-    ]
-   }
+   "official": true
+  },
+  "sldu-35-statesenatorthdistrict": {
+   "total": 86879,
+   "votes": {
+    "1": 42841,
+    "2": 44038
+   },
+   "official": true
+  },
+  "sldl-48-staterepresentativethdistrict": {
+   "total": 37074,
+   "votes": {
+    "1": 20479,
+    "2": 16595
+   },
+   "official": true
+  },
+  "sldl-65-staterepresentativethdistrict": {
+   "total": 45862,
+   "votes": {
+    "1": 24430,
+    "2": 21432
+   },
+   "official": true
+  },
+  "sldl-70-staterepresentativethdistrict": {
+   "total": 45920,
+   "votes": {
+    "1": 22646,
+    "2": 23274
+   },
+   "official": true
+  },
+  "sldl-104-staterepresentativethdistrict": {
+   "total": 37470,
+   "votes": {
+    "1": 19527,
+    "2": 17943
+   },
+   "official": true
+  },
+  "sldl-114-staterepresentativethdistrict": {
+   "total": 35888,
+   "votes": {
+    "1": 18309,
+    "2": 17579
+   },
+   "official": true
+  },
+  "sldl-118-staterepresentativethdistrict": {
+   "total": 36721,
+   "votes": {
+    "1": 17515,
+    "2": 19206
+   },
+   "official": true
   }
  },
  "questions": {
@@ -3847,6 +2518,5 @@
    "yes": 556,
    "no": 74
   }
- },
- "gaps": "Statewide, congressional and legislative races reach beyond Cook County: they show the Associated Press’s call and unofficial count until the Illinois State Board of Elections posts the official statewide totals after its canvass, and a race the AP hasn’t called shows then."
+ }
 }
