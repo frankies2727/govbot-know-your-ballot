@@ -19,8 +19,9 @@ export const GOVBOT_ASSETS = `${SITE}dashboard/assets/`;
 const fill = (template: string) =>
   template.slice(template.indexOf('-->') + 3)
     .replaceAll('{HOME}', SITE).replaceAll('{ROOT}', SITE).replaceAll('{DASH}', `${SITE}dashboard/`);
-// govbot's theme button makes way for the lab's own (ThemeToggle, below).
-const HEADER = fill(header).replace(/<button class="gb-icon-btn" data-gb-theme-toggle[\s\S]*?<\/button>/, '<span class="contents" data-kyb-theme></span>');
+// govbot's theme menu makes way for the lab's own switch (ThemeToggle, below); the whole
+// menu goes, so none of govbot's theme controls is left in the header.
+const HEADER = fill(header).replace(/<div class="gb-theme" data-gb-theme>[\s\S]*?<\/div>\s*<\/div>/, '<span class="contents" data-kyb-theme></span>');
 const FOOTER = fill(footer);
 
 // Drawn once and never again: a re-render could rewrite the HTML and drop the
@@ -32,7 +33,7 @@ const Static = memo(function Static({ html }: { html: string }) {
 
 // The light/dark switch is the lab's own, not govbot's script: it sets the
 // same data-theme attribute govbot's colours follow, remembers the choice and
-// shows which theme you'd switch to.
+// shows which theme you'd switch to. Dark until the visitor picks light.
 type Theme = 'light' | 'dark';
 const THEME_KEY = 'kyb-theme';
 function startTheme(): Theme {
@@ -40,7 +41,7 @@ function startTheme(): Theme {
     const t = localStorage.getItem(THEME_KEY);
     if (t === 'light' || t === 'dark') return t;
   } catch { /* storage blocked */ }
-  return matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  return 'dark';
 }
 
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
@@ -123,6 +124,9 @@ function useScrolledClass(drawn: boolean) {
 
 export function GovbotChrome({ children }: { children: ReactNode }) {
   const { theme, toggleTheme, styled } = useGuideTheme();
+  // govbot's script sets govbot's own theme as it loads; the guide's is put back after it.
+  const themeNow = useRef(theme);
+  themeNow.current = theme;
   const topMarker = useScrolledClass(styled);
   // Where the switch goes: the spot govbot's own switch held in its header.
   const [themeSlot, setThemeSlot] = useState<Element | null>(null);
@@ -133,6 +137,7 @@ export function GovbotChrome({ children }: { children: ReactNode }) {
     if (!styled) return;
     setThemeSlot(document.querySelector('.gb-header [data-kyb-theme]'));
     const script = Object.assign(document.createElement('script'), { src: govbotJs });
+    script.onload = () => document.documentElement.setAttribute('data-theme', themeNow.current);
     document.body.append(script);
     return () => script.remove();
   }, [styled]);
