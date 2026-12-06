@@ -17,6 +17,18 @@
    "kind": "labor union",
    "source": "https://chicago.suntimes.com/elections/2026/10/20/seiu-endorses-alexi-giannoulias-mayoral-race-brandon-johnson",
    "date": "2026-10-20"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicago.suntimes.com/elections/2026/12/01/chicago-federation-of-labor-endorsement-alexi-giannoulias-mayor",
+   "date": "2026-12-01"
+  },
+  {
+   "endorser": "Unite Here Local 1",
+   "kind": "labor union",
+   "source": "https://chicago.suntimes.com/elections/2026/12/01/chicago-federation-of-labor-endorsement-alexi-giannoulias-mayor",
+   "date": "2026-12-01"
   }
  ],
  "mayor|Mike Quigley": [
@@ -33,6 +45,24 @@
    "kind": "labor union",
    "source": "https://www.audacy.com/wbbm780/news/local/chicago-mayor-re-election-2677922939",
    "date": "2026-09-23"
+  },
+  {
+   "endorser": "U.S. Rep. Delia Ramirez, D-Chicago",
+   "kind": "elected official",
+   "source": "https://chicago.suntimes.com/elections/2026/12/04/delia-ramirez-endorsement-brandon-johnson-2027-mayoral-campaign",
+   "date": "2026-12-04"
+  },
+  {
+   "endorser": "American Postal Workers Union Local 0001",
+   "kind": "labor union",
+   "source": "https://www.fox32chicago.com/news/johnson-giannoulias-compete-labor-support-chicago-mayors-race",
+   "date": "2026-12-01"
+  },
+  {
+   "endorser": "Chicago and Midwest Regional Board of Workers United",
+   "kind": "labor union",
+   "source": "https://www.fox32chicago.com/news/johnson-giannoulias-compete-labor-support-chicago-mayors-race",
+   "date": "2026-12-01"
   }
  ],
  "mayor|Susana A. Mendoza": [
@@ -229,6 +259,21 @@
    "endorser": "David Schneider - Taxim Restaurant",
    "kind": "business",
    "source": "https://yepezforchicago.com/endorsements"
+  },
+  {
+   "endorser": "Beth McElroy Kirkwood - MWRD Commissioner",
+   "kind": "elected official",
+   "source": "https://yepezforchicago.com/endorsements"
+  },
+  {
+   "endorser": "Marcelino Garcia - MWRD Commissioner",
+   "kind": "elected official",
+   "source": "https://yepezforchicago.com/endorsements"
+  },
+  {
+   "endorser": "Theresa Flynn - MWRD Commissioner",
+   "kind": "elected official",
+   "source": "https://yepezforchicago.com/endorsements"
   }
  ],
  "alderperson-ward-3|Raheem Uqdah": [
@@ -329,6 +374,11 @@
    "endorser": "Drake Warren, Cook County Commissioner-Elect 10th District",
    "kind": "elected official",
    "source": "https://www.patrickfor32.com/"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "party or political organization",
+   "source": "https://patrickfor32.com/"
   }
  ],
  "alderperson-ward-33|Rossana Rodríguez Sánchez": [
@@ -342,6 +392,26 @@
    "endorser": "33rd Ward Working Families",
    "kind": "party or political organization",
    "source": "https://www.workingfamilies33.org/rossana-canvass"
+  },
+  {
+   "endorser": "Sierra Club",
+   "kind": "advocacy or community group",
+   "source": "https://www.rossanafor33.org/"
+  },
+  {
+   "endorser": "Sunrise Movement",
+   "kind": "advocacy or community group",
+   "source": "https://www.rossanafor33.org/"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://www.rossanafor33.org/"
+  },
+  {
+   "endorser": "Better Streets Action Fund",
+   "kind": "advocacy or community group",
+   "source": "https://www.rossanafor33.org/"
   }
  ],
  "alderperson-ward-35|Daniel Tobon": [
@@ -478,6 +548,11 @@
   {
    "endorser": "Chicago Growth Project",
    "kind": "party or political organization",
+   "source": "https://www.bennettfor44.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
    "source": "https://www.bennettfor44.com/endorsements"
   }
  ],
@@ -734,6 +809,11 @@
   },
   {
    "endorser": "Better Streets Chicago",
+   "kind": "advocacy or community group",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "48th Ward Neighbors for Justice",
    "kind": "advocacy or community group",
    "source": "https://voteleni.com/"
   }
@@ -1083,6 +1163,21 @@
    "endorser": "Sunrise Movement",
    "kind": "advocacy or community group",
    "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "SEIU Illinois State Council",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Lindsey LaPointe, Illinois State Representative (19th District)",
+   "kind": "elected official",
+   "source": "https://jessiefor26thward.com/endorsements"
   }
  ],
  "alderperson-ward-29|James Morgan": [
@@ -1147,6 +1242,21 @@
    "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
    "kind": "party or political organization",
    "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "39th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Ebony DeBerry, School Board District 2A",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Debby Pope, Dist. 2b",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
   }
  ],
  "police-district-council-17|Lisa Levy": [
@@ -1174,6 +1284,21 @@
   {
    "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
    "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "39th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Ebony DeBerry, School Board District 2A",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Debby Pope, Dist. 2b",
+   "kind": "elected official",
    "source": "https://www.theteamfor17.com/endorsements"
   }
  ],
@@ -1203,6 +1328,21 @@
    "endorser": "Dems 45 (Michael Rabbitt, Committeeperson)",
    "kind": "party or political organization",
    "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "39th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Ebony DeBerry, School Board District 2A",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Debby Pope, Dist. 2b",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
   }
  ],
  "police-district-council-19|Sam Schoenburg": [
@@ -1222,6 +1362,14 @@
   }
  ],
  "police-district-council-19|Ridge Knapp": [
+  {
+   "endorser": "ONE People's Campaign",
+   "kind": "party or political organization",
+   "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
+   "date": "2026-10-07"
+  }
+ ],
+ "alderperson-ward-40|Andre Vasquez": [
   {
    "endorser": "ONE People's Campaign",
    "kind": "party or political organization",

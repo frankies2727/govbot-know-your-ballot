@@ -114,6 +114,10 @@
    {
     "text": "His current council assignments include the Rules Committee and the Neighborhoods, Community Services, Public Health & Safety Committee.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/al2"
+   },
+   {
+    "text": "In December 2026 he voted no on the $55.3 million incentives package for Gateway Jax's Riverfront Plaza tower as it moved through council committees.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "priorities": [
@@ -162,6 +166,10 @@
     "text": "I want to give the residents the ability to vote on it themselves.",
     "source": "https://jaxtoday.org/2026/06/09/city-council-puts-school-tax-on-ballot/",
     "date": "2026-06-09"
+   },
+   {
+    "text": "We did not, and I think it’s incumbent upon the mayor to lead.",
+    "source": "https://floridatrib.org/2026/11/18/unprecedented-300-million-cliff-puts-jacksonvilles-city-services-at-risk-including-public-safety/"
    }
   ],
   "sources": [
@@ -228,9 +236,21 @@
     "title": "City Council Members",
     "publisher": "City of Jacksonville",
     "url": "https://www.jacksonville.gov/city-council/city-council-members"
+   },
+   {
+    "title": "Unprecedented $300 million cliff puts Jacksonville's city services at risk, including public safety",
+    "publisher": "The Florida Trib",
+    "date": "2026-11-18",
+    "url": "https://floridatrib.org/2026/11/18/unprecedented-300-million-cliff-puts-jacksonvilles-city-services-at-risk-including-public-safety/"
+   },
+   {
+    "title": "Incentives for Gateway's Riverfront Plaza tower head to final vote",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-03",
+    "url": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "at-large-3|Nick Howland": {
   "facts": [
@@ -295,6 +315,10 @@
    {
     "text": "His campaign site lists supporting first responders, small businesses and job growth, and quality of life in every neighborhood.",
     "source": "https://votenickhowland.com/"
+   },
+   {
+    "text": "As council president he called a public meeting on how Amendment 3 will cut city revenue and limit spending, and told Jacksonville Today the city should focus on public safety, critical infrastructure and essential city services.",
+    "source": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
    }
   ],
   "quotes": [
@@ -317,6 +341,14 @@
     "text": "I think (Cecil) is one of the greatest growth opportunities this city has ever had.",
     "source": "https://jaxtoday.org/2026/07/13/nick-howland-president-q-a/",
     "date": "2026-07-13"
+   },
+   {
+    "text": "I think we need to focus on the core, and that's public safety, critical infrastructure and essential city services.",
+    "source": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
+   },
+   {
+    "text": "we conducted one of the most thorough budget reviews in council history, challenging every dollar.",
+    "source": "https://floridatrib.org/2026/11/18/unprecedented-300-million-cliff-puts-jacksonvilles-city-services-at-risk-including-public-safety/"
    }
   ],
   "sources": [
@@ -359,9 +391,21 @@
     "title": "Re-Elect Nick Howland",
     "publisher": "Nick Howland campaign",
     "url": "https://votenickhowland.com/"
+   },
+   {
+    "title": "Amendment 3 could tighten library and parks spending — without eliminating it",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-01",
+    "url": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
+   },
+   {
+    "title": "Unprecedented $300 million cliff puts Jacksonville's city services at risk, including public safety",
+    "publisher": "The Florida Trib",
+    "date": "2026-11-18",
+    "url": "https://floridatrib.org/2026/11/18/unprecedented-300-million-cliff-puts-jacksonvilles-city-services-at-risk-including-public-safety/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://votenickhowland.com/"
  },
  "at-large-4|Matt Carlucci": {
@@ -701,6 +745,10 @@
    {
     "text": "Go out of your comfort zone to make a difference",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d10"
+   },
+   {
+    "text": "The nonprofits do a lot of work for the city. And that also means that they may be the first thing that goes.",
+    "source": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
    }
   ],
   "sources": [
@@ -719,9 +767,15 @@
     "title": "Meet the Team",
     "publisher": "Clara White Mission",
     "url": "https://www.clarawhitemission.org/our-team"
+   },
+   {
+    "title": "Amendment 3 could tighten library and parks spending — without eliminating it",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-01",
+    "url": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-06"
  },
  "council-district-11|Raul E. Arias, Jr.": {
   "facts": [
@@ -744,6 +798,10 @@
    {
     "text": "He is a member of the Florida Association of Counties and of the Tree Commission, and serves as liaison to Jacksonville Journey Forward.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d11/bio"
+   },
+   {
+    "text": "He co-introduced, with Council Member Jimmy Peluso, the Pathways to Urban Agriculture Ordinance, which adds community and market gardens and urban agriculture to the permitted uses in the city's zoning code; the council passed it unanimously in November 2026.",
+    "source": "https://jaxtoday.org/2026/11/24/urban-farms-jacksonville/"
    }
   ],
   "priorities": [
@@ -760,7 +818,12 @@
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d11/bio"
    }
   ],
-  "quotes": [],
+  "quotes": [
+   {
+    "text": "it's legislation like this that actually helps us move the needle forward",
+    "source": "https://jaxtoday.org/2026/11/24/urban-farms-jacksonville/"
+   }
+  ],
   "sources": [
    {
     "title": "Raul E. Arias, Jr. - District 11",
@@ -771,9 +834,15 @@
     "title": "Raul E. Arias, Jr. - Bio",
     "publisher": "City of Jacksonville (jacksonville.gov)",
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d11/bio"
+   },
+   {
+    "title": "Jacksonville's market farms get legal footing as Urban Agriculture ordinance passes",
+    "publisher": "Jacksonville Today",
+    "date": "2026-11-24",
+    "url": "https://jaxtoday.org/2026/11/24/urban-farms-jacksonville/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "council-district-12|Randy White": {
   "facts": [
@@ -847,6 +916,10 @@
    {
     "text": "On the council he is Vice Chair of the Land Use & Zoning Committee, a member of the Finance Committee, and liaison for Military/Veterans Affairs and the Jacksonville Transportation Authority.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d13"
+   },
+   {
+    "text": "In December 2026 he voted no on the $55.3 million incentives package for Gateway Jax's Riverfront Plaza tower, arguing that voters' support for Amendment 3 was a mandate to cut city spending and stop offering cash to developers.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "priorities": [
@@ -864,6 +937,10 @@
     "text": "Agree with Mayor Deegan here. This is just dumping in a poor neighborhood hoping no one will speak up for them. End it",
     "source": "https://floridapolitics.com/archives/833247-jacksonville-takes-action-against-illegal-coal-ash-orders-removal/",
     "date": "2026-11-17"
+   },
+   {
+    "text": "No, we're not going to give you any more money for Downtown developments.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "sources": [
@@ -877,9 +954,15 @@
     "title": "Rory Diamond - City Council District 13",
     "publisher": "City of Jacksonville",
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d13"
+   },
+   {
+    "title": "Incentives for Gateway's Riverfront Plaza tower head to final vote",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-03",
+    "url": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-06"
  },
  "council-district-14|Rahman Johnson": {
   "facts": [
@@ -918,6 +1001,10 @@
    {
     "text": "On Nov. 18, 2026 he presented a \"Yes in God's Backyard\" bill, which would allow affordable housing to be built on religious sites. The article said the bill was set to be filed that Friday, with Mayor Donna Deegan's backing.",
     "source": "https://jaxtoday.org/2026/11/18/affordable-housing-could-be-built-on-religious-sites-under-jacksonville-proposal/"
+   },
+   {
+    "text": "In December 2026 he voted in committee to advance the incentives package for Gateway Jax's Riverfront Plaza tower, saying the city must both fund social programs and invest in private development.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "priorities": [
@@ -947,6 +1034,10 @@
     "text": "That’s the beauty of it. We are providing the pathway for it to work, but we are not giving the incentives for that",
     "source": "https://jaxtoday.org/2026/11/18/affordable-housing-could-be-built-on-religious-sites-under-jacksonville-proposal/",
     "date": "2026-11-18"
+   },
+   {
+    "text": "We have a responsibility to be able to walk and chew gum at the same time.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "sources": [
@@ -960,9 +1051,15 @@
     "title": "Rahman Johnson - District 14",
     "publisher": "City of Jacksonville (Jacksonville.gov)",
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d14"
+   },
+   {
+    "title": "Incentives for Gateway's Riverfront Plaza tower head to final vote",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-03",
+    "url": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-06"
  },
  "council-district-1|Ken Amaro": {
   "facts": [
@@ -1049,6 +1146,10 @@
    {
     "text": "He chairs the Rules Committee, is vice chair of the Jacksonville Waterways Commission, and is a member of the Finance Committee, the TPO and the Zoological Society.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d02"
+   },
+   {
+    "text": "In December 2026 he voted no on the $55.3 million incentives package for Gateway Jax's Riverfront Plaza tower as it moved through council committees.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "priorities": [
@@ -1078,9 +1179,15 @@
     "title": "Mike Gay - Person Detail",
     "publisher": "Jacksonville City Council (Legistar)",
     "url": "https://jaxcityc.legistar.com/PersonDetail.aspx?ID=294243&GUID=5C424D3E-C2ED-4B12-9274-931BC3505244&Search="
+   },
+   {
+    "title": "Incentives for Gateway's Riverfront Plaza tower head to final vote",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-03",
+    "url": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "council-district-3|Will Lahnen": {
   "facts": [
@@ -1115,6 +1222,10 @@
    {
     "text": "He is the council's liaison to the Jacksonville Housing Finance Authority, the Office of Economic Development and the School Board.",
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d03"
+   },
+   {
+    "text": "As Finance Committee chair he voted twice in December 2026 to advance the $55.3 million incentives package for Gateway Jax's Riverfront Plaza tower, which includes a $20 million cash completion grant, after voting on Nov. 11 against a $28.25 million cash completion grant for Gateway's Publix-anchored project.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "priorities": [
@@ -1158,6 +1269,10 @@
     "text": "I view it as my job, not just as Finance chair, but as an elected official here, to at least bring up that concern",
     "source": "https://jaxtoday.org/2026/10/28/jacksonville-affordable-housing-trust-fund/",
     "date": "2026-10-28"
+   },
+   {
+    "text": "We can approve this for $20 million, something starts getting built there, we start collecting property tax revenue.",
+    "source": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
   "sources": [
@@ -1224,9 +1339,15 @@
     "title": "Elect Will Lahnen",
     "publisher": "Will Lahnen campaign",
     "url": "https://willlahnen.com/"
+   },
+   {
+    "title": "Incentives for Gateway's Riverfront Plaza tower head to final vote",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-03",
+    "url": "https://jaxtoday.org/2026/12/03/incentives-riverfront-plaza-tower/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://willlahnen.com/"
  },
  "council-district-4|Kevin Carrico": {
@@ -1375,15 +1496,26 @@
     "source": "https://www.jacksonville.gov/city-council/city-council-members/d06"
    }
   ],
-  "quotes": [],
+  "quotes": [
+   {
+    "text": "Some of this conversation is moot, given the fact that nearly 100% of our ad valorem tax dollars go to public safety.",
+    "source": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
+   }
+  ],
   "sources": [
    {
     "title": "Michael Boylan, City Council District 6",
     "publisher": "City of Jacksonville",
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d06"
+   },
+   {
+    "title": "Amendment 3 could tighten library and parks spending — without eliminating it",
+    "publisher": "Jacksonville Today",
+    "date": "2026-12-01",
+    "url": "https://jaxtoday.org/2026/12/01/amendment-3-city-library-park-spending/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "council-district-7|Jimmy Peluso": {
   "facts": [
@@ -1426,6 +1558,10 @@
    {
     "text": "In November 2026 he and Council Member Moné Holder filed legislation proposing a one-year moratorium that would pause the acceptance, review and approval of data center development applications in Jacksonville.",
     "source": "https://jaxtoday.org/2026/11/19/jacksonville-data-center-moratorium/"
+   },
+   {
+    "text": "He co-introduced, with Council Member Raul Arias, the Pathways to Urban Agriculture Ordinance, which adds community and market gardens and urban agriculture to the permitted uses in the city's zoning code; the council passed it unanimously in November 2026.",
+    "source": "https://jaxtoday.org/2026/11/24/urban-farms-jacksonville/"
    }
   ],
   "priorities": [
@@ -1516,9 +1652,15 @@
     "title": "Jimmy Peluso - District 7",
     "publisher": "City of Jacksonville",
     "url": "https://www.jacksonville.gov/city-council/city-council-members/d07"
+   },
+   {
+    "title": "Jacksonville's market farms get legal footing as Urban Agriculture ordinance passes",
+    "publisher": "Jacksonville Today",
+    "date": "2026-11-24",
+    "url": "https://jaxtoday.org/2026/11/24/urban-farms-jacksonville/"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-06"
  },
  "council-district-8|Reggie Gaffney, Jr.": {
   "facts": [
@@ -1688,6 +1830,10 @@
    {
     "text": "She announced in April 2026 that she is seeking a second term.",
     "source": "https://www.actionnewsjax.com/news/local/here-are-other-jacksonville-mayoral-candidates-after-deegan-announces-reelection-bid/PWZXSYHU2ZEYFKZCO2I6G6KNRE/"
+   },
+   {
+    "text": "The Florida Trib reported in November 2026 that Deegan had ordered Keystone Properties to stop receiving coal ash at its private port terminal in the Talleyrand neighborhood and to remove all existing ash by next year, saying the company lacked the proper permits.",
+    "source": "https://floridatrib.org/2026/11/24/company-at-the-center-of-coal-ash-fight-pumped-thousands-into-committee-backing-gop-jacksonville-mayoral-candidate/"
    }
   ],
   "priorities": [
@@ -1757,9 +1903,15 @@
     "title": "2027 Jacksonville mayoral election",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   },
+   {
+    "title": "Company at the center of coal ash fight pumped thousands into committee backing GOP Jacksonville mayoral candidate",
+    "publisher": "The Florida Trib",
+    "date": "2026-11-24",
+    "url": "https://floridatrib.org/2026/11/24/company-at-the-center-of-coal-ash-fight-pumped-thousands-into-committee-backing-gop-jacksonville-mayoral-candidate/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://www.donnaformayor.com/",
   "social": {
    "facebook": "https://www.facebook.com/donnaformayor/",
@@ -1856,6 +2008,10 @@
    {
     "text": "His campaign says he sponsored the 2025 repeal of Florida's business rent tax on commercial leases and in 2026 passed legislation to fully fund Project Leo.",
     "source": "https://wymanduggan.com/"
+   },
+   {
+    "text": "The Florida Trib reported that Keystone Properties, the company the mayor ordered to clean up coal ash at its Talleyrand terminal, is Duggan's top financial supporter after the state Republican Party and First Coast Energy, sending $65,000 to his political committee, Better Jacksonville Committee, since 2024. That includes $30,000 on Dec. 31, a month after Duggan filed a request for $5 million in state transportation money for an overpass on Wigmore Street leading to the terminal. His spokesperson said he did not know about the coal ash when he sponsored the grant, and Keystone said it had not spoken with Duggan about supporting his candidacy for mayor.",
+    "source": "https://floridatrib.org/2026/11/24/company-at-the-center-of-coal-ash-fight-pumped-thousands-into-committee-backing-gop-jacksonville-mayoral-candidate/"
    }
   ],
   "priorities": [
@@ -1888,6 +2044,10 @@
    {
     "text": "Wyman Duggan will make City Hall work for taxpayers, not special interests.",
     "source": "https://wymanduggan.com/"
+   },
+   {
+    "text": "The St. Johns River and the families who live along it come first",
+    "source": "https://floridatrib.org/2026/11/24/company-at-the-center-of-coal-ash-fight-pumped-thousands-into-committee-backing-gop-jacksonville-mayoral-candidate/"
    }
   ],
   "sources": [
@@ -1905,9 +2065,15 @@
     "title": "2027 Jacksonville mayoral election",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/2027_Jacksonville_mayoral_election"
+   },
+   {
+    "title": "Company at the center of coal ash fight pumped thousands into committee backing GOP Jacksonville mayoral candidate",
+    "publisher": "The Florida Trib",
+    "date": "2026-11-24",
+    "url": "https://floridatrib.org/2026/11/24/company-at-the-center-of-coal-ash-fight-pumped-thousands-into-committee-backing-gop-jacksonville-mayoral-candidate/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://wymanduggan.com/",
   "social": {
    "instagram": "https://www.instagram.com/wymanduggan/",
@@ -2003,6 +2169,10 @@
    {
     "text": "He grew up in a military family; his father served as a Command Sergeant Major in the U.S. Army, and he graduated from Würzburg-American High School in West Germany.",
     "source": "https://www.jaxsheriff.org/Sheriffs-Office.aspx"
+   },
+   {
+    "text": "In December 2026 he was named to chair the Public Safety and Corrections Subcommittee of Governor-elect Byron Donalds' transition team.",
+    "source": "https://jaxtoday.org/2026/12/02/t-k-waters-governor-transition-team/"
    }
   ],
   "priorities": [
@@ -2023,15 +2193,26 @@
     "source": "https://www.jaxsheriff.org/Sheriffs-Office.aspx"
    }
   ],
-  "quotes": [],
+  "quotes": [
+   {
+    "text": "I am honored to chair the Public Safety & Corrections subcommittee",
+    "source": "https://jaxtoday.org/2026/12/02/t-k-waters-governor-transition-team/"
+   }
+  ],
   "sources": [
    {
     "title": "Sheriff's Office (Sheriff T.K. Waters biography)",
     "publisher": "Jacksonville Sheriff's Office",
     "url": "https://www.jaxsheriff.org/Sheriffs-Office.aspx"
+   },
+   {
+    "title": "Sheriff T.K. Waters tapped for governor-elect's transition team",
+    "publisher": "Jacksonville Today (produced by News4Jax)",
+    "date": "2026-12-02",
+    "url": "https://jaxtoday.org/2026/12/02/t-k-waters-governor-transition-team/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "supervisor-of-elections|Jerry Holland": {
   "facts": [

@@ -26,7 +26,10 @@
   "website": "https://www.lopezfordenver.com/"
  },
  "council-district-11|Allen Webb": {
-  "website": "https://ourd11.com/"
+  "website": "https://ourd11.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61593136827044"
+  }
  },
  "council-district-11|Brande Micheau": {
   "website": "https://www.brandefordenver.com/"
@@ -50,5 +53,8 @@
    "x": "https://x.com/SamanthaNazish",
    "tiktok": "https://www.tiktok.com/@denvermayor"
   }
+ },
+ "council-district-6|Reese Edwards": {
+  "website": "https://www.reesefordenver.com/"
  }
 }

@@ -341,5 +341,36 @@
   "social": {
    "instagram": "https://www.instagram.com/ericsmithforall/"
   }
+ },
+ "alderperson-ward-7|Radyn Franc": {
+  "website": "https://radynforalderman.com/"
+ },
+ "alderperson-ward-8|Ruthie Moore": {
+  "website": "https://www.ruthiemoore.org/"
+ },
+ "alderperson-ward-8|Brittney Bee Gault": {
+  "website": "https://voteforbee.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/BeeGault8",
+   "instagram": "https://instagram.com/beegault8",
+   "x": "https://www.x.com/beegault8"
+  }
+ },
+ "alderperson-ward-42|Brendan Reilly": {
+  "website": "https://reillyforchicago.com/"
+ },
+ "alderperson-ward-42|Deborah Lane": {
+  "website": "https://www.deborahlanefor42.com/",
+  "social": {
+   "instagram": "https://www.instagram.com/deborah.lane42/",
+   "x": "https://x.com/deborahlane42nd",
+   "bluesky": "https://bsky.app/profile/deborahlanefor42.bsky.social",
+   "facebook": "https://www.facebook.com/deborah.coseylane"
+  }
+ },
+ "alderperson-ward-45|Leah Cunningham Pouw": {
+  "social": {
+   "bluesky": "https://bsky.app/profile/leahpouw45.bsky.social"
+  }
  }
 }

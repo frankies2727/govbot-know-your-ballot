@@ -357,6 +357,10 @@
    {
     "text": "The Clerk and Recorder lists her as not qualifying for matching funds from Denver's Fair Elections Fund in the 2026 vacancy election.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "She filed a candidate affidavit on Nov. 5, 2026 for City Council At-Large Seat B, listed among Denver's 2027 municipal candidates; the Clerk and Recorder lists her Fair Elections Fund status as \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -378,7 +382,7 @@
     "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/cynthia-diaz-candidate-documents-updated-2_1.pdf"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "at-large-b|Gabriel Konkle": {
   "facts": [
@@ -1029,6 +1033,14 @@
    {
     "text": "Received the 2022 David M. Walker Excellence in Government Accountability Award from the National Intergovernmental Audit Forum.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/Auditor-Timothy-M.OBrien"
+   },
+   {
+    "text": "A Nov. 19, 2026 audit from his office found that neither the city nor the National Western Center Authority can show the National Western Center is meeting its tourism and financial sustainability goals.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/National-Western-Center-needs-to-measure-success-to-become-financially-sustainable"
+   },
+   {
+    "text": "A Dec. 3, 2026 update from his office reported that the Department of Public Safety is using a new model to track emergency medical response times, after a 2024 audit found Denver was not meeting response-time goals and emergency medical response times were not meeting national standards.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
    }
   ],
   "priorities": [
@@ -1068,6 +1080,14 @@
     "text": "We want the best talent applying for City and County of Denver jobs. Strong hiring processes decrease the likelihood candidates drop out. I applaud the Civil Service Commission for adopting our recommendations, which can lead to the city employing more highly skilled candidates",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Police-fire-candidate-hiring-process-strengthened",
     "date": "2026-11-05"
+   },
+   {
+    "text": "Without specific, measurable goals or proof it has achieved goals, the National Western Center is operating with little accountability,",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/National-Western-Center-needs-to-measure-success-to-become-financially-sustainable"
+   },
+   {
+    "text": "We make recommendations to improve city services. If our findings lead to shorter response times, faster care for people in crisis, and lives saved, then our work has helped make Denver a safer, healthier, and stronger community,",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
    }
   ],
   "sources": [
@@ -1098,9 +1118,21 @@
     "title": "Auditor's Office",
     "publisher": "City and County of Denver",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office"
+   },
+   {
+    "title": "National Western Center cannot show goals are met",
+    "publisher": "Denver Auditor's Office",
+    "date": "2026-11-19",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/National-Western-Center-needs-to-measure-success-to-become-financially-sustainable"
+   },
+   {
+    "title": "City rolling out new model to track emergency medical response times",
+    "publisher": "Denver Auditor's Office",
+    "date": "2026-12-03",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "social": {
    "facebook": "https://www.facebook.com/DenverAuditorOBrien",
    "x": "https://x.com/DenverAuditor"
@@ -1991,9 +2023,18 @@
    {
     "text": "The Denver Clerk and Recorder lists her campaign as participating in the Fair Elections Fund, not yet qualified for matching funds.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "Denver for All's candidate tracker lists her as a Disaster Recovery Specialist at the U.S. Small Business Administration (4+ years) and a political science student at Metropolitan State University of Denver.",
+    "source": "https://denverforall.org/tools/candidate-tracker/"
    }
   ],
-  "priorities": [],
+  "priorities": [
+   {
+    "text": "Denver for All's candidate tracker lists her stated policy interests as affordable housing, criminal justice prevention and sustainable community development.",
+    "source": "https://denverforall.org/tools/candidate-tracker/"
+   }
+  ],
   "quotes": [],
   "sources": [
    {
@@ -2005,9 +2046,14 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Candidate Tracker",
+    "publisher": "Denver for All",
+    "url": "https://denverforall.org/tools/candidate-tracker/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "council-district-11|Scott Gilmore": {
   "facts": [
@@ -2799,6 +2845,10 @@
    {
     "text": "She is a Returned Peace Corps Volunteer and a former nonprofit leader.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Diana-Romero-Campbell-District-4"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists her candidate affidavit for City Council District 4 as filed Feb. 6, 2026, with Fair Elections Fund status \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -2834,9 +2884,14 @@
     "title": "Diana for Denver (campaign site)",
     "publisher": "Diana Romero Campbell campaign",
     "url": "https://www.dianafordenver.com/"
+   },
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "Denver Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://www.dianafordenver.com/",
   "social": {
    "facebook": "https://www.facebook.com/DenverCityCouncilDistrict4/",
@@ -4928,6 +4983,14 @@
    {
     "text": "His campaign site lists an endorsement from Donald Burnes of the Burnes Institute for Poverty Research at the Colorado Center on Law and Policy.",
     "source": "https://www.nickolofffordenver.com/endorsements"
+   },
+   {
+    "text": "Denver for All's candidate tracker lists him as Executive Director of Sol Hom Supportive Services and a certified peer specialist, with a BS in Social Policy and Human Welfare from Metropolitan State University of Denver.",
+    "source": "https://denverforall.org/tools/candidate-tracker/"
+   },
+   {
+    "text": "The Denver Clerk and Recorder's tracking page lists his District 9 filing date as 8/5/25.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5007,9 +5070,14 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Candidate Tracker",
+    "publisher": "Denver for All",
+    "url": "https://denverforall.org/tools/candidate-tracker/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://www.nickolofffordenver.com/",
   "social": {
    "facebook": "https://www.facebook.com/share/1APA2oGQmk/",
@@ -5041,6 +5109,10 @@
    {
     "text": "Her candidate committee is Lani 4 Denver; the city's campaign finance site lists its Fair Elections Fund status as \"Not Yet Qualified.\"",
     "source": "https://denver.maplight.com/public/candidate-details/1349/33"
+   },
+   {
+    "text": "The Denver Clerk and Recorder's tracking page lists her District 9 candidate filing date as 10/16/26 and her Fair Elections Fund status as participating, not yet qualified.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5115,9 +5187,14 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "Denver Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://lani4denver.com/"
  },
  "mayor|Aurelio Martinez": {
@@ -5129,6 +5206,10 @@
    {
     "text": "The committee is listed as participating in Denver's public funding program.",
     "source": "https://denver.maplight.com/public/candidate-details/646/33"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists his candidate affidavit for Mayor as filed Sept. 20, 2024, with Fair Elections Fund status \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -5138,9 +5219,14 @@
     "title": "Aurelio Martinez for Denver Mayor (committee details)",
     "publisher": "Denver Campaign Finance (MapLight)",
     "url": "https://denver.maplight.com/public/candidate-details/646/33"
+   },
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "Denver Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-06"
  },
  "mayor|Durango Dank": {
   "facts": [
@@ -5543,6 +5629,14 @@
    {
     "text": "Her campaign site lists an endorsement from Denver DSA.",
     "source": "https://www.shontelforthepeople.com/"
+   },
+   {
+    "text": "Her campaign site says petitions start Dec. 16 and that she needs 300 signatures from Denver voters to get on the ballot.",
+    "source": "https://www.shontelforthepeople.com/"
+   },
+   {
+    "text": "Her campaign site says she passed collective bargaining for more than 6,000 Denver city employees and secured $162 million in District 8 bond investment and $29 million in budget amendments for housing, health and transit.",
+    "source": "https://www.shontelforthepeople.com/"
    }
   ],
   "priorities": [
@@ -5617,7 +5711,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1313/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-06",
   "website": "https://www.shontelforthepeople.com/",
   "social": {
    "facebook": "https://www.facebook.com/shontelforthepeople",
@@ -5656,17 +5750,25 @@
     "source": "https://allabout5280.com/"
    },
    {
-    "text": "A Colfax Avenue Revitalization Initiative and a Downtown Denver Recovery Plan, with grants, streamlined permitting and a Denver Tourism & Destination Office.",
+    "text": "Clean government: a full audit of city contracts and vendor relationships, an open-data portal for city spending, ethics reform, term limits and campaign finance transparency.",
     "source": "https://allabout5280.com/"
    },
    {
-    "text": "Clean government: a full audit of city contracts and vendor relationships, an open-data portal for city spending, ethics reform, term limits and campaign finance transparency.",
+    "text": "A neighborhood investment initiative for Welton Street and Park Hill, with grants, streamlined permitting and a dedicated Tourism Office.",
+    "source": "https://allabout5280.com/"
+   },
+   {
+    "text": "A citywide repair program for roads and streets, holding city services accountable to every district equally.",
+    "source": "https://allabout5280.com/"
+   },
+   {
+    "text": "End no-bid contracts and require competitive bidding.",
     "source": "https://allabout5280.com/"
    }
   ],
   "quotes": [
    {
-    "text": "Every policy position starts with a simple question: does this make life better for the people of Denver?",
+    "text": "Denver gave me everything. It's time to give back.",
     "source": "https://allabout5280.com/"
    }
   ],
@@ -5694,7 +5796,7 @@
    }
   ],
   "website": "https://allabout5280.com/",
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-06"
  },
  "council-district-1|Levi Griffith": {
   "facts": [
@@ -5726,10 +5828,6 @@
  "mayor|Samantha Nazish": {
   "facts": [
    {
-    "text": "She filed a candidate affidavit for Denver mayor on May 11, 2026, and is not participating in Denver's Fair Elections Fund.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
     "text": "Her campaign describes her as a Denver native, born and raised in the city, and the daughter of immigrants from Pakistan.",
     "source": "https://nazishformayor.com/about"
    },
@@ -5740,6 +5838,10 @@
    {
     "text": "Her campaign materials are paid for by Nazish for a Better Denver.",
     "source": "https://nazishformayor.com/"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists her candidate affidavit for Mayor as filed May 11, 2026, with Fair Elections Fund status \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5805,7 +5907,7 @@
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-06"
  },
  "council-district-6|Reese Edwards": {
   "facts": [
@@ -5818,12 +5920,82 @@
     "source": "https://denver.maplight.com/public/candidate-details/1354/33"
    },
    {
-    "text": "As of Nov. 29, 2026, Edwards was not listed on the Denver Clerk and Recorder's candidate tracking page, which lists candidates' affidavit filing dates.",
+    "text": "Hyllius Reese Edwards signed a municipal candidate affidavit on Nov. 30, 2026, as a candidate for Denver City Council District 6 in the April 6, 2027 municipal election.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/reese-edwards-candidate-documents.pdf"
+   },
+   {
+    "text": "His campaign committee is named Reese for Denver.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/reese-edwards-candidate-documents.pdf"
+   },
+   {
+    "text": "The Denver Clerk and Recorder's tracking page lists his District 6 filing date as 11/30/26 and his Fair Elections Fund status as participating, not yet qualified.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "His candidate financial disclosure lists employment income from S&S Erie LLC and Deborah Dean Consulting, and business interests in S&S Erie LLC and Edwards Scissorhands Holdings LLC.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/reese-edwards-candidate-documents.pdf"
+   },
+   {
+    "text": "His campaign site says he grew up in Columbia, South Carolina, and Brunswick, Georgia, went to public schools and attended the University of South Carolina.",
+    "source": "https://www.reesefordenver.com/about"
+   },
+   {
+    "text": "His campaign site says he worked in the South Carolina governor's office early in his career and has worked with governors in South Carolina and New Mexico.",
+    "source": "https://www.reesefordenver.com/about"
+   },
+   {
+    "text": "His campaign site says he led public policy and government affairs at the Colorado Secretary of State's office and served as vice president of government relations for a Medicaid company.",
+    "source": "https://www.reesefordenver.com/about"
+   },
+   {
+    "text": "His campaign site says he moved to Denver in 2010, has lived in Washington Park since 2016, and co-owns a Scissors & Scotch barbershop and bar franchise that employs 12 people.",
+    "source": "https://www.reesefordenver.com/about"
+   },
+   {
+    "text": "His campaign site lists past service on the board of directors of Planned Parenthood of the Rocky Mountains Action Fund (2017–2019), work as a Democratic precinct organizer in Denver (2026), and membership on the Denver Metro Chamber of Commerce Health Care Public Policy Committee.",
+    "source": "https://www.reesefordenver.com/about"
+   },
+   {
+    "text": "He describes himself on his campaign site as a \"pragmatic progressive.\"",
+    "source": "https://www.reesefordenver.com/"
    }
   ],
-  "priorities": [],
-  "quotes": [],
+  "priorities": [
+   {
+    "text": "Housing: build more homes using public, private and nonprofit financing, cut permitting delays and outdated rules, and crack down on substandard and neglected rentals.",
+    "source": "https://www.reesefordenver.com/priorities"
+   },
+   {
+    "text": "Small businesses and nonprofits: review city taxes and fees on new businesses and nonprofits and consider waiving some in their first one to three years, and streamline permits and filings to open.",
+    "source": "https://www.reesefordenver.com/priorities"
+   },
+   {
+    "text": "Keep Denver's data center moratorium in place; if it is ever changed, dedicate the first revenue to specific Denver projects instead of the General Fund.",
+    "source": "https://www.reesefordenver.com/priorities"
+   },
+   {
+    "text": "City services: a \"no wrong door\" system so residents can find out why trash wasn't collected or a pothole wasn't filled, plain-language guides to city services, and fewer hoops for vulnerable residents seeking help.",
+    "source": "https://www.reesefordenver.com/priorities"
+   },
+   {
+    "text": "Homelessness: support the Department of Housing Stability and Housing First, work regionally, and expand shared by-name data systems.",
+    "source": "https://www.reesefordenver.com/priorities"
+   }
+  ],
+  "quotes": [
+   {
+    "text": "I'm not a career politician. I'm a pragmatic progressive, and when I'm done, I want to say we built a Denver everyone can afford to live in.",
+    "source": "https://www.reesefordenver.com/"
+   },
+   {
+    "text": "When the trash isn't picked up, you should be able to find out why.",
+    "source": "https://www.reesefordenver.com/"
+   },
+   {
+    "text": "I've worked on Medicaid, unemployment and SNAP eligibility. Some of what we make people do is unconscionable.",
+    "source": "https://www.reesefordenver.com/priorities"
+   }
+  ],
   "sources": [
    {
     "title": "Reese Edwards – Candidate Details",
@@ -5834,9 +6006,30 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Reese Edwards candidate documents (affidavit, treasurer affidavit, financial disclosure)",
+    "publisher": "Denver Clerk and Recorder",
+    "date": "2026-11-30",
+    "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/reese-edwards-candidate-documents.pdf"
+   },
+   {
+    "title": "Reese Edwards for Denver City Council, District 6",
+    "publisher": "Reese for Denver",
+    "url": "https://www.reesefordenver.com/"
+   },
+   {
+    "title": "About Reese Edwards",
+    "publisher": "Reese for Denver",
+    "url": "https://www.reesefordenver.com/about"
+   },
+   {
+    "title": "Priorities: A Denver that Delivers",
+    "publisher": "Reese for Denver",
+    "url": "https://www.reesefordenver.com/priorities"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-06"
  },
  "council-district-11|Stacie Gilmore": {
   "facts": [
@@ -5880,5 +6073,32 @@
    }
   ],
   "asOf": "2026-11-29"
+ },
+ "auditor|Kevin Amirehsani": {
+  "facts": [
+   {
+    "text": "Denver's campaign finance system (SearchLight) lists Kevin Amirehsani as a candidate for Auditor in the 2027 Municipal General Election, with the candidate committee \"Kevin for Denver.\"",
+    "source": "https://denver.maplight.com/public/candidate-details/1356/33"
+   },
+   {
+    "text": "As of Dec. 6, 2026, the Denver Clerk and Recorder's candidate tracking page lists Kharis Eppstein as the only Auditor candidate with a filed affidavit; it does not list one for Amirehsani.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Kevin for Denver - Candidate Details",
+    "publisher": "Denver Campaign Finance (SearchLight / MapLight)",
+    "url": "https://denver.maplight.com/public/candidate-details/1356/33"
+   },
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "Denver Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "asOf": "2026-12-06"
  }
 }
