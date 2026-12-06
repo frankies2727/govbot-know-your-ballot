@@ -19,8 +19,9 @@ export const GOVBOT_ASSETS = `${SITE}dashboard/assets/`;
 const fill = (template: string) =>
   template.slice(template.indexOf('-->') + 3)
     .replaceAll('{HOME}', SITE).replaceAll('{ROOT}', SITE).replaceAll('{DASH}', `${SITE}dashboard/`);
-// govbot's theme button makes way for the lab's own (ThemeToggle, below).
-const HEADER = fill(header).replace(/<button class="gb-icon-btn" data-gb-theme-toggle[\s\S]*?<\/button>/, '<span class="contents" data-kyb-theme></span>');
+// govbot's theme menu makes way for the lab's own switch (ThemeToggle, below). The
+// whole menu goes, so govbot's script finds no theme control and leaves the theme alone.
+const HEADER = fill(header).replace(/<div class="gb-theme" data-gb-theme>[\s\S]*?<\/div>\s*<\/div>/, '<span class="contents" data-kyb-theme></span>');
 const FOOTER = fill(footer);
 
 // Drawn once and never again: a re-render could rewrite the HTML and drop the
@@ -32,7 +33,7 @@ const Static = memo(function Static({ html }: { html: string }) {
 
 // The light/dark switch is the lab's own, not govbot's script: it sets the
 // same data-theme attribute govbot's colours follow, remembers the choice and
-// shows which theme you'd switch to.
+// shows which theme you'd switch to. Dark until the visitor picks light.
 type Theme = 'light' | 'dark';
 const THEME_KEY = 'kyb-theme';
 function startTheme(): Theme {
@@ -40,7 +41,7 @@ function startTheme(): Theme {
     const t = localStorage.getItem(THEME_KEY);
     if (t === 'light' || t === 'dark') return t;
   } catch { /* storage blocked */ }
-  return matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  return 'dark';
 }
 
 function ThemeToggle({ theme, onToggle }: { theme: Theme; onToggle: () => void }) {
