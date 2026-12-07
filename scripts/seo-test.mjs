@@ -21,7 +21,7 @@ ok(llms.startsWith('# Govbot Know Your Ballot\n\n> ') && llms.includes(`[Know Yo
 // The built site, when there is one.
 if (existsSync('dist/index.html')) {
   const dist = (f) => readFileSync(`dist/${f}`, 'utf8');
-  const site = 'https://govbot-know-your-ballot.vercel.app';
+  const site = 'https://knowyourballot.getgovbot.org';
   ok(dist('robots.txt').includes(`Sitemap: ${site}/sitemap.xml`), 'dist/robots.txt');
   const locs = [...dist('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   const guides = [`${site}/`, ...['illinois', 'michigan', 'minnesota', 'wisconsin'].map((s) => `${site}/2026-11/${s}`), `${site}/2027-02/chicago`, `${site}/2027-03/jacksonville`, `${site}/2027-04/denver`, `${site}/2027-04/oak-park`, `${site}/2027-04/wisconsin`];

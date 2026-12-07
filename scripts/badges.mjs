@@ -8,7 +8,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 const OUT = new URL('../public/badges/', import.meta.url);
 const REPO = 'frankies2727/govbot-know-your-ballot';
 const API = `https://api.github.com/repos/${REPO}`;
-const SITE = 'https://govbot-know-your-ballot.vercel.app';
+const SITE = 'https://knowyourballot.getgovbot.org';
 // The outline colours, in this order, around the badges in README order.
 const OUTLINES = ['#61BB46', '#FDB827', '#F5821F', '#E03A3E', '#963D97', '#009DDC'];
 const GREEN = '#4c1', RED = '#e05d44', GREY = '#9f9f9f', BLUE = '#007ec6', PURPLE = '#7057ff', LEAF = '#0e8a16', GOVBOT = '#3DDC84';

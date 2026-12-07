@@ -22,7 +22,7 @@ import { isoDate } from './src/seo/format';
 // public/kyb-og/*.png (drawn by scripts/og-images.mjs), each address carrying
 // a hash of its picture, so a new picture is fetched fresh, not served from
 // a social app's copy of the old one.
-const SITE = 'https://govbot-know-your-ballot.vercel.app';
+const SITE = 'https://knowyourballot.getgovbot.org';
 const ogImage = (img: string) => `${SITE}/kyb-og/${img}.png?v=${createHash('sha256').update(readFileSync(`public/kyb-og/${img}.png`)).digest('hex').slice(0, 8)}`;
 // Past Election Day (when the site is built) a guide describes the ballot that was.
 const HELD = held();

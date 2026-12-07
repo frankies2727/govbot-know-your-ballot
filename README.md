@@ -3,7 +3,7 @@
 **Your exact ballot by address: every race, judge and question explained, who's running and who's funding them.**
 Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi Hack Night's open civic data.
 
-[![Live site](public/badges/live-site.svg)](https://govbot-know-your-ballot.vercel.app)
+[![Live site](public/badges/live-site.svg)](https://knowyourballot.getgovbot.org)
 [![Last data refresh](public/badges/data-refreshed.svg)](https://github.com/frankies2727/govbot-know-your-ballot/commits/main)
 [![Good first issues](public/badges/good-first-issues.svg)](https://github.com/frankies2727/govbot-know-your-ballot/labels/good%20first%20issue)
 [![States wanted](public/badges/states-wanted.svg)](https://github.com/frankies2727/govbot-know-your-ballot/labels/new%20state)
@@ -11,9 +11,9 @@ Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi H
 [![License: MIT](public/badges/license.svg)](LICENSE)
 [![Built on Govbot](public/badges/built-on.svg)](https://github.com/chihacknight/govbot)
 
-### 👉 [govbot-know-your-ballot.vercel.app](https://govbot-know-your-ballot.vercel.app) 👈
+### 👉 [knowyourballot.getgovbot.org](https://knowyourballot.getgovbot.org) 👈
 
-<a href="https://govbot-know-your-ballot.vercel.app"><img src="docs/readme/home.jpg" alt="The Know Your Ballot home page: 'Everything on your ballot. All in one place.' with a Go Vote ballot box illustration" width="100%"></a>
+<a href="https://knowyourballot.getgovbot.org"><img src="docs/readme/home.jpg" alt="The Know Your Ballot home page: 'Everything on your ballot. All in one place.' with a Go Vote ballot box illustration" width="100%"></a>
 
 ## ⚡ The short version
 
@@ -28,26 +28,26 @@ Free, open source, nonpartisan. Built on [Govbot](https://getgovbot.org/), Chi H
 
 <table>
 <tr>
-<td width="50%"><a href="https://govbot-know-your-ballot.vercel.app/2027-02/chicago"><img src="public/kyb-og/chicago-2027.png" alt="Know Your Chicago Ballot, February 23, 2027"></a></td>
-<td width="50%"><a href="https://govbot-know-your-ballot.vercel.app/2027-04/oak-park"><img src="public/kyb-og/oak-park-2027.png" alt="Know Your Oak Park Ballot, April 6, 2027"></a></td>
+<td width="50%"><a href="https://knowyourballot.getgovbot.org/2027-02/chicago"><img src="public/kyb-og/chicago-2027.png" alt="Know Your Chicago Ballot, February 23, 2027"></a></td>
+<td width="50%"><a href="https://knowyourballot.getgovbot.org/2027-04/oak-park"><img src="public/kyb-og/oak-park-2027.png" alt="Know Your Oak Park Ballot, April 6, 2027"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://govbot-know-your-ballot.vercel.app/2027-04/denver"><img src="public/kyb-og/denver-2027.png" alt="Know Your Denver Ballot, April 6, 2027"></a></td>
-<td width="50%"><a href="https://govbot-know-your-ballot.vercel.app/2027-03/jacksonville"><img src="public/kyb-og/jacksonville-2027.png" alt="Know Your Jacksonville Ballot, March 9, 2027"></a></td>
+<td width="50%"><a href="https://knowyourballot.getgovbot.org/2027-04/denver"><img src="public/kyb-og/denver-2027.png" alt="Know Your Denver Ballot, April 6, 2027"></a></td>
+<td width="50%"><a href="https://knowyourballot.getgovbot.org/2027-03/jacksonville"><img src="public/kyb-og/jacksonville-2027.png" alt="Know Your Jacksonville Ballot, March 9, 2027"></a></td>
 </tr>
 </table>
 
 | | Election | Election Day | Guide | Data |
 |---|---|---|---|---|
-| 🟢 | **Chicago** city election: mayor, clerk, treasurer, all 50 alderpersons, police district councils | Feb 23, 2027 (runoffs Apr 6) | [/2027-02/chicago](https://govbot-know-your-ballot.vercel.app/2027-02/chicago) | [![2027-02 Chicago data](public/badges/2027-02-chicago.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-02-chicago.yml) |
-| 🟢 | **Jacksonville** city election: mayor, sheriff, county officers, city council | Mar 9, 2027 (runoffs May 18) | [/2027-03/jacksonville](https://govbot-know-your-ballot.vercel.app/2027-03/jacksonville) | [![2027-03 Jacksonville data](public/badges/2027-03-jacksonville.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-03-jacksonville.yml) |
-| 🟢 | **Denver** municipal election: mayor, auditor, clerk and recorder, city council | Apr 6, 2027 (runoffs Jun 1) | [/2027-04/denver](https://govbot-know-your-ballot.vercel.app/2027-04/denver) | [![2027-04 Denver data](public/badges/2027-04-denver.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-denver.yml) |
-| 🟢 | **Oak Park** consolidated election: village trustees, school boards 97 and 200, library, parks, Triton College | Apr 6, 2027 | [/2027-04/oak-park](https://govbot-know-your-ballot.vercel.app/2027-04/oak-park) | [![2027-04 Oak Park data](public/badges/2027-04-oak-park.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-oak-park.yml) |
-| 🟢 | **Wisconsin** spring election: Supreme Court, Court of Appeals, circuit courts | Apr 6, 2027 (primary Feb 16) | [/2027-04/wisconsin](https://govbot-know-your-ballot.vercel.app/2027-04/wisconsin) | [![2027-04 Wisconsin data](public/badges/2027-04-wisconsin.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-wisconsin.yml) |
-| 📜 | **Illinois** midterm: every contest on a Chicago or suburban Cook ballot, judges included, with results | Nov 3, 2026 | [/2026-11/illinois](https://govbot-know-your-ballot.vercel.app/2026-11/illinois) | [![2026-11 Illinois data](public/badges/2026-11-illinois.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-illinois.yml) |
-| 📜 | **Michigan** midterm: governor, U.S. Senate, Congress, Lansing, courts, university boards, proposals | Nov 3, 2026 | [/2026-11/michigan](https://govbot-know-your-ballot.vercel.app/2026-11/michigan) | [![2026-11 Michigan data](public/badges/2026-11-michigan.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-michigan.yml) |
-| 📜 | **Minnesota** midterm: governor, U.S. Senate, Congress, St. Paul, courts, the school-fund amendment, with results | Nov 3, 2026 | [/2026-11/minnesota](https://govbot-know-your-ballot.vercel.app/2026-11/minnesota) | [![2026-11 Minnesota data](public/badges/2026-11-minnesota.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-minnesota.yml) |
-| 📜 | **Wisconsin** midterm: governor, Congress, the Legislature, three constitutional questions | Nov 3, 2026 | [/2026-11/wisconsin](https://govbot-know-your-ballot.vercel.app/2026-11/wisconsin) | [![2026-11 Wisconsin data](public/badges/2026-11-wisconsin.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-wisconsin.yml) |
+| 🟢 | **Chicago** city election: mayor, clerk, treasurer, all 50 alderpersons, police district councils | Feb 23, 2027 (runoffs Apr 6) | [/2027-02/chicago](https://knowyourballot.getgovbot.org/2027-02/chicago) | [![2027-02 Chicago data](public/badges/2027-02-chicago.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-02-chicago.yml) |
+| 🟢 | **Jacksonville** city election: mayor, sheriff, county officers, city council | Mar 9, 2027 (runoffs May 18) | [/2027-03/jacksonville](https://knowyourballot.getgovbot.org/2027-03/jacksonville) | [![2027-03 Jacksonville data](public/badges/2027-03-jacksonville.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-03-jacksonville.yml) |
+| 🟢 | **Denver** municipal election: mayor, auditor, clerk and recorder, city council | Apr 6, 2027 (runoffs Jun 1) | [/2027-04/denver](https://knowyourballot.getgovbot.org/2027-04/denver) | [![2027-04 Denver data](public/badges/2027-04-denver.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-denver.yml) |
+| 🟢 | **Oak Park** consolidated election: village trustees, school boards 97 and 200, library, parks, Triton College | Apr 6, 2027 | [/2027-04/oak-park](https://knowyourballot.getgovbot.org/2027-04/oak-park) | [![2027-04 Oak Park data](public/badges/2027-04-oak-park.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-oak-park.yml) |
+| 🟢 | **Wisconsin** spring election: Supreme Court, Court of Appeals, circuit courts | Apr 6, 2027 (primary Feb 16) | [/2027-04/wisconsin](https://knowyourballot.getgovbot.org/2027-04/wisconsin) | [![2027-04 Wisconsin data](public/badges/2027-04-wisconsin.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2027-04-wisconsin.yml) |
+| 📜 | **Illinois** midterm: every contest on a Chicago or suburban Cook ballot, judges included, with results | Nov 3, 2026 | [/2026-11/illinois](https://knowyourballot.getgovbot.org/2026-11/illinois) | [![2026-11 Illinois data](public/badges/2026-11-illinois.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-illinois.yml) |
+| 📜 | **Michigan** midterm: governor, U.S. Senate, Congress, Lansing, courts, university boards, proposals | Nov 3, 2026 | [/2026-11/michigan](https://knowyourballot.getgovbot.org/2026-11/michigan) | [![2026-11 Michigan data](public/badges/2026-11-michigan.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-michigan.yml) |
+| 📜 | **Minnesota** midterm: governor, U.S. Senate, Congress, St. Paul, courts, the school-fund amendment, with results | Nov 3, 2026 | [/2026-11/minnesota](https://knowyourballot.getgovbot.org/2026-11/minnesota) | [![2026-11 Minnesota data](public/badges/2026-11-minnesota.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-minnesota.yml) |
+| 📜 | **Wisconsin** midterm: governor, Congress, the Legislature, three constitutional questions | Nov 3, 2026 | [/2026-11/wisconsin](https://knowyourballot.getgovbot.org/2026-11/wisconsin) | [![2026-11 Wisconsin data](public/badges/2026-11-wisconsin.svg)](https://github.com/frankies2727/govbot-know-your-ballot/actions/workflows/kyb-2026-11-wisconsin.yml) |
 
 🟢 upcoming · 📜 past, kept as the record with who won.
 

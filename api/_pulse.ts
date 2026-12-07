@@ -86,7 +86,7 @@ export async function ping(redis: Redis, id: string, ip: string, now = Date.now(
 export interface Req { method?: string; query?: Record<string, string | string[] | undefined>; headers: Record<string, string | string[] | undefined> }
 export interface Res { status(code: number): Res; json(body: unknown): void; setHeader(name: string, value: string): void }
 
-const ORIGIN = /^https:\/\/govbot-know-your-ballot(-[a-z0-9-]+)?\.vercel\.app$|^https?:\/\/localhost(:\d+)?$/i;
+const ORIGIN = /^https:\/\/knowyourballot\.getgovbot\.org$|^https:\/\/govbot-know-your-ballot(-[a-z0-9-]+)?\.vercel\.app$|^https?:\/\/localhost(:\d+)?$/i;
 /** A browser on another website can't spend this site's quota: an Origin header, when sent, must be ours. */
 export const ourOrigin = (req: Req) => { const o = String(req.headers.origin ?? ''); return !o || ORIGIN.test(o) || o === process.env.KYB_ORIGIN; };
 export const clientIp = (req: Req) => (String(req.headers['x-forwarded-for'] ?? '').split(',')[0] || 'unknown').trim();
