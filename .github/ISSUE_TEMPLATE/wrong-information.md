@@ -5,7 +5,7 @@ title: "Wrong info: <state> · <race> · <name>"
 labels: wrong-information, data
 ---
 
-**Where** (the page address, e.g. https://govbot-know-your-ballot.vercel.app/illinois/ballot, and the race and name):
+**Where** (the page address, e.g. https://knowyourballot.getgovbot.org/illinois/ballot, and the race and name):
 
 **What it shows:**
 

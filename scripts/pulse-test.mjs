@@ -58,5 +58,6 @@ eq(connect({ REDIS_URL: 'rediss://default:pw@host:6379' }) !== null && connect({
 eq(connect({ REDIS_URL: 'http://not-redis' }), null, 'a non-redis URL is refused');
 // Only this site's own pages may call it.
 const origin = (o) => ourOrigin({ headers: o ? { origin: o } : {} });
+eq(origin('https://knowyourballot.getgovbot.org'), true, 'the site\'s own address');
 eq([origin(''), origin('https://govbot-know-your-ballot.vercel.app'), origin('http://localhost:5173'), origin('https://govbot-know-your-ballot-git-x-frankies2727.vercel.app'), origin('https://someone-elses-app.vercel.app'), origin('https://evil.example')], [true, true, true, true, false, false], 'origins');
 console.log('pulse self-test ok');

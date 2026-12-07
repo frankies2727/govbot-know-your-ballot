@@ -14,7 +14,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const OUT = new URL('../public/kyb-og/', import.meta.url);
 const PORT = 4391;
-const SITE = 'govbot-know-your-ballot.vercel.app';
+const SITE = 'knowyourballot.getgovbot.org';
 
 const STATES = [
   { id: 'illinois', name: 'Illinois', what: 'Every race, judge and question' },
