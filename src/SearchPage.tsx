@@ -86,7 +86,9 @@ export function SearchPage() {
   // Only worked out when nothing matches.
   const didYouMean = useMemo(() => {
     if (!index || !dq.trim() || hits.length) return null;
-    return suggest(dq, vocabulary(index.entries.map((e) => e.p)), (s) => { const c = compile(s); return index.entries.some((e) => match(c, e.p)); });
+    // Offered only when every word of it is a real word of one result: "brandon johnsen" finds
+    // Brandon Johnson only by allowing a typo, so "brandon johnson" is offered instead.
+    return suggest(dq, vocabulary(index.entries.map((e) => e.p)), (s) => { const c = compile(s); return index.entries.some((e) => (match(c, e.p)?.tier ?? 0) >= 2); });
   }, [index, dq, hits.length]);
 
   const searching = !!dq.trim();
@@ -150,7 +152,7 @@ export function SearchPage() {
           </form>
 
           {/* The count, read out when it settles. */}
-          <p role="status" className="min-h-[1.5em] text-[17px] font-bold">{count}</p>
+          <p role="status" className="min-h-[1.5em] text-[17px] font-bold">{count && !hits.length ? `No matches for “${dq.trim()}”.` : count}</p>
 
           {index?.partial && (
             <p className="rounded-xl border-2 border-[var(--kyb-gold)] px-4 py-3">
@@ -183,7 +185,6 @@ export function SearchPage() {
           ) : !hits.length ? (
             <div className="space-y-6">
               <div className="space-y-2 text-[17px]">
-                <p className="font-bold">No matches for “{dq.trim()}”.</p>
                 {didYouMean ? (
                   <p>Did you mean <button type="button" onClick={() => run(didYouMean)} className="min-h-[44px] font-bold underline underline-offset-4">{didYouMean}</button>?</p>
                 ) : <p>Try fewer words, a last name, or an office like “mayor” or “judge”.</p>}

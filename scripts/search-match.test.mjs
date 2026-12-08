@@ -81,4 +81,10 @@ test('did you mean', () => {
   assert.equal(suggest('supreme', v), null);
   assert.equal(suggest('zzzzzzzz', v), null);
   assert.equal(distance('kitten', 'sitting'), 3);
+  // Every word is corrected, and only a suggestion whose words all really match (no typo) is offered:
+  // "johnsen" is one letter from Ann Johnsen, but only "brandon johnson" finds a person.
+  const people = [prepare('Brandon Johnson'), prepare('Ann Johnsen'), prepare('Pat Jensen')];
+  const strict = (s) => people.some((p) => (match(compile(s), p)?.tier ?? 0) >= 2);
+  assert.equal(suggest('brnadon jonsen', vocabulary(people), strict), 'brandon johnson');
+  assert.equal(suggest('brnadon zzzzzz', vocabulary(people), strict), null);
 });
