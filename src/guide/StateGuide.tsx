@@ -619,7 +619,7 @@ function Landing({ spec, everything, ballotHref, address, setAddress, status, on
     const questions: SectionCard = { ...SECTIONS.find((s) => s.id === 'measures')!, n: data.measures.length, hint: `${(copy.everyone ?? 'statewide').replace(/^./, (c) => c.toUpperCase())} · yes or no on each`, items: data.measures.map((m) => ({ id: m.id, title: m.title, sub: 'Statewide', question: m.question, plain: m.plain })) };
     return { headliners, more, questions };
   }, [data, SECTIONS, config]);
-  const sectionTitles = Object.fromEntries(SECTIONS.map((s) => [s.id, s.title]));
+  const sectionTitles = useMemo(() => Object.fromEntries(SECTIONS.map((s) => [s.id, s.title])), [SECTIONS]);
   // Spins while the browser finds you and the lookup runs.
   const [locating, setLocating] = useState(false);
   useEffect(() => { if (!status.busy) setLocating(false); }, [status.busy]);

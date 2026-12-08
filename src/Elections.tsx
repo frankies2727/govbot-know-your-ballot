@@ -25,6 +25,9 @@ function fromAddress(): Filters {
 
 /** Writes the filters into the address, leaving out what is already the page's default. */
 function toAddress(f: Filters) {
+  // Only the home page's own address: after a quick Back then Forward, this
+  // page can mount once the address is already another page's (/search?q=…).
+  if (location.pathname !== '/') return;
   const q = new URLSearchParams();
   if (f.states.length) q.set('state', f.states.join(','));
   if (f.types.length) q.set('type', f.types.join(','));
