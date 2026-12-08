@@ -231,7 +231,7 @@ function Drawer({ items, current, at, onGo, onClose }: { items: LandingItem[]; c
                             {s.n != null && <span className="text-sm font-black">{s.n}</span>}
                           </button>
                           {s.offices && (
-                            <ul className="mb-1 ml-[2.1rem] border-l-2 pl-2" style={{ borderColor: s.color }}>
+                            <ul className="mb-2 ml-[2.1rem] mr-3 overflow-hidden rounded-lg border-2 px-1 py-0.5" style={{ borderColor: s.color }}>
                               {s.offices.filter((o) => document.getElementById(o.id)).map((o) => (
                                 <li key={o.id}>
                                   <button type="button" onClick={() => onGo(o.id)} className="w-full flex items-center gap-2 py-1.5 pr-3 pl-1 text-left text-[14px] hover:bg-[var(--kyb-chip)]">

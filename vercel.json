@@ -76,6 +76,10 @@
       "destination": "/2027-04/oak-park/index.html"
     },
     {
+      "source": "/search",
+      "destination": "/search/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
@@ -128,6 +132,15 @@
     },
     {
       "source": "/2027-04/denver/ballot",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/search",
       "headers": [
         {
           "key": "X-Robots-Tag",

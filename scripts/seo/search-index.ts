@@ -1,10 +1,11 @@
-// The home page's search over every guide: each race, candidate, seat holder
+// The site-wide search over every guide: each race, candidate, seat holder
 // who isn't running, judge up for retention and ballot question, by name.
-// Written at build time to dist/kyb-search.json, which src/HomeSearch.tsx
-// fetches only once someone starts a search, so the home page itself stays
-// light. Compact rows (about 3,500 of them); the page builds the links.
+// Written at build time to dist/kyb-search.json, which src/siteIndex.ts
+// fetches only once someone starts a search (the home page's box or the
+// results page, /search), so no page gets heavier. Compact rows (about 3,500
+// of them); the page folds the words and builds the links.
 //
-//   g: [guide id, "Chicago · Feb 23, 2027", election date]
+//   g: [guide id, place ("Chicago"), election date]
 //   r: [guide index, contest id, title, kind]   kind 0 race, 1 judge's retention, 2 ballot question
 //   c: [contest index, name, party, holder?]    holder 1 = holds the seat, not on this ballot
 
@@ -20,7 +21,6 @@ const NAMES: Partial<Record<GuideId, string>> = {
   illinois: 'Illinois', michigan: 'Michigan', minnesota: 'Minnesota', wisconsin: 'Wisconsin',
   'chicago-2027': 'Chicago', 'jacksonville-2027': 'Jacksonville', 'denver-2027': 'Denver', 'oak-park-2027': 'Oak Park', 'wisconsin-2027': 'Wisconsin spring',
 };
-const day = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const party = (c: { party?: string }) => (c.party && !/^(no party|nonpartisan|unaffiliated)$/i.test(c.party) ? c.party : '');
 const office = (r: Race) => r.office.replace(/\s*\(\d+ seats?\)\s*$/i, '');
 
@@ -31,7 +31,7 @@ export function searchIndex(): SearchIndex {
   for (const id of Object.keys(GUIDE_PATHS) as GuideId[]) {
     let b: Ballot;
     try { b = JSON.parse(readFileSync(`src/data/${id}/ballot.json`, 'utf8')); } catch { continue; }
-    const gi = out.g.push([id, `${NAMES[id] ?? id} · ${day(b.election.date)}`, b.election.date]) - 1;
+    const gi = out.g.push([id, NAMES[id] ?? id, b.election.date]) - 1;
     for (const r of b.races) {
       const ri = out.r.push([gi, r.id, office(r), 0]) - 1;
       for (const c of r.candidates) out.c.push([ri, c.name, party(c)]);

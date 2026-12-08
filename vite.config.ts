@@ -98,9 +98,12 @@ function siteMeta() {
       writeFileSync(path.join(outDir, 'sitemap.xml'), sitemapXml(SITE, pages));
       writeFileSync(path.join(outDir, 'llms.txt'), llmsTxt(SITE, [...states, ...later.map(({ g, asOf }) => ({ slug: g.id, name: g.short, path: guidePath(g.id), asOf, portal: g.portal, what: g.what }))], people[0]?.path));
       writeFileSync(path.join(outDir, 'llms-full.txt'), llmsFull(SITE, pagesData));
-      // The home page's search over every guide's races and candidates (src/HomeSearch.tsx, fetched on first use).
+      // The site-wide search over every guide's races and candidates (src/siteIndex.ts, fetched on first use).
       writeFileSync(path.join(outDir, 'kyb-search.json'), JSON.stringify(searchIndex()));
       const shell = readFileSync(path.join(outDir, 'index.html'), 'utf8');
+      // The results page (/search?q=…): the bare app shell, kept out of search engines and the sitemap.
+      mkdirSync(path.join(outDir, 'search'), { recursive: true });
+      writeFileSync(path.join(outDir, 'search', 'index.html'), shell.replace(/<title>[\s\S]*?<meta name="twitter:image"[^>]*>/, `<title>Search every guide · Know Your Ballot</title>\n    <meta name="robots" content="noindex, follow" />`));
       // Each page: its own head tags, structured data, and the readable text inside the root (the app's first render replaces it).
       const readable = (html: string, body: string, ld: unknown) => html.replace('<div id="root"></div>', `<div id="root">${body}</div>`).replace('</head>', `${BODY_CSS}\n    ${jsonScript(ld)}\n  </head>`);
       for (const page of Object.keys(PAGES).filter((p) => p && !LATER_GUIDES.some((g) => g.id === p))) {

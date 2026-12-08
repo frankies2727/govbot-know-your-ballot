@@ -62,6 +62,10 @@ if (existsSync('dist/index.html')) {
     ok(blocks.length === 1 && ['ProfilePage', 'Person', 'BreadcrumbList'].every((t) => types.includes(t)), `${page}: profile, person and breadcrumb markup`);
   }
   ok(dist('llms.txt').includes('## Candidates'), 'llms.txt explains the candidate pages');
+  // The search results page: served, kept out of search engines and the sitemap.
+  ok(dist('search/index.html').includes('<meta name="robots" content="noindex, follow" />') && !dist('search/index.html').includes('rel="canonical"') && !locs.some((l) => l.includes('/search')), 'search page: noindex, no canonical, not in the sitemap');
+  const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'));
+  ok(vercel.rewrites.some((r) => r.source === '/search' && r.destination === '/search/index.html') && vercel.headers.some((h) => h.source === '/search' && h.headers.some((x) => /noindex/.test(x.value))), 'vercel serves /search with noindex');
   const full = dist('llms-full.txt');
   ok(['Illinois', 'Michigan', 'Minnesota', 'Wisconsin'].every((s) => full.includes(`## ${s}`)) && !full.includes('undefined') && dist('llms.txt').includes('llms-full.txt'), 'llms-full.txt covers every state and is linked');
   console.log('dist checks ok');
