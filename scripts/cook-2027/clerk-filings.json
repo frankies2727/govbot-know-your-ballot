@@ -2,7 +2,7 @@
  "source": "https://www.cookcountyclerkil.gov/elections/results-and-election-data/election-results/candidate-filing",
  "read": "2026-12-10",
  "total": 587,
- "rows": 565,
+ "rows": 573,
  "filings": [
   {
    "jurisdiction": "Harvey School District 152",
@@ -3957,6 +3957,62 @@
    "term": "4",
    "name": "Diana Rodriguez",
    "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Maywood-Melrose Park-Broadview School District 89",
+   "term": "4",
+   "name": "Diana Rodriguez",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Midlothian School District 143",
+   "term": "4",
+   "name": "Vincent Harlston",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Dolton School District 148",
+   "term": "2",
+   "name": "Kathy Jean Cherry",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Prairie Hills Elementary School District 144",
+   "term": "4",
+   "name": "Justin S. Winston",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Cook County School District 130",
+   "term": "4",
+   "name": "Roberto Gomez Valadez",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Skokie School District 73.5",
+   "term": "4",
+   "name": "Vitaliy Bunimovich",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Cook County School District 130",
+   "term": "4",
+   "name": "Daniel M. Rosado",
+   "filed": "",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Evanston Township High School District 202",
+   "term": "4",
+   "name": "Erinma Nwoke",
+   "filed": "",
    "status": ""
   }
  ]

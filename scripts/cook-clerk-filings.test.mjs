@@ -66,3 +66,11 @@ test('reads the table printout: broken words joined, cut rows mended, no address
   ]);
   assert.ok(!JSON.stringify(parseTable(BBOX)).includes('Example'));
 });
+
+test('two copies of the page make one list: each filing once, a date from whichever copy has it', async () => {
+  const { mergeCopies } = await import('./cook-clerk-filings.mjs');
+  const a = [{ jurisdiction: 'Cicero School District 99', term: '4', name: 'Derek Dominick', filed: '2026-11-16', status: '' }];
+  const b = [{ jurisdiction: 'Cicero School District 99', term: '4', name: 'Derek  Dominick', filed: '', status: '' },
+    { jurisdiction: 'Cicero School District 99', term: '4', name: 'Martha Patricia Garcia', filed: '', status: '' }];
+  assert.deepEqual(mergeCopies([b, a]).map((f) => [f.name, f.filed]), [['Derek  Dominick', '2026-11-16'], ['Martha Patricia Garcia', '']]);
+});

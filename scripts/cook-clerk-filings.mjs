@@ -55,7 +55,9 @@ export function parseFilings(text) {
  * column is read past, never kept; this layout prints no status column.
  */
 export function parseTable(bbox) {
-  const COLS = ['jurisdiction', 'office', 'term', 'name', 'party', 'address', 'filed'];
+  // A narrower printout keeps only the first five columns (no address, no filing date).
+  const ALL = [['JURIS', 'jurisdiction'], ['OFFIC', 'office'], ['TERM', 'term'], ['CAND', 'name'], ['PART', 'party'], ['ADDR', 'address'], ['FILIN', 'filed']];
+  let COLS = [];
   const recs = [];
   let header = null; // each column's left edge, from the header row ("JURIS", "OFFIC", …)
   let cut = null; // the top half of a row a page break cut
@@ -74,10 +76,14 @@ export function parseTable(bbox) {
     const head = words.find((w) => w.t === 'JURIS');
     if (head && !header) {
       // The header's words wrap ("JURIS / DICTI / ON") and centre, so each column is found by its first word.
-      const at = ['JURIS', 'OFFIC', 'TERM', 'CAND', 'PART', 'ADDR', 'FILIN'].map((t) => words.find((w) => w.t === t && Math.abs(w.y0 - head.y0) < 40)?.x0);
-      if (at.every((x) => x != null)) header = at;
+      const found = ALL.map(([t, k]) => [k, words.find((w) => w.t === t && Math.abs(w.y0 - head.y0) < 40)?.x0]).filter(([, x]) => x != null);
+      if (['jurisdiction', 'term', 'name'].every((k) => found.some(([c]) => c === k))) {
+        found.sort((a, b) => a[1] - b[1]);
+        COLS = found.map(([k]) => k);
+        header = found.map(([, x]) => x);
+      }
     }
-    if (!header || header.length < COLS.length) continue;
+    if (!header) continue;
     const left = header[0] - 4, right = header.at(-1) + (header[1] - header[0]);
     const col = (w) => { let i = 0; while (i + 1 < header.length && w.x0 >= header[i + 1] - 4) i++; return i; };
     // The site's footer ("CLERK'S OFFICE · ABOUT · OTHER GOVERNMENT LINKS") ends the table on the last page.
@@ -104,24 +110,49 @@ export function parseTable(bbox) {
       const rec = Object.fromEntries(COLS.map((k, c) => [k, cells[c]]));
       // A page break cuts a row in two: its top half ends one page, the rest starts the next.
       if (i === 0 && cut) { for (const k of COLS) rec[k] = join(cut[k], rec[k]); cut = null; }
-      if (/^\d{4}\//.test(rec.filed)) { recs.push(rec); continue; }
+      // A whole row has its term (the middle of the row, so a page break leaves it on one half).
+      if (/^\d+$/.test(rec.term ?? '') && rec.name) { recs.push(rec); continue; }
       if (i === rows.length - 1) cut = rec;
       else if (i === 0 && recs.length) { const last = recs.at(-1); for (const k of COLS) last[k] = join(last[k], rec[k]); }
     }
   }
-  return recs.map((r) => ({ jurisdiction: tidy(r.jurisdiction), term: tidy(r.term), name: tidy(r.name), filed: (r.filed.match(/^\d{4}\/\d{1,2}\/\d{1,2}/)?.[0] ?? '').replaceAll('/', '-'), status: '' }));
+  return recs.map((r) => ({ jurisdiction: tidy(r.jurisdiction), term: tidy(r.term), name: tidy(r.name), filed: ((r.filed ?? '').match(/^\d{4}\/\d{1,2}\/\d{1,2}/)?.[0] ?? '').replace(/\/(\d)(?=\/|$)/g, '/0$1').replaceAll('/', '-'), status: '' }));
+}
+
+/**
+ * Several saved copies of the same page as one list: each printout can lose a few rows at
+ * its page breaks, and different ones lose different rows. A filing is the same one when
+ * its jurisdiction, term and name agree; the first copy with a filing date gives it.
+ */
+export function mergeCopies(copies) {
+  const key = (f) => [f.jurisdiction, f.term, f.name].join('|').toLowerCase().replace(/[^a-z0-9|]+/g, '');
+  const out = new Map();
+  for (const f of copies.flat()) {
+    const had = out.get(key(f));
+    if (!had) out.set(key(f), { ...f });
+    else { if (!had.filed && f.filed) had.filed = f.filed; if (!had.status && f.status) had.status = f.status; }
+  }
+  return [...out.values()];
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const [pdf, read] = process.argv.slice(2);
-  if (!pdf) throw new Error('usage: node scripts/cook-clerk-filings.mjs <saved Candidate Filing page.pdf> [YYYY-MM-DD saved]');
-  const pdftotext = (...a) => execFileSync('pdftotext', [...a, pdf, '-'], { encoding: 'utf8', maxBuffer: 1 << 28 });
-  const text = pdftotext('-layout');
-  const cards = /Jurisdiction:/.test(text);
-  const all = cards ? parseFilings(text) : parseTable(pdftotext('-bbox'));
-  const total = Number(text.match(/(\d+)\s+Total/)?.[1]) || null; // what the page said it lists
+  const args = process.argv.slice(2);
+  const read = args.find((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
+  const pdfs = args.filter((a) => a !== read);
+  if (!pdfs.length) throw new Error('usage: node scripts/cook-clerk-filings.mjs <saved page.pdf> [<another copy.pdf> …] [YYYY-MM-DD saved]');
+  let total = null;
+  const copies = pdfs.map((pdf) => {
+    const pdftotext = (...a) => execFileSync('pdftotext', [...a, pdf, '-'], { encoding: 'utf8', maxBuffer: 1 << 28 });
+    const text = pdftotext('-layout');
+    const cards = /Jurisdiction:/.test(text);
+    const recs = cards ? parseFilings(text) : parseTable(pdftotext('-bbox'));
+    total ??= Number(text.match(/(\d+)\s+Total/)?.[1]) || null; // what the page said it lists
+    console.log(`${pdf}: ${recs.length} filings (${cards ? 'cards' : 'table'})`);
+    return recs;
+  });
+  const all = mergeCopies(copies);
   const out = { source: CLERK_PAGE, read: read ?? new Date().toISOString().slice(0, 10), total, rows: all.length, filings: all };
   writeFileSync(FILE, `${JSON.stringify(out, null, 1)}\n`);
-  console.log(`Cook County Clerk: ${all.length} filings read (${cards ? 'cards' : 'table'})${total ? `; the page says ${total}` : ''}`);
-  if (total && all.length < total) console.warn(`${total - all.length} filings are missing from this copy: save it again, from a narrow window (it prints each filing as a card)`);
+  console.log(`Cook County Clerk: ${all.length} filings${total ? ` of the ${total} the page lists` : ''}`);
+  if (total && all.length < total) console.warn(`${total - all.length} filings are missing from these copies: save the page again, from a narrow window (it prints each filing as a card)`);
 }
