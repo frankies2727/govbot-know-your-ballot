@@ -67,6 +67,8 @@ const LIST: Election[] = [
     what: 'Three village trustees, the District 97 and District 200 school boards, library trustees, park commissioners and two Triton College trustees.' },
   { id: 'il-2027-river-forest', state: 'illinois', date: '2027-04-06', title: 'River Forest village election', type: 'local', guide: { label: 'Open the River Forest ballot guide', id: 'river-forest-2027' },
     what: 'Three village trustees, the District 90 and District 200 school boards, library trustees, park commissioners and two Triton College trustees.' },
+  { id: 'il-2027-berwyn', state: 'illinois', date: '2027-04-06', title: 'Berwyn school and park election', type: 'local', guide: { label: 'Open the Berwyn ballot guide', id: 'berwyn-2027' },
+    what: 'The District 98, District 100 and Morton District 201 school boards, three Morton College trustees and the park district commissioners.' },
   { id: 'co-2027-denver', state: 'colorado', date: '2027-04-06', title: 'Denver city election', type: 'local', guide: { label: 'Open the Denver ballot guide', id: 'denver-2027' },
     what: 'Mayor, auditor, clerk and recorder and all 13 City Council seats, by mail ballot.' },
   { id: 'wi-2027-spring', state: 'wisconsin', date: '2027-04-06', title: 'Spring election', type: 'local', guide: { label: 'Open the spring ballot guide', id: 'wisconsin-2027' },

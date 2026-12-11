@@ -1,5 +1,5 @@
 // What a crawler or an AI assistant reads at a later election's guide
-// (/2027-02/chicago, /2027-03/jacksonville, /2027-04/denver, /2027-04/wisconsin, /2027-04/oak-park, /2027-04/river-forest) before any script runs: every race on
+// (/2027-02/chicago, /2027-03/jacksonville, /2027-04/denver, /2027-04/wisconsin, /2027-04/oak-park, /2027-04/river-forest, /2027-04/berwyn) before any script runs: every race on
 // the ballot with its candidates and who holds the seat, the guide's common
 // questions, and the page's structured data. Built from the same data and copy
 // the app shows (src/data/<guide>/ballot.json, src/<guide>/), so the page text,
@@ -24,6 +24,8 @@ import { ELECTION_DAY as OAK_PARK_DAY } from '../../src/oak-park-2027/dates';
 import { oakParkFaq } from '../../src/oak-park-2027/faq';
 import { explainOffice as riverForestExplain } from '../../src/river-forest-2027/config';
 import { riverForestFaq } from '../../src/river-forest-2027/faq';
+import { explainOffice as berwynExplain } from '../../src/berwyn-2027/config';
+import { berwynFaq } from '../../src/berwyn-2027/faq';
 import { candidatePath } from '../../src/lib/candidateLink';
 import type { Faq } from '../../src/seo/faq';
 import { isoDate, longDate } from '../../src/seo/format';
@@ -90,6 +92,14 @@ export const LATER_GUIDES: GuidePage[] = [
     sections: [['Village Board: three trustees', 'city'], ['School boards: District 90 and District 200', 'school'], ['Library Trustees and Park District Commissioners', 'council'], ['Triton College trustees', 'education']],
     explain: riverForestExplain, faq: riverForestFaq,
     short: 'River Forest', portal: { name: 'Cook County Clerk', url: 'https://www.cookcountyclerkil.gov/elections' }, what: 'River Forest’s Apr 6, 2027 consolidated election: three village trustees, the District 90 and District 200 school boards, library trustees, park commissioners and two Triton College trustees',
+  },
+  {
+    id: 'berwyn-2027', heading: 'Know Your Berwyn Ballot: the Apr 6, 2027 school and park election', name: 'Know Your Berwyn Ballot',
+    day: OAK_PARK_DAY, hours: '6am to 7pm', event: 'Berwyn consolidated election 2027', place: { type: 'City', name: 'Berwyn, Illinois' },
+    listFrom: 'the Cook County Clerk’s list of school board filings, until the ballot is certified', narrows: 'your school district (District 98 north of Cermak Road, District 100 south of it)',
+    sections: [['School boards: District 98 or 100, and District 201', 'school'], ['Morton College trustees', 'education'], ['Park district commissioners', 'council']],
+    explain: berwynExplain, faq: berwynFaq,
+    short: 'Berwyn', portal: { name: 'Cook County Clerk', url: 'https://www.cookcountyclerkil.gov/elections' }, what: 'Berwyn’s Apr 6, 2027 consolidated election: the District 98, District 100 and Morton District 201 school boards, three Morton College trustees and the park district commissioners',
   },
   {
     id: 'wisconsin-2027', heading: 'Know Your Wisconsin Spring Ballot: Apr 6, 2027', name: 'Know Your Wisconsin Spring Ballot',
