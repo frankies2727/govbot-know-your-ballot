@@ -52,3 +52,15 @@ export function outlineOf(layer) {
   }).join('');
   return { width: 600, height: Math.round((y1 - y0) * ky), path, bbox: [+x0.toFixed(4), +y0.toFixed(4), +x1.toFixed(4), +y1.toFixed(4)], kx: +kx.toFixed(3), ky: +ky.toFixed(3) };
 }
+
+/**
+ * A place's own boundary from the Census Bureau's TIGERweb (Places layer), in the same
+ * format as readLayer: for a guide's map when its precinct layer can't be read. `name`
+ * as the Census spells it ("River Forest village"), `state` its FIPS code ("17").
+ */
+export async function censusPlace(name, state) {
+  const url = 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4';
+  const layer = await readLayer(url, (a) => a.NAME, `NAME='${name.replace(/'/g, "''")}' AND STATE='${state}'`);
+  if (!layer.length) throw new Error(`${name}: not in the Census places layer`);
+  return layer;
+}

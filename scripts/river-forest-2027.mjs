@@ -15,15 +15,16 @@
 //     as Oak Park's, so they're copied from that guide's data (build it first).
 //   - Campaign money: the State Board's files, each committee's reports since
 //     Jan 1, 2025.
-//   - The village's precincts (the hero's map): Cook County GIS.
+//   - The village's precincts (the hero's map): Cook County GIS; while it can't
+//     be read, and there's no map yet, the Census Bureau's village boundary.
 // Usage: node scripts/river-forest-2027.mjs  (ISBE_DIR=<dir> to use files already
 // downloaded).
 
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { outlineOf, readLayer } from './city-maps.mjs';
+import { censusPlace, outlineOf, readLayer } from './city-maps.mjs';
 import { addCandidatePhotos, addHolderPhotos, applyBriefs } from './briefs.mjs';
 import { settleBallots } from './ballot-order.mjs';
 import { recentBills } from './illinois/govbot.mjs';
@@ -231,6 +232,9 @@ async function main() {
     if (precincts.length < 5) throw new Error(`only ${precincts.length} River Forest precincts`);
     writeFileSync(new URL('outline.json', OUT), `${JSON.stringify(outlineOf(precincts))}\n`);
     console.log(`Map: ${precincts.length} precincts`);
+  } else if (!existsSync(new URL('outline.json', OUT))) {
+    const place = await soft('Census boundary', () => censusPlace('River Forest village', '17'), null);
+    if (place) { writeFileSync(new URL('outline.json', OUT), `${JSON.stringify(outlineOf(place))}\n`); console.log('Map: the Census boundary, until Cook County GIS answers'); }
   }
 
   const laws = await soft('govbot bills', () => recentBills('il'), prev?.laws ?? []);
