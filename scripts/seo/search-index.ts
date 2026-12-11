@@ -19,7 +19,7 @@ export interface SearchIndex { g: [string, string, string][]; r: [number, string
 const RETENTION_LINKS = new Set<GuideId>(['illinois']);
 const NAMES: Partial<Record<GuideId, string>> = {
   illinois: 'Illinois', michigan: 'Michigan', minnesota: 'Minnesota', wisconsin: 'Wisconsin',
-  'chicago-2027': 'Chicago', 'jacksonville-2027': 'Jacksonville', 'denver-2027': 'Denver', 'oak-park-2027': 'Oak Park', 'river-forest-2027': 'River Forest', 'wisconsin-2027': 'Wisconsin spring',
+  'chicago-2027': 'Chicago', 'jacksonville-2027': 'Jacksonville', 'denver-2027': 'Denver', 'oak-park-2027': 'Oak Park', 'river-forest-2027': 'River Forest', 'berwyn-2027': 'Berwyn', 'wisconsin-2027': 'Wisconsin spring',
 };
 const party = (c: { party?: string }) => (c.party && !/^(no party|nonpartisan|unaffiliated)$/i.test(c.party) ? c.party : '');
 const office = (r: Race) => r.office.replace(/\s*\(\d+ seats?\)\s*$/i, '');

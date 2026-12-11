@@ -69,6 +69,7 @@ const ELECTIONS = [
   ['kyb-2027-04-denver.yml', '2027-04 Denver'],
   ['kyb-2027-04-oak-park.yml', '2027-04 Oak Park'],
   ['kyb-2027-04-river-forest.yml', '2027-04 River Forest'],
+  ['kyb-2027-04-berwyn.yml', '2027-04 Berwyn'],
   ['kyb-2027-04-wisconsin.yml', '2027-04 Wisconsin'],
 ];
 

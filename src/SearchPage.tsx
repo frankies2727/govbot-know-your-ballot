@@ -16,6 +16,7 @@ import './chicago-2027/chicago.css';
 import './denver-2027/denver.css';
 import './oak-park-2027/oak-park.css';
 import './river-forest-2027/river-forest.css';
+import './berwyn-2027/berwyn.css';
 import './jacksonville-2027/jacksonville.css';
 
 // The results page, /search?q=…: everything every guide holds that matches,

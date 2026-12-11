@@ -2,7 +2,7 @@
  "source": "https://www.cookcountyclerkil.gov/elections/results-and-election-data/election-results/candidate-filing",
  "read": "2026-12-10",
  "total": 587,
- "rows": 573,
+ "rows": 587,
  "filings": [
   {
    "jurisdiction": "Harvey School District 152",
@@ -30,21 +30,21 @@
    "term": "4",
    "name": "Luz Chavez",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "J. Sterling Morton High School District 201",
    "term": "4",
    "name": "Dolores S Sanchez",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "J. Sterling Morton High School District 201",
    "term": "4",
    "name": "David Goldberg",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Leyden High School District 212",
@@ -254,21 +254,21 @@
    "term": "4",
    "name": "Sharon Coleman",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Calumet City School District 155",
    "term": "4",
    "name": "Sandra Jamerson",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Calumet City School District 155",
    "term": "4",
    "name": "Jaelah Coleman",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Chicago Heights School District 170",
@@ -380,14 +380,14 @@
    "term": "4",
    "name": "Mason B. Newell",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Rich Township High School District 227",
    "term": "4",
    "name": "Brandon Newell",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Rich Township High School District 227",
@@ -401,7 +401,7 @@
    "term": "4",
    "name": "Lance L. Jefferson",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Rich Township High School District 227",
@@ -1071,7 +1071,7 @@
   {
    "jurisdiction": "Niles Township High School District 219",
    "term": "4",
-   "name": "Ticia Doughty - Ashcroft",
+   "name": "Ticia Doughty-Ashcroft",
    "filed": "2026-11-16",
    "status": ""
   },
@@ -1393,7 +1393,7 @@
   {
    "jurisdiction": "Dolton School District 148",
    "term": "4",
-   "name": "Aritha D. Windom -Harvey",
+   "name": "Aritha D. Windom-Harvey",
    "filed": "2026-11-16",
    "status": ""
   },
@@ -2046,7 +2046,7 @@
    "term": "4",
    "name": "Theresa Hicks-Harris",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Park Forest School District 163",
@@ -2095,7 +2095,7 @@
    "term": "4",
    "name": "Bushra Amiwala",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Withdrawn"
   },
   {
    "jurisdiction": "Skokie School District 73.5",
@@ -2137,7 +2137,7 @@
    "term": "4",
    "name": "Ricca Louissaint",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Community Consolidated School District 21",
@@ -2249,7 +2249,7 @@
    "term": "4",
    "name": "Ken Williams Jr",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Evergreen Park School District 124",
@@ -2389,7 +2389,7 @@
    "term": "4",
    "name": "Philip Benford",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Berkeley School District 87",
@@ -2746,7 +2746,7 @@
    "term": "4",
    "name": "Gina R. Brent (R)",
    "filed": "2026-11-16",
-   "status": ""
+   "status": "Removed"
   },
   {
    "jurisdiction": "Palos Heights School District 128",
@@ -3320,21 +3320,21 @@
    "term": "4",
    "name": "Leland Hooks",
    "filed": "2026-11-20",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Ford Heights School District 169",
    "term": "4",
    "name": "Adelia R. Jones",
    "filed": "2026-11-20",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Ford Heights School District 169",
    "term": "4",
    "name": "Curtis Lee Strayhorne",
    "filed": "2026-11-20",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Skokie School District 69",
@@ -3523,7 +3523,7 @@
    "term": "4",
    "name": "Guadalupe Almanza",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Homewood-Flossmoor Community High School District 233",
@@ -3537,21 +3537,21 @@
    "term": "4",
    "name": "Shyrl Griffin",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Lindop School District 92",
    "term": "4",
    "name": "Steven Taylor",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Lindop School District 92",
    "term": "4",
    "name": "Gregory Buchanan",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Brookfield-La Grange Park School District 95",
@@ -3698,7 +3698,7 @@
    "term": "4",
    "name": "RaDonna Brown",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Evanston/Skokie School District 65",
@@ -3733,7 +3733,7 @@
    "term": "4",
    "name": "Carmelita Hubbard",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Indian Springs School District 109",
@@ -3754,7 +3754,7 @@
    "term": "4",
    "name": "Kendall Parrott",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Norridge School District 80",
@@ -3768,7 +3768,7 @@
    "term": "4",
    "name": "Ricky Gandhi",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Withdrawn"
   },
   {
    "jurisdiction": "South Holland School District 151",
@@ -3866,7 +3866,7 @@
    "term": "4",
    "name": "Darcell Ross",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Community Consolidated School District 168",
@@ -3943,7 +3943,7 @@
    "term": "4",
    "name": "Antoine Bass",
    "filed": "2026-11-23",
-   "status": ""
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Maywood-Melrose Park-Broadview School District 89",
@@ -3953,66 +3953,164 @@
    "status": ""
   },
   {
-   "jurisdiction": "Maywood-Melrose Park-Broadview School",
+   "jurisdiction": "Maywood-Melrose Park-Broadview School District 89",
    "term": "4",
    "name": "Diana Rodriguez",
    "filed": "2026-11-23",
    "status": ""
   },
   {
-   "jurisdiction": "Maywood-Melrose Park-Broadview School District 89",
-   "term": "4",
-   "name": "Diana Rodriguez",
-   "filed": "",
-   "status": ""
-  },
-  {
    "jurisdiction": "Midlothian School District 143",
    "term": "4",
    "name": "Vincent Harlston",
-   "filed": "",
+   "filed": "2026-11-23",
    "status": ""
   },
   {
    "jurisdiction": "Dolton School District 148",
    "term": "2",
    "name": "Kathy Jean Cherry",
-   "filed": "",
+   "filed": "2026-11-23",
    "status": ""
   },
   {
    "jurisdiction": "Prairie Hills Elementary School District 144",
    "term": "4",
    "name": "Justin S. Winston",
-   "filed": "",
+   "filed": "2026-11-23",
    "status": ""
   },
   {
    "jurisdiction": "Cook County School District 130",
    "term": "4",
    "name": "Roberto Gomez Valadez",
-   "filed": "",
-   "status": ""
+   "filed": "2026-11-23",
+   "status": "Challenged"
   },
   {
    "jurisdiction": "Skokie School District 73.5",
    "term": "4",
    "name": "Vitaliy Bunimovich",
-   "filed": "",
+   "filed": "2026-11-23",
    "status": ""
   },
   {
    "jurisdiction": "Cook County School District 130",
    "term": "4",
    "name": "Daniel M. Rosado",
-   "filed": "",
+   "filed": "2026-11-23",
    "status": ""
   },
   {
    "jurisdiction": "Evanston Township High School District 202",
    "term": "4",
    "name": "Erinma Nwoke",
-   "filed": "",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Cook County School District 130",
+   "term": "4",
+   "name": "Diego A. Alatorre",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Cook County School District 130",
+   "term": "2",
+   "name": "Octavio Carbajal",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Cook County School District 130",
+   "term": "4",
+   "name": "Salvador Guerrero",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Riverside-Brookfield High School District 208",
+   "term": "4",
+   "name": "Corinne Mieszczak",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Oak Lawn Community High School District 229",
+   "term": "4",
+   "name": "Safaa Zarzour",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "J. Sterling Morton High School District 201",
+   "term": "2",
+   "name": "Rosa Raygoza-Fernandez",
+   "filed": "2026-11-23",
+   "status": "Challenged"
+  },
+  {
+   "jurisdiction": "Maine Township High School District 207",
+   "term": "4",
+   "name": "Riyad Abukhalaf",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Bloom Township High School District 206",
+   "term": "4",
+   "name": "Ivan Robert Baader",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Prairie Hills Elementary School District 144",
+   "term": "4",
+   "name": "Joyce Dickerson",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Calumet City School District 155",
+   "term": "4",
+   "name": "Lamarr X. Miller",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Calumet City School District 155",
+   "term": "4",
+   "name": "Claudia Alvarez",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "South Holland School District 151",
+   "term": "4",
+   "name": "Benjamin L. Clark",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Prairie Hills Elementary School District 144",
+   "term": "4",
+   "name": "Karmaleta 'KC' Mosley",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Calumet City School District 155",
+   "term": "4",
+   "name": "Shanell Kayote",
+   "filed": "2026-11-23",
+   "status": ""
+  },
+  {
+   "jurisdiction": "Riverside-Brookfield High School District 208",
+   "term": "4",
+   "name": "Naomi Tselepis",
+   "filed": "2026-11-23",
    "status": ""
   }
  ]
