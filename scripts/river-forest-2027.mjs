@@ -6,10 +6,11 @@
 //     District 90's May 2025 notice of its new board, the Library's board
 //     page), checked Dec 11, 2026, and below as RACES. The Park District's
 //     pages turn automated readers away, so who holds its seats isn't listed.
-//   - Who's running: the Illinois State Board of Elections' candidate files
-//     (as for Oak Park: ./oak-park-2027.mjs), and the Wednesday Journal's
-//     reports of who filed once filing closed (ANNOUNCED below), until the
-//     ballot is certified Jan 28, 2027.
+//   - Who's running: District 90's filers from the Cook County Clerk's list
+//     (./cook-clerk-filings.mjs); the Illinois State Board of Elections'
+//     candidate files (as for Oak Park: ./oak-park-2027.mjs); and the
+//     Wednesday Journal's reports of who filed once filing closed (ANNOUNCED
+//     below), until the ballot is certified Jan 28, 2027.
 //   - District 200 (OPRF High School) and Triton College: the same contests
 //     as Oak Park's, so they're copied from that guide's data (build it first).
 //   - Campaign money: the State Board's files, each committee's reports since
@@ -28,6 +29,7 @@ import { settleBallots } from './ballot-order.mjs';
 import { recentBills } from './illinois/govbot.mjs';
 import { addDonors, addStateMoney, candidatesOnFile, ISBE_BASE, ISBE_FILES } from './illinois/isbe.mjs';
 import { sameName } from './wiki.mjs';
+import { clerkFilings } from './cook-clerk-filings.mjs';
 
 const GUIDE = 'river-forest-2027';
 const ROOT = new URL('..', import.meta.url);
@@ -40,6 +42,7 @@ const ELECTION = { name: 'Consolidated Election', date: '2027-04-06' };
 const PRECINCTS = 'https://gis.cookcountyil.gov/traditional/rest/services/electionSrvcLite/MapServer/1';
 const DISCLOSURE = 'https://www.elections.il.gov/CampaignDisclosure/CommitteeSearch.aspx';
 const ON_FILE = 'Listed with the State Board';
+const CLERK_STATUS = 'Filed with the County Clerk';
 const ANNOUNCED_STATUS = 'Announced';
 const readAt = new Date().toISOString();
 const today = readAt.slice(0, 10);
@@ -53,7 +56,6 @@ const SRC = {
 
 // The Wednesday Journal's reports once filing closed.
 const VILLAGE_FILERS = 'https://www.oakpark.com/2026/11/24/seven-candidates-but-no-incumbents-vying-for-river-forest-village-board/';
-const SCHOOL_FILERS = 'https://www.oakpark.com/2026/11/24/contested-elections-for-april/';
 const LIBRARY_FILERS = 'https://www.oakpark.com/2026/12/04/river-forest-public-library-board-of-trustees-president-scott-delano-trustee-becky-shaw-to-run-for-reelection-unopposed/';
 
 /** Seat holders the news reports as not running again. */
@@ -86,10 +88,6 @@ const SECTION = { 'd200-board': 'school', 'triton-trustee': 'education' };
 export const ANNOUNCED = [
   ...['Nathan Mellman', 'John Morrissey', 'Margaret E. “Margie” Cekander', 'Salvador L. Gamino', 'Kent Kramer', 'Thomas Lamm', 'Melinda Peterson']
     .map((name) => ({ race: 'village-trustee', name, source: VILLAGE_FILERS })),
-  { race: 'd90-board', name: 'Joe Cortese', holder: 'Joseph Cortese', source: SCHOOL_FILERS },
-  { race: 'd90-board', name: 'Eric Isenberg', source: SCHOOL_FILERS },
-  { race: 'd90-board', name: 'Kristine Mackey', source: SCHOOL_FILERS },
-  { race: 'd90-board', name: 'Jen Mann', source: SCHOOL_FILERS },
   { race: 'library-trustee', name: 'Scott Delano', source: LIBRARY_FILERS },
   { race: 'library-trustee', name: 'Becky Shaw', source: LIBRARY_FILERS },
 ];
@@ -99,6 +97,13 @@ export const ANNOUNCED = [
  * Body and place must both match ("Trustee · Village · Oak Park" is the
  * neighbour's board); District 90 also needs the candidate's town.
  */
+/** The Cook County Clerk's jurisdiction + term -> River Forest's own school board race, or null. */
+export function clerkRace(jurisdiction) {
+  return /^River Forest School District 90$/.test(jurisdiction) ? 'd90-board' : null;
+}
+/** District 90 filers whose filed name differs from the board's roster ("Joe" Cortese). */
+const ALSO_KNOWN = { 'Joe Cortese': 'Joseph Cortese' };
+
 export function raceFor(p, town) {
   const office = p.office.toLowerCase(), type = p.districtType.toLowerCase(), district = p.district.toLowerCase();
   if (type === 'village' && district === 'river forest' && office === 'trustee') return 'village-trustee';
@@ -133,6 +138,16 @@ async function main() {
   const races = RACES.map(({ id, office, section, voteFor }) => ({ id, office, section, area: null, voteFor, writeIn: false, numbered: false, candidates: [] }));
   const byId = new Map(races.map((r) => [r.id, r]));
 
+  // Filed with the Cook County Clerk (District 90): ./cook-clerk-filings.mjs, from a saved copy of the Clerk's page.
+  const clerk = clerkFilings(clerkRace);
+  const holderOf = new Map();
+  for (const f of clerk.filings) {
+    const c = { ballot: 0, name: f.name, party: '', filing: CLERK_STATUS, profile: clerk.source };
+    if (ALSO_KNOWN[f.name]) holderOf.set(c, ALSO_KNOWN[f.name]);
+    byId.get(f.race).candidates.push(c);
+  }
+  console.log(`Cook County Clerk: ${clerk.filings.length} District 90 filings (read ${clerk.read})`);
+
   // Who's running: the State Board's files, River Forest's own bodies only.
   const dir = await soft('ISBE files', isbeFiles, null);
   const towns = new Map();
@@ -152,7 +167,6 @@ async function main() {
     }
   }
   // Reported in the news, not on file yet.
-  const holderOf = new Map();
   for (const a of ANNOUNCED) {
     const race = byId.get(a.race);
     const on = race.candidates.find((c) => sameName(c.name, a.name) || (a.holder && sameName(c.name, a.holder)));

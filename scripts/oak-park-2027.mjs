@@ -32,6 +32,7 @@ import { settleBallots } from './ballot-order.mjs';
 import { recentBills } from './illinois/govbot.mjs';
 import { addDonors, addStateMoney, candidatesOnFile, ISBE_BASE, ISBE_FILES } from './illinois/isbe.mjs';
 import { sameName } from './wiki.mjs';
+import { clerkFilings } from './cook-clerk-filings.mjs';
 
 const ROOT = new URL('..', import.meta.url);
 const OUT = new URL('src/data/oak-park-2027/', ROOT);
@@ -134,6 +135,13 @@ export function raceFor(p, town) {
   return null;
 }
 
+/** The Cook County Clerk's jurisdiction + term -> Oak Park's school board race, or null. */
+export function clerkRace(jurisdiction, term) {
+  if (/^Oak Park School District 97$/.test(jurisdiction)) return term === '2' ? 'd97-board-2-year' : 'd97-board';
+  if (/^Oak Park and River Forest High School District 200$/.test(jurisdiction)) return 'd200-board';
+  return null;
+}
+
 /** "Abboreno Corbin" files as "Corbin": the article's fuller name wins when the two agree. */
 const titleCase = (s) => s.toLowerCase().replace(/(^|[\s'-])\p{L}/gu, (m) => m.toUpperCase());
 
@@ -162,7 +170,7 @@ async function main() {
 
   // Who's running: ISBE's files, Oak Park's bodies only.
   // Filed with the Cook County Clerk (school boards): ./cook-clerk-filings.mjs, from a saved copy of the Clerk's page.
-  const clerk = JSON.parse(readFileSync(new URL('scripts/oak-park-2027/clerk-filings.json', ROOT), 'utf8'));
+  const clerk = clerkFilings(clerkRace);
   for (const f of clerk.filings) {
     if (/withdrawn|removed/i.test(f.status)) { console.log(`  Cook County Clerk: ${f.name} (${f.race}) ${f.status.toLowerCase()}`); continue; }
     byId.get(f.race).candidates.push({ ballot: 0, name: f.name, party: '', filing: CLERK_STATUS, profile: clerk.source });

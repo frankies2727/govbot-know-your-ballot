@@ -77,7 +77,7 @@ export const RIVER_FOREST_2027: StateConfig = {
   researchLinks,
   moneySource: () => 'Illinois State Board of Elections',
   noMoney: () => 'No campaign committee reports on file with the Illinois State Board of Elections. A candidate who raises or spends under $5,000 doesn’t need a committee.',
-  compareNote: 'Money comes from Illinois State Board of Elections reports since Jan 1, 2025. Who’s running comes from the State Board’s 2027 candidate filings, the Cook County Clerk’s filings (District 200) and the Wednesday Journal’s reports for those who aren’t listed with either; the official ballot is certified Jan 28, 2027.',
+  compareNote: 'Money comes from Illinois State Board of Elections reports since Jan 1, 2025. Who’s running comes from the Cook County Clerk’s filings (Districts 90 and 200), the State Board’s 2027 candidate filings and the Wednesday Journal’s reports for those who aren’t listed with either; the official ballot is certified Jan 28, 2027.',
   electionDate: ELECTION_DAY,
   listFinal: false,
   noCandidates: 'No one is listed with the State Board for this seat yet, and we haven’t found a published list of who filed. Petitions were filed Nov 16–23, 2026; the certified ballot (Jan 28, 2027) will say.',
