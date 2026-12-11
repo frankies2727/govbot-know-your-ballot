@@ -74,3 +74,18 @@ test('two copies of the page make one list: each filing once, a date from whiche
     { jurisdiction: 'Cicero School District 99', term: '4', name: 'Martha Patricia Garcia', filed: '', status: '' }];
   assert.deepEqual(mergeCopies([b, a]).map((f) => [f.name, f.filed]), [['Derek  Dominick', '2026-11-16'], ['Martha Patricia Garcia', '']]);
 });
+
+test('reads the page copied as text: every filing, its status, never the address', async () => {
+  const { parseText } = await import('./cook-clerk-filings.mjs');
+  const TEXT = `Election Date:\n\nApril 06, 2027\nFilter by Status:\n\nAll\n587 Total
+J. Sterling Morton High School District 201\nBoard Member\n4\nLuz Chavez\nNON\n1 Example Ave.\nBerwyn, IL 60402\n2026/11/16\n08:00 AM\nChallenged
+Cicero School District 99\nBoard Member\n4\nDerek Dominick\nNON\n2 Example St.\nCicero, IL 60804\n2026/11/16\n08:00 AM
+J. Sterling Morton High School District 201\nBoard Member\n2\nRosa Raygoza-Fernandez\nNON\n3 Example Ave.\nBerwyn, IL 60402\n2026/11/23\n04:30 PM\nChallenged\n`;
+  const recs = parseText(TEXT);
+  assert.deepEqual(recs, [
+    { jurisdiction: 'J. Sterling Morton High School District 201', term: '4', name: 'Luz Chavez', filed: '2026-11-16', status: 'Challenged' },
+    { jurisdiction: 'Cicero School District 99', term: '4', name: 'Derek Dominick', filed: '2026-11-16', status: '' },
+    { jurisdiction: 'J. Sterling Morton High School District 201', term: '2', name: 'Rosa Raygoza-Fernandez', filed: '2026-11-23', status: 'Challenged' },
+  ]);
+  assert.ok(!JSON.stringify(recs).includes('Example'));
+});

@@ -143,6 +143,7 @@ async function main() {
   const clerk = clerkFilings(clerkRace);
   const holderOf = new Map();
   for (const f of clerk.filings) {
+    if (/withdrawn|removed/i.test(f.status)) { console.log(`  Cook County Clerk: ${f.name} ${f.status.toLowerCase()}`); continue; }
     const c = { ballot: 0, name: f.name, party: '', filing: CLERK_STATUS, profile: clerk.source };
     if (ALSO_KNOWN[f.name]) holderOf.set(c, ALSO_KNOWN[f.name]);
     byId.get(f.race).candidates.push(c);

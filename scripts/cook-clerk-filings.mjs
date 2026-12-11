@@ -1,11 +1,12 @@
 // Suburban Cook's school board filers from the Cook County Clerk's Candidate Filing
 // page (cookcountyclerkil.gov/elections/results-and-election-data/election-results/candidate-filing),
-// saved from a browser as a PDF. The Clerk's site turns away automated requests (a
+// saved from a browser. The Clerk's site turns away automated requests (a
 // Cloudflare block, even to a real browser), so a person saves the page (Election
 // Date: April 06, 2027; Status: All) and runs:
-//   node scripts/cook-clerk-filings.mjs <saved page.pdf> [YYYY-MM-DD it was saved]
-// A narrow window prints each filing as a card ("Jurisdiction: …"), a wide one as a
-// table; both are read. It writes scripts/cook-2027/clerk-filings.json, every filing on
+//   node scripts/cook-clerk-filings.mjs <saved page.txt|.pdf> [more copies…] [YYYY-MM-DD it was saved]
+// Best: select the whole page, copy and paste it into a text file (nothing is lost). A
+// PDF works too (cards from a narrow window, or a table), though printing can drop rows
+// at page breaks; several copies merge. It writes scripts/cook-2027/clerk-filings.json, every filing on
 // the page, which each suburban Cook guide maps to its own races (clerkFilings). Only
 // jurisdiction, term, name, filing date and status are kept: the page also prints each
 // candidate's home address, which is never copied.
@@ -120,6 +121,28 @@ export function parseTable(bbox) {
 }
 
 /**
+ * The page copied as text (select all, copy, paste into a text file): no page breaks,
+ * so nothing is lost. Each filing is jurisdiction, office, term, candidate, party, one
+ * or two address lines (read past, never kept), the filing date and time, then a
+ * status line when there is one ("Challenged", "Withdrawn", "Removed").
+ */
+export function parseText(text) {
+  const L = text.split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+  const starts = (i) => i + 4 < L.length && /^\d+$/.test(L[i + 2]) && /^[A-Z]{2,4}$/.test(L[i + 4]);
+  const recs = [];
+  for (let i = 0; i < L.length;) {
+    if (!starts(i)) { i++; continue; }
+    let j = i + 5;
+    while (j < L.length && !/^\d{4}\/\d{2}\/\d{2}$/.test(L[j])) j++;
+    let k = j + 2; // past the date and its time
+    const status = k < L.length && !starts(k) ? L[k++] : '';
+    recs.push({ jurisdiction: L[i], term: L[i + 2], name: L[i + 3], filed: (L[j] ?? '').replaceAll('/', '-'), status });
+    i = k;
+  }
+  return recs;
+}
+
+/**
  * Several saved copies of the same page as one list: each printout can lose a few rows at
  * its page breaks, and different ones lose different rows. A filing is the same one when
  * its jurisdiction, term and name agree; the first copy with a filing date gives it.
@@ -139,9 +162,16 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const args = process.argv.slice(2);
   const read = args.find((a) => /^\d{4}-\d{2}-\d{2}$/.test(a));
   const pdfs = args.filter((a) => a !== read);
-  if (!pdfs.length) throw new Error('usage: node scripts/cook-clerk-filings.mjs <saved page.pdf> [<another copy.pdf> …] [YYYY-MM-DD saved]');
+  if (!pdfs.length) throw new Error('usage: node scripts/cook-clerk-filings.mjs <saved page.txt|.pdf> [<another copy> …] [YYYY-MM-DD saved]');
   let total = null;
   const copies = pdfs.map((pdf) => {
+    if (/\.txt$/i.test(pdf)) { // the page copied as text
+      const text = readFileSync(pdf, 'utf8');
+      total ??= Number(text.match(/(\d+)\s+Total/)?.[1]) || null;
+      const recs = parseText(text);
+      console.log(`${pdf}: ${recs.length} filings (text)`);
+      return recs;
+    }
     const pdftotext = (...a) => execFileSync('pdftotext', [...a, pdf, '-'], { encoding: 'utf8', maxBuffer: 1 << 28 });
     const text = pdftotext('-layout');
     const cards = /Jurisdiction:/.test(text);
@@ -154,5 +184,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const out = { source: CLERK_PAGE, read: read ?? new Date().toISOString().slice(0, 10), total, rows: all.length, filings: all };
   writeFileSync(FILE, `${JSON.stringify(out, null, 1)}\n`);
   console.log(`Cook County Clerk: ${all.length} filings${total ? ` of the ${total} the page lists` : ''}`);
-  if (total && all.length < total) console.warn(`${total - all.length} filings are missing from these copies: save the page again, from a narrow window (it prints each filing as a card)`);
+  if (total && all.length < total) console.warn(`${total - all.length} filings are missing from these copies: copy the page as text instead (select all, copy, paste into a .txt file)`);
 }
