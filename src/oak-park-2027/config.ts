@@ -2,6 +2,7 @@ import type { GuideSection } from '../guide/spec';
 import { campaignLink, type ResearchLink } from '../research';
 import type { StateConfig } from '../state';
 import type { Candidate, Race } from '../types';
+import { COOK_LINKS } from '../cook-2027/dates';
 import { ELECTION_DAY } from './dates';
 
 // Everything specific to Oak Park's Apr 6, 2027 consolidated election that the
@@ -13,10 +14,7 @@ import { ELECTION_DAY } from './dates';
 // 17, 2026.
 
 export const LINKS = {
-  /** The Cook County Clerk runs suburban Cook's elections: registration, sample ballot, polling place. */
-  clerk: 'https://www.cookcountyclerkil.gov/elections',
-  myInfo: 'https://www.cookcountyclerkil.gov/elections/your-voter-information',
-  registerOnline: 'https://ova.elections.il.gov/',
+  ...COOK_LINKS,
   village: 'https://www.oak-park.us/your-government/elected-officials',
   villageClerk: 'https://www.oak-park.us/Government/Leadership/Office-of-Village-Clerk',
   d97: 'https://www.op97.org/boe',
@@ -25,13 +23,6 @@ export const LINKS = {
   park: 'https://pdop.org/welcome/board-of-commissioners/',
   triton: 'https://www.triton.edu/about/administration/board-of-trustees.html',
   tritonNotice: 'https://www.triton.edu/images_documents/contentassets/board-of-trustees-documents/consolidated_election_2027_notice_of_filing1.pdf',
-  calendar: 'https://cdn.ymaws.com/www.ilparks.org/resource/resmgr/legislative_material/election_calendar/2027electionandcampaignfinan.pdf',
-  candidatesGuide: 'https://www.stclaircountyil.gov/webdocuments/departments/countyclerk/2027Resources/2027%20Candidates%20Guide%20(1).pdf',
-  disclosure: 'https://www.elections.il.gov/CampaignDisclosure/CommitteeSearch.aspx',
-  /** Who the State Board lists as a candidate: the records the guide reads (Candidates.txt, CanElections.txt). */
-  candidateSearch: 'https://www.elections.il.gov/CampaignDisclosure/CandidateSearch.aspx',
-  /** Who filed petitions for suburban Cook's offices, published once filing closes. */
-  countyFiling: 'https://www.cookcountyclerkil.gov/elections/results-and-election-data/election-results/candidate-filing',
   /** Ranked-choice voting: the 2024 question and what has happened since. */
   rcvQuestion: 'https://www.lwvoprf.org/oak-park-referendums.html',
   rcvNews: 'https://www.oakpark.com/2024/11/06/oak-park-ranked-choice-voting-approved/',

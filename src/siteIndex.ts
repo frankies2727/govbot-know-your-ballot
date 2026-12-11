@@ -54,7 +54,7 @@ const whenOf = (iso: string) => (iso < TODAY ? `${MONTH.format(at(iso))} · past
 const GUIDE_INK: Record<GuideId, string> = {
   ...Object.fromEntries(GUIDE_STATES.map((s) => [s, STATE_INK[s]])) as Record<GuideState, string>,
   'chicago-2027': 'var(--chi-blue)', 'jacksonville-2027': STATE_INK.florida, 'denver-2027': STATE_INK.colorado,
-  'oak-park-2027': 'var(--op-gold)', 'wisconsin-2027': STATE_INK.wisconsin,
+  'oak-park-2027': 'var(--op-gold)', 'river-forest-2027': 'var(--rf-gold)', 'wisconsin-2027': STATE_INK.wisconsin,
 };
 
 const NOV_2026 = 'November 2026 midterm: every race, judge and question';
@@ -65,6 +65,7 @@ const GUIDES: { id: GuideId; title: string; detail: string; day: string; words: 
   { id: 'jacksonville-2027', title: 'Jacksonville ballot guide', detail: 'City election (May 18 runoffs): mayor, sheriff, county officers and City Council', day: '2027-03-09', words: 'duval florida city sheriff property appraiser tax collector supervisor council runoff' },
   { id: 'denver-2027', title: 'Denver ballot guide', detail: 'City election (Jun 1 runoffs): mayor, auditor, clerk and recorder and City Council', day: '2027-04-06', words: 'colorado city municipal auditor clerk recorder council at-large runoff' },
   { id: 'oak-park-2027', title: 'Oak Park ballot guide', detail: 'Village election: trustees, District 97 and 200 school boards, library, parks and Triton College', day: '2027-04-06', words: 'illinois village consolidated trustee school board oprf library park district triton ranked choice' },
+  { id: 'river-forest-2027', title: 'River Forest ballot guide', detail: 'Village election: trustees, District 90 and 200 school boards, library, parks and Triton College', day: '2027-04-06', words: 'illinois village consolidated trustee school board oprf library park district triton' },
   { id: 'wisconsin-2027', title: 'Wisconsin spring ballot guide', detail: 'Spring election (Feb 16 primary where needed): Supreme Court, Court of Appeals and circuit courts', day: '2027-04-06', words: 'supreme court judge appeals circuit primary' },
 ];
 
