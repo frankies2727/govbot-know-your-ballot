@@ -1,0 +1,18 @@
+/* Know Your Ballot: River Forest's consolidated election, Apr 6, 2027. A
+   palette from the village's name: forest green, river blue, autumn gold and
+   the sky. Brand colours stay the same in both themes; each section carries
+   the ink that reads on it (config.ts). The shared tokens are in ballot.css. */
+:root {
+  --rf-green: #1F4D3D;
+  --rf-gold: #D4A72C;
+  --rf-river: #1F5C8A;
+  --rf-sky: #9CC9E8;
+}
+
+/* rf-green and rf-river as a border, button or dot: too dark on the dark page, so the dark theme lightens them; the light theme keeps the deep shades. */
+:root { --rf-green-hi: #3A6E5C; --rf-river-hi: #3D72A0; }
+:root[data-theme="light"] { --rf-green-hi: #1F4D3D; --rf-river-hi: #1F5C8A; }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) { --rf-green-hi: #1F4D3D; --rf-river-hi: #1F5C8A; } }
+
+/* The guide's accent (buttons, focus rings, the selection colour) and the ink that reads on it; the precinct map glows gold. */
+.kyb-rf { --kyb-accent: var(--rf-gold); --kyb-accent-ink: #10201A; --kyb-map-glow: color-mix(in srgb, var(--rf-gold) 45%, transparent); }

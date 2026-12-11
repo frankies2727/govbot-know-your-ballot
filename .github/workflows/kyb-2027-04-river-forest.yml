@@ -1,0 +1,44 @@
+name: Daily data · 2027-04 River Forest
+
+# Rebuilds src/data/river-forest-2027 for the Apr 6, 2027 consolidated election:
+# campaign committees on file with the State Board, their money and donors,
+# who holds each seat and the precinct map. See scripts/river-forest-2027.mjs.
+# Commits the result; Vercel redeploys the site from main. One workflow per
+# election, so each can be run, paused (Actions → this workflow → Disable) or
+# retired on its own.
+
+# District 200 and Triton College are Oak Park's races too, so this runs
+# right after Oak Park's build and copies them from its fresh data.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Daily data · 2027-04 Oak Park']
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kyb-2027-04-river-forest
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ./.github/actions/kyb-setup
+        with:
+          photos: true
+          browser: true
+          isbe: true
+
+      - name: Build ballot data
+        run: node scripts/river-forest-2027.mjs || echo "::warning::2027-04 River Forest build failed; yesterday's data kept"
+
+      - uses: ./.github/actions/kyb-commit
+        with:
+          paths: src/data/river-forest-2027 public/kyb-photos/river-forest-2027 public/kyb-photos/river-forest-2027-office
+          message: 'Daily data: 2027-04 River Forest'

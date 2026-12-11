@@ -79,3 +79,17 @@ test('Oak Park: State Board offices map to the village’s races, and only Oak P
   assert.equal(opRace(p('Member', 'School', '97'), 'Oak Park'), 'd97'); // term unknown until certified
   assert.equal(RACES.length, 7);
 });
+
+test('River Forest: State Board offices map to the village’s own races, and only River Forest’s', async () => {
+  const { raceFor: rfRace, RACES, ANNOUNCED } = await import('./river-forest-2027.mjs');
+  const p = (office, districtType, district) => ({ office, districtType, district });
+  assert.equal(rfRace(p('Trustee', 'Village', 'River Forest'), 'River Forest'), 'village-trustee');
+  assert.equal(rfRace(p('Trustee', 'Village', 'Oak Park'), 'Oak Park'), null); // the neighbour's board
+  assert.equal(rfRace(p('Trustee', 'Library', 'River Forest'), 'River Forest'), 'library-trustee');
+  assert.equal(rfRace(p('Commissioner', 'Park', 'River Forest'), 'River Forest'), 'park-commissioner');
+  assert.equal(rfRace(p('Member', 'School', '90'), 'River Forest'), 'd90-board');
+  assert.equal(rfRace(p('Member', 'School', '90'), 'Bolingbrook'), null); // another District 90
+  assert.equal(rfRace(p('Member', 'School', '200'), 'River Forest'), null); // District 200 comes from Oak Park's data
+  assert.equal(RACES.length, 4);
+  assert.ok(ANNOUNCED.every((a) => RACES.some((r) => r.id === a.race)));
+});
