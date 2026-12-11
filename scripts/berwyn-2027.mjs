@@ -15,16 +15,15 @@
 //     so those races say who holds the seats until the ballot is certified
 //     (Jan 28, 2027).
 //   - Campaign money: the State Board's files, as for Oak Park.
-//   - The school districts (the address lookup) and the map: the Census
-//     Bureau's TIGERweb; the map shows Cook County's precincts once its GIS
-//     answers.
+//   - The school districts (the address lookup) and the map (Berwyn's city
+//     blocks, drawn like a street map): the Census Bureau's TIGERweb.
 // Usage: node scripts/berwyn-2027.mjs  (ISBE_DIR=<dir> to use files already downloaded).
 
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { censusPlace, outlineOf, readLayer } from './city-maps.mjs';
+import { blocksOf, censusPlace, readLayer } from './city-maps.mjs';
 import { addCandidatePhotos, addHolderPhotos, applyBriefs } from './briefs.mjs';
 import { settleBallots } from './ballot-order.mjs';
 import { recentBills } from './illinois/govbot.mjs';
@@ -37,7 +36,6 @@ const ROOT = new URL('..', import.meta.url);
 const OUT = new URL(`src/data/${GUIDE}/`, ROOT);
 const UA = 'KnowYourBallot/1.0 (+https://github.com/frankies2727/govbot-know-your-ballot)';
 const ELECTION = { name: 'Consolidated Election', date: '2027-04-06' };
-const PRECINCTS = 'https://gis.cookcountyil.gov/traditional/rest/services/electionSrvcLite/MapServer/1';
 /** The Census Bureau's elementary school districts (TIGERweb, current vintage). */
 const ELEMENTARY = 'https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/School/MapServer/2';
 const SCHOOL_GEOID = { '1706060': '98', '1706090': '100' };
@@ -189,16 +187,9 @@ async function main() {
   }, null);
   if (school) writeFileSync(new URL('districts.json', OUT), `${JSON.stringify({ layers: { school } })}\n`);
 
-  // The hero's map: the city's precincts, else (until Cook County's GIS answers) the Census boundary.
-  const precincts = await soft('precincts', () => readLayer(PRECINCTS, (a) => a.Precinct_Number, "Township_Name='BERWYN'"), null);
-  if (precincts) {
-    if (precincts.length < 10) throw new Error(`only ${precincts.length} Berwyn precincts`);
-    writeFileSync(new URL('outline.json', OUT), `${JSON.stringify(outlineOf(precincts))}\n`);
-    console.log(`Map: ${precincts.length} precincts`);
-  } else if (!existsSync(new URL('outline.json', OUT))) {
-    const place = await soft('Census boundary', () => censusPlace('Berwyn city', '17'), null);
-    if (place) { writeFileSync(new URL('outline.json', OUT), `${JSON.stringify(outlineOf(place))}\n`); console.log('Map: the Census boundary, until Cook County GIS answers'); }
-  }
+  // The hero's map: Berwyn's city blocks, the streets between them (src/berwyn-2027/Hero.tsx).
+  const blocks = await soft('city blocks', async () => blocksOf(await censusPlace('Berwyn city', '17')), null);
+  if (blocks) { writeFileSync(new URL('blocks.json', OUT), `${JSON.stringify(blocks)}\n`); console.log(`Map: ${blocks.blocks.filter(Boolean).length} colours of city blocks`); }
 
   const laws = await soft('govbot bills', () => recentBills('il'), prev?.laws ?? []);
   const all = races.reduce((n, r) => n + r.candidates.length, 0);
