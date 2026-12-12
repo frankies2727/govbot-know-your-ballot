@@ -8,6 +8,17 @@
   },
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "govbot-know-your-ballot.vercel.app"
+        }
+      ],
+      "destination": "https://knowyourballot.getgovbot.org/:path",
+      "permanent": true
+    },
+    {
       "source": "/:state(illinois|michigan|minnesota|wisconsin)",
       "destination": "/2026-11/:state",
       "permanent": true
