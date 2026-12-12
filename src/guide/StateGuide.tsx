@@ -1,7 +1,7 @@
 import { ArrowLeft, ChevronDown, Crosshair, ListChecks, Loader2, MapPin, Printer, Search, Share2 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
 import { ClearButton } from '../components/ClearButton';
-import { BrowsingBadge, BrowsingNotice, Confetti, HowBallotWorks, Locating, ProgressHead, ProgressLine, usePinnedBar, useWide, SectionCards, SectionPanel, useBallotView, useDocumentMeta, BackToTop, ReportLink, SavedPicks, PlanReference, type SectionCard } from '../Bits';
+import { BrowsingBadge, BrowsingNotice, Confetti, HowBallotWorks, Locating, ProgressHead, ProgressLine, useCompactBar, usePinnedBar, useWide, SectionCards, SectionPanel, useBallotView, useDocumentMeta, BackToTop, ReportLink, SavedPicks, PlanReference, type SectionCard } from '../Bits';
 import { Group } from '../Calendar';
 import { GUIDES, guideUrl } from '../hosts';
 import { routeHref } from '../lib/router';
@@ -356,6 +356,7 @@ export function StateGuide({ spec }: { spec: GuideSpec }) {
   ));
 
   const wide = useWide();
+  const { compact, keep } = useCompactBar(wide);
   // The view tabs, search and browsing notice: in the sticky bar on wide screens, scrolling under it on phones so the ballot gets the screen.
   // On phones the search is in the pinned bar instead, behind a button there (`searching`).
   const [searching, setSearching] = useState(false);
@@ -363,12 +364,14 @@ export function StateGuide({ spec }: { spec: GuideSpec }) {
     <BallotSearch ballot={browsingCounty ? everything : ballot} everywhere={districts ? everything : undefined} sections={sectionTitles} onJump={(h) => jumpTo(h.section, h.id)}
       autoFocus={inBar} onClose={inBar ? () => setSearching(false) : undefined} />
   );
-  const tools = (
+  // The views, search and notice. Wide screens: once the page has scrolled (`compact`) the pinned
+  // bar keeps only the ring, the count and the search, on one row.
+  const tools = (compact = false) => (
     <>
-      <nav aria-label="Views" className="mt-3 grid grid-cols-3 sm:grid-cols-5 gap-2">{views}</nav>
-      {wide && <div className="mt-3">{search(false)}</div>}
-      {!saved.place && spec.lookup && <BrowsingNotice region={region} onAddAddress={changeAddress}
-        counties={COUNTIES.length ? { list: COUNTIES, value: county, onChange: setCounty, all: `All of ${spec.name}` } : undefined} />}
+      {!compact && <nav aria-label="Views" className="mt-3 w-full grid grid-cols-3 sm:grid-cols-5 gap-2">{views}</nav>}
+      {wide && <div className={compact ? 'min-w-0 flex-1' : 'mt-3 w-full'}>{search(false)}</div>}
+      {!compact && !saved.place && spec.lookup && <div className="w-full"><BrowsingNotice region={region} onAddAddress={changeAddress}
+        counties={COUNTIES.length ? { list: COUNTIES, value: county, onChange: setCounty, all: `All of ${spec.name}` } : undefined} /></div>}
     </>
   );
   const { PlanToVote } = spec;
@@ -401,7 +404,12 @@ export function StateGuide({ spec }: { spec: GuideSpec }) {
             <div ref={barRef} className="sticky top-[calc(var(--kyb-top)+6px)] z-30 -mx-2 sm:-mx-3 px-4 sm:px-6 py-2 lg:py-3 kyb-glass">
               <div className="">
                 {/* Phones: the progress row, with a button that swaps it for the search (same height, so the bar doesn't jump). */}
-                {!wide && searching ? (
+                {wide ? (
+                  <div className="flex flex-wrap items-center gap-x-4">
+                    <div className={compact ? 'shrink-0' : 'min-w-0 w-full'}><ProgressHead wide compact={compact} onContents={() => setContentsOpen(true)} done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} /></div>
+                    {tools(compact)}
+                  </div>
+                ) : searching ? (
                   <div className="flex items-center gap-2">
                     <div className="min-w-0 flex-1">{search(true)}</div>
                     <button type="button" onClick={() => setSearching(false)} aria-label="Close search"
@@ -411,20 +419,19 @@ export function StateGuide({ spec }: { spec: GuideSpec }) {
                   </div>
                 ) : (
                   <div className="flex items-center gap-3">
-                    <div className="min-w-0 flex-1"><ProgressHead wide={wide} onContents={() => setContentsOpen(true)} done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} /></div>
-                    {!wide && <button type="button" onClick={() => setSearching(true)} aria-label="Search races, candidates, judges or questions"
+                    <div className="min-w-0 flex-1"><ProgressHead wide={false} onContents={() => setContentsOpen(true)} done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} /></div>
+                    <button type="button" onClick={() => setSearching(true)} aria-label="Search races, candidates, judges or questions"
                     className="shrink-0 w-11 h-11 rounded-xl border-2 border-[var(--gb-text)] flex items-center justify-center text-[var(--gb-text)] hover:bg-[var(--kyb-chip)]">
                     <Search className="w-5 h-5" aria-hidden="true" />
-                  </button>}
+                  </button>
                   </div>
                 )}
-                {/* Wide screens keep the views, search and notice in the sticky bar; phones let the views and notice scroll so the ballot gets the screen. */}
-                {wide && tools}
               </div>
             </div>
+              {keep}
               <div className="pt-5 space-y-2"><ElectionHeader date={data.election.date} name={copy.electionName} />
                 {dataAsOf && <p className="inline-block rounded-full border-2 border-[var(--gb-blue-hi)] px-3 py-0.5 text-sm font-bold">Data as of {asOfText(dataAsOf)}</p>}</div>
-              {!wide && <div className="pt-3"><ProgressLine done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} />{tools}</div>}
+              {!wide && <div className="pt-3"><ProgressLine done={done} total={total} allDone={allDone} place={saved.place?.label} region={region} onChangeAddress={spec.lookup ? changeAddress : undefined} />{tools()}</div>}
               {!wide && !saved.place && <BrowsingBadge region={region} onAddAddress={changeAddress} />}
             <div className="lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-8 lg:items-start pt-4">
               <ContentsColumn {...contents} />
