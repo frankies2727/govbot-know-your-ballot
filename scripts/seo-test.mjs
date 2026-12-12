@@ -66,6 +66,7 @@ if (existsSync('dist/index.html')) {
   ok(dist('search/index.html').includes('<meta name="robots" content="noindex, follow" />') && !dist('search/index.html').includes('rel="canonical"') && !locs.some((l) => l.includes('/search')), 'search page: noindex, no canonical, not in the sitemap');
   const vercel = JSON.parse(readFileSync('vercel.json', 'utf8'));
   ok(vercel.rewrites.some((r) => r.source === '/search' && r.destination === '/search/index.html') && vercel.headers.some((h) => h.source === '/search' && h.headers.some((x) => /noindex/.test(x.value))), 'vercel serves /search with noindex');
+  ok(vercel.redirects[0].has?.[0]?.value === 'govbot-know-your-ballot.vercel.app' && vercel.redirects[0].destination.startsWith('https://knowyourballot.getgovbot.org/') && vercel.redirects[0].permanent, 'the old vercel.app address forwards to knowyourballot.getgovbot.org');
   const full = dist('llms-full.txt');
   ok(['Illinois', 'Michigan', 'Minnesota', 'Wisconsin'].every((s) => full.includes(`## ${s}`)) && !full.includes('undefined') && dist('llms.txt').includes('llms-full.txt'), 'llms-full.txt covers every state and is linked');
   console.log('dist checks ok');
