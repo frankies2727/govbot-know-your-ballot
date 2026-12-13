@@ -1,1 +1,14 @@
-{}
+{
+ "park-commissioner|Gretchen Hause Kostelny": {
+  "url": "https://www.berwynparks.org/sites/default/files/styles/staff_photo/public/images/stafff/IMG_3604.JPG?itok=8e0yspSH",
+  "page": "https://www.berwynparks.org/board-staff",
+  "credit": "Berwyn Park District",
+  "crop": "323x323+323+120"
+ },
+ "park-commissioner|Zachary Taylor": {
+  "url": "https://www.berwynparks.org/sites/default/files/styles/staff_photo/public/images/stafff/IMG_3633.JPG?itok=er2hoqOt",
+  "page": "https://www.berwynparks.org/board-staff",
+  "credit": "Berwyn Park District",
+  "crop": "500x500+222+76"
+ }
+}

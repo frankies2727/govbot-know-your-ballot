@@ -86,11 +86,6 @@
    "source": "https://yepezforchicago.com/endorsements"
   },
   {
-   "endorser": "Pat Hynes - Cook County Assessor Elect",
-   "kind": "elected official",
-   "source": "https://yepezforchicago.com/endorsements"
-  },
-  {
    "endorser": "Paul Kendrick - State Representative Elect, 12th District",
    "kind": "elected official",
    "source": "https://yepezforchicago.com/endorsements"
@@ -274,6 +269,11 @@
    "endorser": "Theresa Flynn - MWRD Commissioner",
    "kind": "elected official",
    "source": "https://yepezforchicago.com/endorsements"
+  },
+  {
+   "endorser": "Pat Hynes - Cook County Assessor",
+   "kind": "elected official",
+   "source": "https://yepezforchicago.com/endorsements"
   }
  ],
  "alderperson-ward-3|Raheem Uqdah": [
@@ -378,6 +378,11 @@
   {
    "endorser": "JCUA Votes",
    "kind": "party or political organization",
+   "source": "https://patrickfor32.com/"
+  },
+  {
+   "endorser": "Graciela Guzmán, State Senator (20th District)",
+   "kind": "elected official",
    "source": "https://patrickfor32.com/"
   }
  ],
@@ -554,6 +559,11 @@
    "endorser": "Chicago Federation of Labor",
    "kind": "labor union",
    "source": "https://www.bennettfor44.com/endorsements"
+  },
+  {
+   "endorser": "IUOE Local 150",
+   "kind": "labor union",
+   "source": "https://www.bennettfor44.com/endorsements"
   }
  ],
  "alderperson-ward-44|Dennis \"Dj\" Doran": [
@@ -570,6 +580,21 @@
    "kind": "party or political organization",
    "source": "https://chicagodsa.org/2026/08/15/announcing-chicago-dsas-2027-endorsements/",
    "date": "2026-08-15"
+  },
+  {
+   "endorser": "Karen Zaccor, School Board Member District 4A",
+   "kind": "public official (school board member)",
+   "source": "https://www.kalenfor44.com/endorsements"
+  },
+  {
+   "endorser": "Raheem Uqdah, Alderperson Candidate",
+   "kind": "other public figure",
+   "source": "https://www.kalenfor44.com/endorsements"
+  },
+  {
+   "endorser": "Matt Conroy, Illinois 5th Congressional Candidate",
+   "kind": "other public figure",
+   "source": "https://www.kalenfor44.com/endorsements"
   }
  ],
  "alderperson-ward-45|S Gronkiewicz-Doran": [
@@ -590,6 +615,24 @@
    "kind": "other public figure",
    "source": "https://www.sgdfor45.com/endorsements",
    "date": "2026-11-23"
+  },
+  {
+   "endorser": "Run for Something",
+   "kind": "party or political organization",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-12-10"
+  },
+  {
+   "endorser": "Cook County Latino Dems",
+   "kind": "party or political organization",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-12-11"
+  },
+  {
+   "endorser": "David Orr, Founder - Good Government Illinois, Former Cook County Clerk, former 49th Ward Alderman",
+   "kind": "other public figure",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-12-03"
   }
  ],
  "alderperson-ward-46|Angela Clay": [
@@ -604,6 +647,18 @@
    "kind": "advocacy or community group",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "advocacy or community group",
+   "source": "https://jcuavotes.org/endorsements/",
+   "date": "2026-12-11"
   }
  ],
  "alderperson-ward-48|Leni Manaa-Hoppenworth": [
@@ -816,6 +871,18 @@
    "endorser": "48th Ward Neighbors for Justice",
    "kind": "advocacy or community group",
    "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "advocacy or community group",
+   "source": "https://jcuavotes.org/endorsements/",
+   "date": "2026-12-11"
   }
  ],
  "alderperson-ward-50|Debra Silverstein": [
@@ -1206,6 +1273,12 @@
    "kind": "advocacy or community group",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
   }
  ],
  "alderperson-ward-49|Maria Hadden": [
@@ -1214,6 +1287,12 @@
    "kind": "advocacy or community group",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
   }
  ],
  "police-district-council-17|Elizabeth \"Beth\" Rochford": [
@@ -1255,6 +1334,41 @@
   },
   {
    "endorser": "Debby Pope, Dist. 2b",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Northside DFA (Democracy for America)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Miguel Alvelo Rivera for State Rep 40th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Jessica Vásquez for Cook County Commissioner 8th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Rossana Rodriguez, 33rd Ward Alderman",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Andre Vasquez, 40th Ward Alderperson",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Claudia Peralta, Chicago School Board Dist. 1B",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Norma Rios-Sierra, Chicago School Board District 3A",
    "kind": "elected official",
    "source": "https://www.theteamfor17.com/endorsements"
   }
@@ -1300,6 +1414,41 @@
    "endorser": "Debby Pope, Dist. 2b",
    "kind": "elected official",
    "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Northside DFA (Democracy for America)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Miguel Alvelo Rivera for State Rep 40th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Jessica Vásquez for Cook County Commissioner 8th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Rossana Rodriguez, 33rd Ward Alderman",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Andre Vasquez, 40th Ward Alderperson",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Claudia Peralta, Chicago School Board Dist. 1B",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Norma Rios-Sierra, Chicago School Board District 3A",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
   }
  ],
  "police-district-council-17|Patrick \"Paddy\" Lindley": [
@@ -1343,6 +1492,41 @@
    "endorser": "Debby Pope, Dist. 2b",
    "kind": "elected official",
    "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Northside DFA (Democracy for America)",
+   "kind": "party or political organization",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Miguel Alvelo Rivera for State Rep 40th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Jessica Vásquez for Cook County Commissioner 8th District",
+   "kind": "candidate",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Rossana Rodriguez, 33rd Ward Alderman",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Andre Vasquez, 40th Ward Alderperson",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Claudia Peralta, Chicago School Board Dist. 1B",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
+  },
+  {
+   "endorser": "Norma Rios-Sierra, Chicago School Board District 3A",
+   "kind": "elected official",
+   "source": "https://www.theteamfor17.com/endorsements"
   }
  ],
  "police-district-council-19|Sam Schoenburg": [
@@ -1375,6 +1559,80 @@
    "kind": "party or political organization",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  }
+ ],
+ "city-clerk|Anna M. Valencia": [
+  {
+   "endorser": "Cook County Commissioner (and Democratic Nominee for Congress) Donna Miller",
+   "kind": "elected official",
+   "source": "http://www.lawndalenews.com/2026/07/anna-valencia-launches-re-election-bid-for-chicago-city-clerk/",
+   "date": "2026-07-02"
+  },
+  {
+   "endorser": "Alderperson Michelle Harris",
+   "kind": "elected official",
+   "source": "http://www.lawndalenews.com/2026/07/anna-valencia-launches-re-election-bid-for-chicago-city-clerk/",
+   "date": "2026-07-02"
+  },
+  {
+   "endorser": "Alderperson Andre Vasquez",
+   "kind": "elected official",
+   "source": "http://www.lawndalenews.com/2026/07/anna-valencia-launches-re-election-bid-for-chicago-city-clerk/",
+   "date": "2026-07-02"
+  }
+ ],
+ "alderperson-ward-27|Dan Olas": [
+  {
+   "endorser": "Italian American Police Association",
+   "kind": "advocacy or community group",
+   "source": "https://bsky.app/profile/danolas.com/post/3my3gjuxdws2r",
+   "date": "2026-10-17"
+  }
+ ],
+ "alderperson-ward-29|Chris Taliaferro": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-30|Ruth Cruz": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-31|Felix Cardona Jr.": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-32|Scott Waguespack": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-45|Leah Cunningham Pouw": [
+  {
+   "endorser": "Megan Mathias, former candidate for Alderperson in the 45th Ward",
+   "kind": "other public figure",
+   "source": "https://www.leah45.com/endorsements",
+   "date": "2026-12-09"
+  },
+  {
+   "endorser": "Chicago Growth Project",
+   "kind": "advocacy or community group",
+   "source": "https://www.leah45.com/endorsements",
+   "date": "2026-12-09"
   }
  ]
 }

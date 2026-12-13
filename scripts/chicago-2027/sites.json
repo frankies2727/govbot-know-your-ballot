@@ -1,9 +1,11 @@
 {
  "alderperson-ward-12|Julia M. Ramirez": {
   "social": {
+   "instagram": "https://www.instagram.com/the12thward",
    "facebook": "https://www.facebook.com/the12thward",
-   "instagram": "https://www.instagram.com/the12thward"
-  }
+   "x": "https://twitter.com/Ramirezfor12"
+  },
+  "website": "https://ramirezfor12.com/"
  },
  "alderperson-ward-14|Jeylu B. Gutierrez": {
   "social": {
@@ -80,6 +82,7 @@
  "alderperson-ward-25|Nubia Batista Willman": {
   "website": "https://nubiafor25.com/",
   "social": {
+   "bluesky": "https://bsky.app/profile/nubiafor25.bsky.social",
    "facebook": "https://www.facebook.com/nubiafor25",
    "instagram": "https://www.instagram.com/nubiafor25/",
    "youtube": "https://www.youtube.com/@Nubiafor25"
@@ -95,7 +98,12 @@
   "website": "https://drangeefor26ward.com/"
  },
  "alderperson-ward-27|Walter \"Red\" Burnett": {
-  "website": "https://secure.actblue.com/donate/walter--red--burnett-27"
+  "website": "https://secure.actblue.com/donate/walter--red--burnett-27",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61584100769743",
+   "instagram": "https://www.instagram.com/ald.walterburnett",
+   "x": "https://x.com/312walt"
+  }
  },
  "alderperson-ward-27|Nate Cornell": {
   "website": "https://natecornell27.com/",
@@ -248,7 +256,11 @@
   "website": "https://www.qushonaharris.com/"
  },
  "alderperson-ward-37|Howard Ray": {
-  "website": "https://howardrayforalderman.com/"
+  "website": "https://howardrayforalderman.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/HRayfor37thWard/",
+   "instagram": "https://www.instagram.com/howardray664/"
+  }
  },
  "alderperson-ward-37|Kobey Lofton": {
   "website": "https://votekobeylofton.com/",
@@ -305,7 +317,10 @@
   }
  },
  "alderperson-ward-27|Dan Olas": {
-  "website": "https://www.danolas.com/"
+  "website": "https://www.danolas.com/",
+  "social": {
+   "bluesky": "https://bsky.app/profile/danolas.com"
+  }
  },
  "alderperson-ward-28|Precious Joy Frasier": {
   "website": "https://preciousfor28.com/"
@@ -371,6 +386,24 @@
  "alderperson-ward-45|Leah Cunningham Pouw": {
   "social": {
    "bluesky": "https://bsky.app/profile/leahpouw45.bsky.social"
+  }
+ },
+ "alderperson-ward-32|Scott Waguespack": {
+  "website": "https://www.scottforchicago.com/",
+  "social": {
+   "instagram": "https://www.instagram.com/scottfor32/",
+   "bluesky": "https://bsky.app/profile/scottwaguespack.bsky.social",
+   "tiktok": "https://www.tiktok.com/@scott_for_32"
+  }
+ },
+ "alderperson-ward-44|Dennis \"Dj\" Doran": {
+  "website": "https://www.djfor44.com/",
+  "social": {
+   "facebook": "https://facebook.com/djdoranfor44/",
+   "instagram": "https://instagram.com/djdoranfor44/",
+   "tiktok": "https://tiktok.com/@djfor44",
+   "x": "https://x.com/FriendsofDJ",
+   "youtube": "https://www.youtube.com/@FriendsofDJ"
   }
  }
 }

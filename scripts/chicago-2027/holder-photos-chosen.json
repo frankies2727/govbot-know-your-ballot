@@ -123,5 +123,16 @@
   "url": "https://images.foxtv.com/static-media.fox.com/fmcv3/prod/fts/tw6yw84edu9pmxb1/1200/630/rkikt0gvvqrhgyp8.jpg?ve=1&tl=1",
   "page": "https://www.fox32chicago.com/video/fmc-87ikmitazt3y5l1v",
   "credit": "FOX 32 Chicago"
+ },
+ "alderperson-ward-19|Matthew J. O'Shea": {
+  "url": "https://bcc-newspack.s3.amazonaws.com/uploads/2026/09/19thWard-Alderman-091026-1-683x1024.jpg",
+  "page": "https://blockclubchicago.org/2026/09/10/matt-oshea-wont-run-for-19th-ward-alderman-again-after-4-terms/",
+  "credit": "Jim Vondruska for Block Club Chicago",
+  "crop": "330x330+170+150"
+ },
+ "police-district-council-6|David Boykin": {
+  "url": "https://ccpsa.chicago.gov/wp-content/uploads/2024/04/Boykin-David-2024-004-scaled.jpg",
+  "page": "https://ccpsa.chicago.gov/member/david-boykin/",
+  "credit": "Community Commission for Public Safety and Accountability (CCPSA), City of Chicago"
  }
 }

@@ -1041,6 +1041,10 @@
    {
     "text": "A Dec. 3, 2026 update from his office reported that the Department of Public Safety is using a new model to track emergency medical response times, after a 2024 audit found Denver was not meeting response-time goals and emergency medical response times were not meeting national standards.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
+   },
+   {
+    "text": "A Dec. 8, 2026 release from his office reported that Denver Labor, a division of the Auditor's Office, enforced the rights of a record 8,363 workers and secured $2,090,425 in restitution across 802 cases from Nov. 1, 2025 through Oct. 31, 2026.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
    }
   ],
   "priorities": [
@@ -1088,6 +1092,10 @@
    {
     "text": "We make recommendations to improve city services. If our findings lead to shorter response times, faster care for people in crisis, and lives saved, then our work has helped make Denver a safer, healthier, and stronger community,",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
+   },
+   {
+    "text": "I’m proud of Denver Labor and the work our staff do every day to positively impact people’s lives.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
    }
   ],
   "sources": [
@@ -1130,9 +1138,15 @@
     "publisher": "Denver Auditor's Office",
     "date": "2026-12-03",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/City-rolling-out-new-model-to-track-emergency-medical-response-times"
+   },
+   {
+    "title": "Denver Labor helps a record number of workers, recovers $2.09 million",
+    "publisher": "Denver Auditor's Office",
+    "date": "2026-12-08",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
    }
   ],
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-13",
   "social": {
    "facebook": "https://www.facebook.com/DenverAuditorOBrien",
    "x": "https://x.com/DenverAuditor"
@@ -1389,6 +1403,10 @@
    {
     "text": "His campaign site describes the 2027 race as his final term under term limits and says he chairs the council's Finance & Business Committee.",
     "source": "https://www.chrisfordenver.com/next-term"
+   },
+   {
+    "text": "His campaign says he is a Fair Elections Fund candidate who accepts no corporate or PAC contributions, taking individual contributions only, capped at $235.",
+    "source": "https://www.chrisfordenver.com/press"
    }
   ],
   "priorities": [
@@ -1470,6 +1488,12 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Press · Chris for Denver",
+    "publisher": "Chris for Denver (campaign)",
+    "date": "2026",
+    "url": "https://www.chrisfordenver.com/press"
    }
   ],
   "website": "https://www.chrisfordenver.com/",
@@ -1478,7 +1502,7 @@
    "instagram": "https://www.instagram.com/ChrisForDenver",
    "linkedin": "https://www.linkedin.com/in/chris-hinds-denver/"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-13"
  },
  "council-district-10|June Churchill": {
   "facts": [
@@ -1700,6 +1724,10 @@
    {
     "text": "His campaign site says he is conducting a Vision D11 Listening Tour of District 11 residents, businesses, faith leaders and community organizations before officially launching his campaign.",
     "source": "https://ourd11.com/"
+   },
+   {
+    "text": "His campaign site describes him as a Denver native, husband, father, educator, coach and community advocate, and says that before he officially launches his campaign he is holding a Listening Tour to hear from residents, businesses, faith leaders and community organizations across District 11 (Montbello, Parkfield, Gateway, Green Valley Ranch, DIA).",
+    "source": "https://voteallenwebb.com/"
    }
   ],
   "priorities": [],
@@ -1729,13 +1757,19 @@
     "title": "What's Your Vision for District 11?",
     "publisher": "Allen Webb II for Council",
     "url": "https://ourd11.com/"
+   },
+   {
+    "title": "What's Your Vision for District 11?",
+    "publisher": "Allen Webb II for Council (campaign)",
+    "date": "2026",
+    "url": "https://voteallenwebb.com/"
    }
   ],
   "website": "https://ourd11.com/",
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61593136827044"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-13"
  },
  "council-district-11|Ayah Maldonado": {
   "facts": [
@@ -1877,6 +1911,10 @@
    {
     "text": "Her campaign site says she has served on boards and commissions including One Colorado, the Denver Mayor's African American Commission, the Denver Parks and Recreation Advisory Board and Prodigy Ventures.",
     "source": "https://www.brandefordenver.com/about"
+   },
+   {
+    "text": "Her campaign is holding a community conversation series, 'Cookies & Conversations with Brande,' with upcoming topics on Denver International Airport, youth, workforce development and mental health, infrastructure and mobility, community safety, small business and housing.",
+    "source": "https://www.brandefordenver.com/events"
    }
   ],
   "priorities": [
@@ -1945,6 +1983,12 @@
     "title": "Priorities — Brande Micheau",
     "publisher": "Brande for Denver",
     "url": "https://www.brandefordenver.com/priorities"
+   },
+   {
+    "title": "Events — Brande Micheau",
+    "publisher": "Brande for Denver (campaign)",
+    "date": "2026",
+    "url": "https://www.brandefordenver.com/events"
    }
   ],
   "website": "https://www.brandefordenver.com/",
@@ -1952,7 +1996,7 @@
    "instagram": "https://www.instagram.com/brandefordenver/",
    "facebook": "https://www.facebook.com/profile.php?id=61586168286355"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-13"
  },
  "council-district-11|K. Haynes": {
   "facts": [
@@ -3600,6 +3644,30 @@
    {
     "text": "He describes his approach as consensus building and finding common ground between people on opposite sides of an issue.",
     "source": "https://www.robert4denver.com/about-robert"
+   },
+   {
+    "text": "Transportation: he says he will push for safer crossings, connected sidewalks and practical transportation improvements.",
+    "source": "https://www.robert4denver.com/issues"
+   },
+   {
+    "text": "Housing: he says he will support affordable options for young people, working families and seniors, and work to connect eligible homeowners with property tax assistance and expand access to home repair resources.",
+    "source": "https://www.robert4denver.com/issues"
+   },
+   {
+    "text": "Small business: he says he will work to cut bureaucratic red tape, simplify permitting and make city requirements clear.",
+    "source": "https://www.robert4denver.com/issues"
+   },
+   {
+    "text": "Constituent services: he says he will hold regular neighborhood office hours and quarterly town halls and establish clear response standards.",
+    "source": "https://www.robert4denver.com/issues"
+   },
+   {
+    "text": "Public safety: he says he will support local law enforcement officers and firefighters with the staffing, training and equipment they need.",
+    "source": "https://www.robert4denver.com/issues"
+   },
+   {
+    "text": "Parks and kids: he says he will advocate for dependable maintenance and care of parks, trees and public spaces, and prioritize safe routes to school, well-maintained playgrounds and a strong partnership with Denver Public Schools.",
+    "source": "https://www.robert4denver.com/issues"
    }
   ],
   "quotes": [
@@ -3614,6 +3682,10 @@
    {
     "text": "I can promise that I will fight for housing you can actually afford, streets that are safer, jobs with paychecks that help you pay for the things you need, and a local government that is honest and accountable to you.",
     "source": "https://www.robert4denver.com/about-robert"
+   },
+   {
+    "text": "I'll work to cut the bureaucratic red tape holding our small businesses back",
+    "source": "https://www.robert4denver.com/issues"
    }
   ],
   "sources": [
@@ -3641,9 +3713,14 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder, Elections Division",
     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Robert on the Issues",
+    "publisher": "Robert Rodriguez for Denver City Council (campaign)",
+    "url": "https://www.robert4denver.com/issues"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-13",
   "website": "https://www.robert4denver.com/"
  },
  "council-district-6|Shannon Callahan": {
@@ -6081,8 +6158,16 @@
     "source": "https://denver.maplight.com/public/candidate-details/1356/33"
    },
    {
-    "text": "As of Dec. 6, 2026, the Denver Clerk and Recorder's candidate tracking page lists Kharis Eppstein as the only Auditor candidate with a filed affidavit; it does not list one for Amirehsani.",
+    "text": "He filed a municipal candidate affidavit on Dec. 4, 2026, as a candidate for City Auditor in the April 6, 2027 municipal election.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kevin_amirehsani_candidate_documents.pdf"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists his Fair Elections Fund status as \"Participating, Not Yet Qualified.\"",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "His candidate financial disclosure, dated Dec. 4, 2026, lists the Colorado Governor's Office as a source of income over $2,000.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kevin_amirehsani_candidate_documents.pdf"
    }
   ],
   "priorities": [],
@@ -6097,8 +6182,14 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Kevin Amirehsani candidate documents (Municipal Candidate Affidavit and Candidate Financial Disclosure)",
+    "publisher": "Denver Clerk and Recorder",
+    "date": "2026-12-04",
+    "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kevin_amirehsani_candidate_documents.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-13"
  }
 }
