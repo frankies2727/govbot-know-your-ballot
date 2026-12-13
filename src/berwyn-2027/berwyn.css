@@ -1,0 +1,18 @@
+/* Know Your Ballot: Berwyn's consolidated election, Apr 6, 2027. A palette from
+   the "City of Homes": bungalow brick, golden limestone trim, the teal of its
+   parks and the sky. Brand colours stay the same in both themes; each section
+   carries the ink that reads on it (config.ts). The shared tokens are in ballot.css. */
+:root {
+  --bw-brick: #7E2D26;
+  --bw-gold: #DDA63A;
+  --bw-teal: #1C5F66;
+  --bw-sky: #A7D3E8;
+}
+
+/* bw-teal as a border, button or dot: too dark on the dark page, so the dark theme lightens it; the light theme keeps the deep shade. */
+:root { --bw-teal-hi: #2E7880; }
+:root[data-theme="light"] { --bw-teal-hi: #1C5F66; }
+@media (prefers-color-scheme: light) { :root:not([data-theme]) { --bw-teal-hi: #1C5F66; } }
+
+/* The guide's accent (buttons, focus rings, the selection colour) and the ink that reads on it; the map glows gold. */
+.kyb-bw { --kyb-accent: var(--bw-gold); --kyb-accent-ink: #1C1410; --kyb-map-glow: color-mix(in srgb, var(--bw-gold) 45%, transparent); }

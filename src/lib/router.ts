@@ -71,3 +71,28 @@ export function useRoute(): string {
   }, []);
   return route;
 }
+
+/**
+ * Opens an address inside the app (a #race= or #el- link included), like
+ * navigate() but keeping the query and the #. Only a new # on the same page
+ * fires hashchange, so the page under it follows it (Elections.tsx, the guides).
+ */
+export function openHref(href: string): void {
+  const u = new URL(href, location.href);
+  if (u.pathname === location.pathname && u.search === location.search) {
+    if (u.hash === location.hash) dispatchEvent(new HashChangeEvent('hashchange'));
+    else location.hash = u.hash;
+    return;
+  }
+  history.pushState({}, '', u.pathname + u.search + u.hash);
+  if (!u.hash) scrollTo(0, 0);
+  dispatchEvent(new PopStateEvent('popstate'));
+}
+
+/** A link's click, opened in the app; a modified click (new tab, window) is left to the browser. */
+export const inApp = (href: string, before?: () => void) => (e: { metaKey: boolean; ctrlKey: boolean; shiftKey: boolean; altKey: boolean; button: number; preventDefault: () => void }) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+  e.preventDefault();
+  before?.();
+  openHref(href);
+};

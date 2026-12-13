@@ -11,6 +11,7 @@ const KNOWN: [RegExp, string][] = [
   [/(^|\.)elections\.il\.gov$/, 'the Illinois State Board of Elections'],
   [/(^|\.)oakpark\.com$/, 'Wednesday Journal'],
   [/(^|\.)oak-park\.(us|granicus\.com)$/, 'Village of Oak Park'],
+  [/(^|\.)vrf\.us$/, 'Village of River Forest'],
   [/(^|\.)forestparkreview\.com$/, 'Forest Park Review'],
   [/(^|\.)rblandmark\.com$/, 'Riverside-Brookfield Landmark'],
   [/(^|\.)patch\.com$/, 'Patch'],

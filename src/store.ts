@@ -143,7 +143,9 @@ export function useNow(): Date {
 }
 
 /** Today's date in Chicago, YYYY-MM-DD. */
-export const today = (now = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' }).format(now);
+// Built once: an Intl formatter is slow to make, and every race card asks for today's date.
+const CHICAGO_DAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago' });
+export const today = (now = new Date()) => CHICAGO_DAY.format(now);
 
 /** Whole days from today (Chicago time) until a YYYY-MM-DD date. */
 export function daysUntil(isoDate: string, now = new Date()): number {

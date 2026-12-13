@@ -194,13 +194,45 @@ export function usePinnedBar() {
   }, []);
 }
 
+/**
+ * Wide screens: once the page has scrolled past the top (`compact`), the pinned bar keeps only
+ * the ring, the count and the search on one row (the place line, the views and the notice are
+ * back at the top). `keep` holds the room the full bar took, in a spacer under it: without it
+ * the page would get shorter above the reader and the browser would jump the scroll position.
+ */
+export function useCompactBar(on: boolean) {
+  const [state, setState] = useState({ compact: false, full: 0 });
+  useEffect(() => {
+    if (!on) { setState({ compact: false, full: 0 }); return; }
+    let raf = 0;
+    const check = () => {
+      raf = 0;
+      const y = window.scrollY;
+      setState((s) => {
+        if (s.compact ? y > 160 : y <= 280) return s;
+        // Going compact: remember the full bar's height (usePinnedBar keeps it in --kyb-bar).
+        return s.compact ? { compact: false, full: 0 } : { compact: true, full: parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--kyb-bar')) || 0 };
+      });
+    };
+    const onScroll = () => { if (!raf) raf = requestAnimationFrame(check); };
+    check();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => { window.removeEventListener('scroll', onScroll); cancelAnimationFrame(raf); };
+  }, [on]);
+  const keep = state.compact && state.full ? <div aria-hidden="true" style={{ height: `max(0px, calc(${state.full}px - var(--kyb-bar, 0px)))` }} /> : null;
+  return { compact: state.compact, keep };
+}
+
 interface ProgressProps { done: number; total: number; allDone: boolean; place?: string; region: string; onChangeAddress?: () => void }
+
+const countLine = ({ done, total, allDone, place, onChangeAddress }: Pick<ProgressProps, 'done' | 'total' | 'allDone' | 'place' | 'onChangeAddress'>) =>
+  !place && onChangeAddress ? `${total} contests to browse` : allDone ? 'Ballot ready 🎉' : `${done} of ${total} decided`;
 
 /** The count line and the address under it: "258 contests to browse · Browsing every race in … · Add address". */
 export function ProgressLine({ done, total, allDone, place, region, onChangeAddress }: ProgressProps) {
   return (
     <div className="min-w-0 flex-1">
-      <p className="font-black text-lg leading-tight">{!place && onChangeAddress ? `${total} contests to browse` : allDone ? 'Ballot ready 🎉' : `${done} of ${total} decided`}</p>
+      <p className="font-black text-lg leading-tight">{countLine({ done, total, allDone, place, onChangeAddress })}</p>
       {/* No address to change when every voter gets the same ballot (onChangeAddress left out). */}
       {onChangeAddress ? (
         <button type="button" onClick={onChangeAddress} className="flex max-w-full flex-wrap items-center gap-x-1.5 text-left text-sm leading-snug text-[var(--gb-text)]">
@@ -218,8 +250,14 @@ export function ProgressLine({ done, total, allDone, place, region, onChangeAddr
  * contents button, the ring and its fraction, nothing else; the
  * count line goes under the bar (ProgressLine) and scrolls with the page.
  */
-export function ProgressHead({ wide, onContents, ...p }: ProgressProps & { wide: boolean; onContents: () => void }) {
+export function ProgressHead({ wide, compact, onContents, ...p }: ProgressProps & { wide: boolean; compact?: boolean; onContents?: () => void }) {
   const pct = p.total ? p.done / p.total : 0;
+  if (wide && compact) return (
+    <div className="flex items-center gap-3">
+      <Ring pct={pct} size={44} />
+      <p className="font-black text-lg leading-tight whitespace-nowrap">{countLine(p)}</p>
+    </div>
+  );
   if (wide) return <div className="flex items-center gap-4"><Ring pct={pct} /><ProgressLine {...p} /></div>;
   return (
     <div className="flex items-center gap-3">
@@ -554,9 +592,8 @@ export function FaceStrip({ people, names = false, max = 40, size = 'w-11 h-11 t
   const down = useRef<{ x: number; y: number } | null>(null);
   const box = useRef<HTMLDivElement>(null);
   const first = useRef<HTMLUListElement>(null);
-  const hold = useRef(0);            // drift paused until this time (ms)
-  const pos = useRef(0);             // the drift's own position: scrollLeft only holds whole pixels
-  const dir = useRef(1);             // the drift's direction: to the end, then back
+  const inner = useRef<HTMLDivElement>(null);
+  const end = useRef(0);             // how far the row scrolls, measured on resize, never per frame
   const [loop, setLoop] = useState(false);
   const [on, setOn] = useState(false);
   const shown = people.slice(0, max);
@@ -566,9 +603,9 @@ export function FaceStrip({ people, names = false, max = 40, size = 'w-11 h-11 t
   useLayoutEffect(() => {
     const b = box.current, f = first.current;
     if (!b || !f) return;
-    const fit = () => setLoop(f.scrollWidth > b.clientWidth + 1);
+    const fit = () => { end.current = b.scrollWidth - b.clientWidth; setLoop(f.scrollWidth > b.clientWidth + 1); };
     fit();
-    const ro = new ResizeObserver(fit); ro.observe(b);
+    const ro = new ResizeObserver(fit); ro.observe(b); ro.observe(f);
     return () => ro.disconnect();
   }, [people.length, names, gap]);
   useEffect(() => {
@@ -578,34 +615,54 @@ export function FaceStrip({ people, names = false, max = 40, size = 'w-11 h-11 t
     io.observe(b);
     return () => io.disconnect();
   }, []);
-  // The drift: a few pixels a frame, wrapping at one copy so the loop never jumps.
+  // The drift: to the end and back, resting at each end. It is one CSS animation on the row's
+  // transform, which the browser runs by itself with no script or repaint per frame; moving the
+  // row from script (scrollLeft, then a transform) redrew every face on every frame, the biggest
+  // cost on a guide page (Dec 2026). The moment the reader hovers, touches, scrolls, focuses or
+  // nudges the row, the animation stops and becomes a real scroll position (`stop`), so their own
+  // scrolling starts from what they see; it starts again a few seconds after they let go.
+  const commit = useRef<() => void>(() => {});
   useEffect(() => {
-    const b = box.current;
-    if (!b || !loop || !on || STILL) return;
-    let raf = 0, last = 0, hover = false;
-    const tick = (ts: number) => {
-      raf = requestAnimationFrame(tick);
-      const dt = last ? Math.min((ts - last) / 1000, 0.05) : 0; last = ts;
-      if (hover || Date.now() < hold.current || document.hidden) return;
-      // The reader scrolled it: carry on from where they left it.
-      if (Math.abs(b.scrollLeft - Math.round(pos.current)) > 1) pos.current = b.scrollLeft;
-      const end = b.scrollWidth - b.clientWidth;
-      pos.current += dir.current * 28 * dt;
-      // At either end, rest a moment, then head back the other way.
-      if (pos.current >= end) { pos.current = end; dir.current = -1; hold.current = Date.now() + 1500; }
-      if (pos.current <= 0) { pos.current = 0; dir.current = 1; hold.current = Date.now() + 1500; }
-      b.scrollLeft = Math.round(pos.current);
+    const b = box.current, row = inner.current;
+    if (!b || !row || !loop || !on || STILL || !row.animate) return;
+    let anim: Animation | null = null, timer = 0, hover = false;
+    const stop = () => {
+      if (!anim) return;
+      const x = -new DOMMatrixReadOnly(getComputedStyle(row).transform).m41;
+      anim.cancel(); anim = null; b.scrollLeft = x;
     };
-    const over = () => { hover = true; }, out = () => { hover = false; };
-    const touched = () => { hold.current = Date.now() + 4000; };
-    b.addEventListener('pointerenter', over); b.addEventListener('pointerleave', out);
-    b.addEventListener('pointerdown', touched); b.addEventListener('wheel', touched, { passive: true }); b.addEventListener('touchstart', touched, { passive: true });
-    raf = requestAnimationFrame(tick);
-    return () => { cancelAnimationFrame(raf); b.removeEventListener('pointerenter', over); b.removeEventListener('pointerleave', out); b.removeEventListener('pointerdown', touched); b.removeEventListener('wheel', touched); b.removeEventListener('touchstart', touched); };
+    const start = () => {
+      window.clearTimeout(timer);
+      const far = end.current;
+      if (anim || hover || far <= 0) return;
+      const x = Math.min(b.scrollLeft, far);
+      const go = (far / 28) * 1000, rest = 1500, all = 2 * (go + rest);
+      const at = (px: number) => ({ transform: `translateX(${-px}px)` });
+      b.scrollLeft = 0;
+      anim = row.animate([
+        { ...at(0), offset: 0 }, { ...at(far), offset: go / all }, { ...at(far), offset: (go + rest) / all },
+        { ...at(0), offset: (2 * go + rest) / all }, { ...at(0), offset: 1 },
+      ], { duration: all, iterations: Infinity });
+      anim.currentTime = go * (x / far);   // carry on from where the row is
+    };
+    const later = (ms: number) => { window.clearTimeout(timer); timer = window.setTimeout(start, ms); };
+    const touched = () => { stop(); later(4000); };
+    // While it drifts the row sits at scrollLeft 0, so any other scroll position is the reader's.
+    const scrolled = () => { if (anim && b.scrollLeft !== 0) touched(); };
+    const over = () => { hover = true; stop(); }, out = () => { hover = false; later(1500); };
+    commit.current = touched;
+    const ev: [string, EventListener][] = [['scroll', scrolled], ['pointerenter', over], ['pointerleave', out],
+      ['pointerdown', touched], ['wheel', touched], ['touchstart', touched], ['focusin', touched], ['keydown', touched]];
+    ev.forEach(([n, f]) => b.addEventListener(n, f, { passive: true }));
+    start();
+    return () => {
+      window.clearTimeout(timer); stop(); commit.current = () => {};
+      ev.forEach(([n, f]) => b.removeEventListener(n, f));
+    };
   }, [loop, on]);
   const nudge = (dir: 1 | -1) => {
     const b = box.current; if (!b) return;
-    hold.current = Date.now() + 4000;
+    commit.current();
     b.scrollBy({ left: dir * Math.max(160, b.clientWidth * 0.6), behavior: STILL ? 'auto' : 'smooth' });
   };
   // A tap on a person, but not the end of a drag or a scroll.
@@ -642,7 +699,7 @@ export function FaceStrip({ people, names = false, max = 40, size = 'w-11 h-11 t
     <div className="kyb-strip-wrap relative">
       <div ref={box} className={`kyb-strip ${loop ? 'is-loop' : ''} w-full`} style={color ? { ['--scroll' as string]: color } : undefined} role="group" aria-label={`${people.length} candidate${people.length === 1 ? '' : 's'}`} tabIndex={loop ? 0 : undefined}
         onPointerDown={onPick ? (e) => { down.current = { x: e.clientX, y: e.clientY }; } : undefined}>
-        <div className="kyb-strip-in flex" style={{ gap }}>
+        <div ref={inner} className="kyb-strip-in flex" style={{ gap }}>
           {row(first)}
         </div>
       </div>

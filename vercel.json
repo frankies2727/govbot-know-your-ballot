@@ -8,6 +8,17 @@
   },
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "govbot-know-your-ballot.vercel.app"
+        }
+      ],
+      "destination": "https://knowyourballot.getgovbot.org/:path",
+      "permanent": true
+    },
+    {
       "source": "/:state(illinois|michigan|minnesota|wisconsin)",
       "destination": "/2026-11/:state",
       "permanent": true
@@ -76,6 +87,26 @@
       "destination": "/2027-04/oak-park/index.html"
     },
     {
+      "source": "/2027-04/river-forest",
+      "destination": "/2027-04/river-forest/index.html"
+    },
+    {
+      "source": "/2027-04/river-forest/:rest*",
+      "destination": "/2027-04/river-forest/index.html"
+    },
+    {
+      "source": "/2027-04/berwyn",
+      "destination": "/2027-04/berwyn/index.html"
+    },
+    {
+      "source": "/2027-04/berwyn/:rest*",
+      "destination": "/2027-04/berwyn/index.html"
+    },
+    {
+      "source": "/search",
+      "destination": "/search/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
@@ -127,7 +158,34 @@
       ]
     },
     {
+      "source": "/2027-04/river-forest/ballot",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/2027-04/berwyn/ballot",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
       "source": "/2027-04/denver/ballot",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/search",
       "headers": [
         {
           "key": "X-Robots-Tag",
