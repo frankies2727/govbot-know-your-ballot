@@ -178,7 +178,7 @@ The candidates' briefs (facts, priorities, quotes, endorsements, support, campai
 <details>
 <summary><b>🟢 2027-04 Denver</b></summary>
 
-- **Who's running and their money:** SearchLight, the City's campaign finance system: everyone who registered a committee for 2027, with totals since Jan 1, 2024 and Fair Elections Fund matching shown on its own. Registering isn't making the ballot; petitions are due Jan 21, 2027.
+- **Who's running and their money:** SearchLight, the City's campaign finance system: everyone who registered a committee for 2027, with totals since Jan 1, 2024 and Fair Elections Fund matching shown on its own. Registering isn't making the ballot; petitions are due Jan 21, 2027. SearchLight keeps a withdrawn candidate's committee, so anyone the Clerk's Candidate and Initiative Tracking page marks "(Withdrawn)" is listed in `scripts/denver-2027/withdrawn.json` and left off.
 - **Council districts and who holds each seat:** the City's council district map (Denver Open Data). The mayor, auditor and clerk and recorder come from the City's own pages.
 </details>
 

@@ -119,11 +119,6 @@
   "page": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Flor-Alvidrez-District-7",
   "credit": "City and County of Denver (Denver City Council)"
  },
- "council-district-7|Julian Wolff": {
-  "url": "https://wolffd7.com/__l5e/assets-v1/0bd84dc5-afed-47a2-99dc-ed5e0c433a19/julian-hero-portrait.jpg",
-  "page": "https://wolffd7.com/",
-  "credit": "Julian Wolff for Denver"
- },
  "council-district-8|Kayla Frawley": {
   "url": "https://images.squarespace-cdn.com/content/v1/6a3c9dbe04a97b63b6d663af/c5f0110c-745b-4e78-a437-09a3173a37fb/DSC08218.jpeg",
   "page": "https://www.kayla4denvercitycouncil.com/why-i-am-running",
@@ -194,5 +189,11 @@
   "page": "https://voteallenwebb.com/",
   "credit": "Allen Webb II for Council",
   "crop": "283x283+483+94"
+ },
+ "council-district-8|Sharron Pettiford": {
+  "url": "https://content.campaignpartner.net/images/159550/Sharron_Pettiford_Wide_Banner.jpg",
+  "page": "https://www.sharronpettifordfordenver.com/",
+  "credit": "Sharron Pettiford For Denver (campaign site)",
+  "crop": "711x711+1+3"
  }
 }

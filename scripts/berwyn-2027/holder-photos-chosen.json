@@ -10,5 +10,26 @@
   "page": "https://www.berwynparks.org/board-staff",
   "credit": "Berwyn Park District",
   "crop": "500x500+222+76"
+ },
+ "morton-trustee|Anthony Martinucci": {
+  "url": "https://images.squarespace-cdn.com/content/v1/65ac74ec9c9c5e5e247cd9ff/b826231c-ea7e-455c-966e-64356523187d/A.Martinucci.png",
+  "page": "https://www.morton.edu/board-of-trustees",
+  "credit": "Morton College"
+ },
+ "morton-trustee|Charles Hernandez": {
+  "url": "https://images.squarespace-cdn.com/content/v1/65ac74ec9c9c5e5e247cd9ff/cbdbaddc-9c38-4e9d-b1b0-725caa19264a/C.Hernandez.png",
+  "page": "https://www.morton.edu/board-of-trustees",
+  "credit": "Morton College"
+ },
+ "morton-trustee|Susan Grazzini": {
+  "url": "https://images.squarespace-cdn.com/content/v1/65ac74ec9c9c5e5e247cd9ff/99ef5714-f0fd-4f17-a746-6b2688769524/S.Grazzini.jpg",
+  "page": "https://www.morton.edu/board-of-trustees",
+  "credit": "Morton College"
+ },
+ "north-park-commissioner|John “Panda” Kearns": {
+  "url": "https://cdn.prod.website-files.com/57acf000e18710ca1643be74/646b32879bca949ea99ba713_image000001%20(3).jpeg",
+  "page": "https://www.nbpd4fun.org/board-of-commissioners",
+  "credit": "North Berwyn Park District",
+  "crop": "536x536+119+117"
  }
 }

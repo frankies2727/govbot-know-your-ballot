@@ -77,7 +77,12 @@
   }
  },
  "alderperson-ward-25|Miguel Chacon": {
-  "website": "https://www.chaconfor25.com/"
+  "website": "https://www.chaconfor25.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/share/1aM3R2AzQj/",
+   "instagram": "https://www.instagram.com/chaconfor25/",
+   "tiktok": "https://www.tiktok.com/@312chacon"
+  }
  },
  "alderperson-ward-25|Nubia Batista Willman": {
   "website": "https://nubiafor25.com/",
@@ -404,6 +409,21 @@
    "tiktok": "https://tiktok.com/@djfor44",
    "x": "https://x.com/FriendsofDJ",
    "youtube": "https://www.youtube.com/@FriendsofDJ"
+  }
+ },
+ "alderperson-ward-19|Erin Healy Ross": {
+  "website": "https://erinross19.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61594457186546",
+   "instagram": "https://www.instagram.com/erinrossfor19/",
+   "x": "https://x.com/erinrossfor19"
+  }
+ },
+ "police-district-council-14|Hector Villafuerte": {
+  "website": "https://www.citizensforvillafuerte.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/CitizensforVillafuerte",
+   "x": "https://x.com/Villafuerte_Chi"
   }
  }
 }

@@ -34,7 +34,11 @@
   }
  },
  "council-district-11|Brande Micheau": {
-  "website": "https://www.brandefordenver.com/"
+  "website": "https://www.brandefordenver.com/",
+  "social": {
+   "facebook": "https://www.facebook.com/profile.php?id=61586168286355",
+   "instagram": "https://www.instagram.com/brandefordenver/"
+  }
  },
  "council-district-11|Scott Gilmore": {
   "website": "https://www.gilmorefordenver.com/"

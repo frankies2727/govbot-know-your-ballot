@@ -996,6 +996,46 @@
    "endorser": "Francesca Hong, State Representative",
    "kind": "elected official",
    "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Chief Justice Jill Karofsky",
+   "kind": "elected official",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Justice Susan Crawford",
+   "kind": "elected official",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Justice Rebecca Dallet",
+   "kind": "elected official",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Justice Janet Protasiewicz",
+   "kind": "elected official",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Boyd Frederick, Fmr. County Supervisor",
+   "kind": "elected official",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Milwaukee Deputy Sheriffs’ Association",
+   "kind": "labor union",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "United Steelworkers District 7",
+   "kind": "labor union",
+   "source": "https://www.pedrocolon.com/endorsements"
+  },
+  {
+   "endorser": "Wisconsin IBEW State Conference",
+   "kind": "labor union",
+   "source": "https://www.pedrocolon.com/endorsements"
   }
  ],
  "court-of-appeals-1|Nathan Petrashek": [
@@ -1193,12 +1233,6 @@
   },
   {
    "endorser": "Judge Thomas Hruz, WI Court of Appeals",
-   "kind": "elected official",
-   "source": "https://urbanmilwaukee.com/pressrelease/correction-judges-across-wi-endorse-judge-nathan-petrashek-for-court-of-appeals/",
-   "date": "2026-10-22"
-  },
-  {
-   "endorser": "Judge Todd Zeigler, WI Court of Appeals (retired)",
    "kind": "elected official",
    "source": "https://urbanmilwaukee.com/pressrelease/correction-judges-across-wi-endorse-judge-nathan-petrashek-for-court-of-appeals/",
    "date": "2026-10-22"
@@ -1781,6 +1815,12 @@
    "endorser": "Josh Werner, App & Data Developer",
    "kind": "individual",
    "source": "https://friendsofnathan.com/endorsements-2"
+  },
+  {
+   "endorser": "Todd L. Ziegler, Judge, Court of Appeals, District IV",
+   "kind": "elected official",
+   "source": "https://friendsofnathan.com/news/appeals-judges-endorse",
+   "date": "2026-12-17"
   }
  ],
  "circuit-green-1|Faun Marie Phillipson": [

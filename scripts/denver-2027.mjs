@@ -135,8 +135,12 @@ async function main() {
   if (list) {
     const { rows, moved } = candidatesFrom(list);
     for (const m of moved) console.log(`  registered for two offices, counted for the later one: ${m}`);
+    // SearchLight keeps a withdrawn candidate's committee; the Clerk's tracking page marks them "(Withdrawn)":
+    // ./denver-2027/withdrawn.json lists those, checked against that page.
+    const gone = JSON.parse(readFileSync(new URL('scripts/denver-2027/withdrawn.json', ROOT), 'utf8')).names;
     for (const r of rows) {
       const race = byId.get(raceFor(r.officeSought, r.district).id);
+      if ((gone[race.id] ?? []).some((n) => sameName(n, r.name))) { console.log(`  withdrawn (Clerk): ${r.name}`); continue; }
       // Only the name, race and committee: SearchLight's list also carries home addresses, which never leave this script.
       race.candidates.push({ ballot: 0, name: r.name, party: '', filing: REGISTERED, profile: `${SEARCHLIGHT}public/candidate-details/${r.filerId}/${CYCLE}`, filerId: r.filerId });
     }

@@ -46,12 +46,12 @@
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Vacant-at-large"
    },
    {
-    "text": "The Clerk and Recorder's 2027 candidate list shows a Sarah Parady affidavit for City Council At-Large Seat B filed 11/18/25, with Fair Elections Fund status 'Qualified for Matching Funds'.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
     "text": "Her candidate committee is named Sarah Parady for Denver.",
     "source": "https://denver.maplight.com/public/candidate-details/554/33"
+   },
+   {
+    "text": "The Clerk and Recorder's 2027 candidate tracking list now marks her At-Large Seat B candidacy (affidavit filed 11/18/25) as \"Withdrawn.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -73,7 +73,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/554/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-a|Serena Gonzales Gutierrez": {
   "facts": [
@@ -108,6 +108,10 @@
    {
     "text": "Mayor Mike Johnston's 2026 State of the City address named her the council's new President Pro Tem.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Mayors-Office/News/2026/SOTC-2026"
+   },
+   {
+    "text": "The Clerk and Recorder's 2027 candidate tracking list shows nomination petitions issued to her for At-Large Seat A on 12/16/26; her Fair Elections Fund status is \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -186,7 +190,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/660/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Alfredo Reyes": {
   "facts": [
@@ -316,15 +320,15 @@
  "at-large-b|Antonio Martinez": {
   "facts": [
    {
-    "text": "Antonio Martinez filed candidate forms for Denver City Council At-Large Seat B on June 12, 2026, according to the Denver Clerk and Recorder's candidate tracking page.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
     "text": "In the 2026 vacancy election for At-Large Seat B, the Clerk and Recorder listed his nomination petition as found insufficient.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    },
    {
     "text": "The Clerk and Recorder listed him as not qualifying for Fair Elections Fund matching funds in the 2026 vacancy election.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "He no longer appears on the Clerk and Recorder's 2027 municipal candidate tracking list for At-Large Seat B (checked Dec. 20, 2026).",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -342,7 +346,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1234/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Cynthia L Diaz": {
   "facts": [
@@ -361,6 +365,14 @@
    {
     "text": "She filed a candidate affidavit on Nov. 5, 2026 for City Council At-Large Seat B, listed among Denver's 2027 municipal candidates; the Clerk and Recorder lists her Fair Elections Fund status as \"Participating, Not Yet Qualified.\"",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder's 2027 candidate tracking list shows nomination petitions issued to her for At-Large Seat B on 12/16/26.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "Her candidate financial disclosure in her 2027 campaign forms lists Tonantzin Casa de Cafe', LLC as a business interest and source of income.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/cynthia-diaz-candidate-documents-2027_1.pdf"
    }
   ],
   "priorities": [],
@@ -380,16 +392,18 @@
     "title": "Candidate documents (vacancy election)",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/cynthia-diaz-candidate-documents-updated-2_1.pdf"
+   },
+   {
+    "title": "Cynthia Diaz candidate documents (2027)",
+    "publisher": "Denver Clerk and Recorder",
+    "date": "2026-12-02",
+    "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/cynthia-diaz-candidate-documents-2027_1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Gabriel Konkle": {
   "facts": [
-   {
-    "text": "He filed a candidate affidavit for City Council At-Large Seat B on July 15, 2026, listed among the Denver Clerk and Recorder's 2027 municipal candidates.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
    {
     "text": "He filed a candidate affidavit on Aug. 5, 2026, for the 2026 City Council At-Large Seat B vacancy election, and his nomination petition was found sufficient, placing him on that ballot.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
@@ -401,6 +415,10 @@
    {
     "text": "He took part in a Sept. 10, 2026, candidate forum for the At-Large Seat B race at the Su Teatro Cultural & Performing Arts Center in Denver.",
     "source": "https://www.denverpost.com/2026/10/12/denver-city-council-vacancy-election-race/"
+   },
+   {
+    "text": "He no longer appears on the Clerk and Recorder's 2027 municipal candidate tracking list for At-Large Seat B (checked Dec. 20, 2026).",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -433,7 +451,7 @@
     "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/gabriel-konkle-candidate-documents-vacancy.pdf"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Jeff Walker": {
   "facts": [
@@ -559,10 +577,6 @@
  "at-large-b|Kristina Maldonado Bad Hand": {
   "facts": [
    {
-    "text": "She filed a candidate affidavit for City Council At-Large Seat B on March 3, 2026, listed among the Denver Clerk and Recorder's 2027 municipal candidates.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
     "text": "She also filed a candidate affidavit on Aug. 6, 2026, for the 2026 City Council At-Large Seat B vacancy election.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    },
@@ -572,6 +586,10 @@
    },
    {
     "text": "The Clerk and Recorder lists her as not qualifying for matching funds from Denver's Fair Elections Fund in the 2026 vacancy election.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder's 2027 candidate tracking list now shows her At-Large Seat B affidavit as filed 12/16/26, with Fair Elections Fund status \"Not Participating\" and nomination petitions issued 12/16/26.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -599,7 +617,7 @@
     "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kristina-maldonado-bad-hand-candidate-documents-vacancy-election.pdf"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Melissa Mejia": {
   "facts": [
@@ -752,7 +770,7 @@
     "source": "https://monica4council.com/"
    },
    {
-    "text": "On the Clerk and Recorder's 2027 municipal candidate list, her entry (affidavit filed 7/31/26) is marked \"Filed for Vacancy Election.\"",
+    "text": "She no longer appears on the Clerk and Recorder's 2027 municipal candidate tracking list (checked Dec. 20, 2026).",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -805,63 +823,7 @@
    }
   ],
   "website": "https://monica4council.com/",
-  "asOf": "2026-11-22"
- },
- "at-large-b|Sarah Parady": {
-  "facts": [
-   {
-    "text": "Sarah Parady was elected to an at-large seat on Denver City Council in 2023.",
-    "source": "https://www.denverpost.com/tag/denver-city-council/"
-   },
-   {
-    "text": "She resigned her City Council At-Large Seat B effective August 5, 2026; the council declared the seat vacant the same day.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Vacant-at-large"
-   },
-   {
-    "text": "A special election on November 3, 2026 was set to fill the seat for the rest of her term, which concludes in July 2027.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Vacant-at-large"
-   },
-   {
-    "text": "In October 2026 she endorsed Whitney Traylor in the 10-candidate special election to fill her former seat.",
-    "source": "https://www.denverpost.com/2026/10/19/sarah-parady-endorses-whitney-traylor/"
-   },
-   {
-    "text": "Before resigning, she filed paperwork with the Denver Clerk and Recorder on November 18, 2025 to run for At-Large Seat B in the April 6, 2027 municipal election, and the city lists her campaign as qualified for Fair Elections Fund matching funds.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   }
-  ],
-  "priorities": [],
-  "quotes": [],
-  "sources": [
-   {
-    "title": "Sarah Parady makes endorsement in 10-candidate race to fill her former Denver City Council seat",
-    "publisher": "The Denver Post",
-    "date": "2026-10-19",
-    "url": "https://www.denverpost.com/2026/10/19/sarah-parady-endorses-whitney-traylor/"
-   },
-   {
-    "title": "Denver councilwoman's resignation takes effect, kicking off fast at-large vacancy election campaign",
-    "publisher": "The Denver Post",
-    "date": "2026-08-05",
-    "url": "https://www.denverpost.com/2026/08/05/denver-council-special-election-sarah-parady/"
-   },
-   {
-    "title": "At-Large Council Member - Seat B (Vacant)",
-    "publisher": "City and County of Denver",
-    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-City-Council/Council-Members-Websites-Info/Vacant-at-large"
-   },
-   {
-    "title": "Candidate and Initiative Tracking",
-    "publisher": "Denver Clerk and Recorder",
-    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
-    "title": "Candidate details: Sarah Parady",
-    "publisher": "Denver MapLight (campaign finance)",
-    "url": "https://denver.maplight.com/public/candidate-details/554/33"
-   }
-  ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "at-large-b|Serena Gonzales-Gutierrez": {
   "facts": [
@@ -984,6 +946,10 @@
    {
     "text": "Listed by the Denver Clerk and Recorder as having qualified for matching funds from Denver's Fair Elections Fund.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to the campaign on Dec. 16, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -1006,7 +972,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1241/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "auditor|Timothy M. O’Brien": {
   "facts": [
@@ -1045,6 +1011,14 @@
    {
     "text": "A Dec. 8, 2026 release from his office reported that Denver Labor, a division of the Auditor's Office, enforced the rights of a record 8,363 workers and secured $2,090,425 in restitution across 802 cases from Nov. 1, 2025 through Oct. 31, 2026.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
+   },
+   {
+    "text": "A Dec. 17, 2026 audit from his office found the Department of Transportation & Infrastructure cannot ensure the city's bikeway program is meeting its goals, citing staffing, funding and data-collection challenges.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Lack-of-data-and-funding-prevents-Denver-from-meeting-bikeway-program-goals"
+   },
+   {
+    "text": "His office's Oct. 19, 2026 release described the 2027 Audit Plan as his final annual audit plan; it includes reviews of contracted homeless shelter services, certain Denver International Airport construction costs, and voter-approved tax money for Denver Public Library and Denver Health.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Auditor-O’Brien-releases-his-final-annual-audit-plan-focused-on-accountability-that-lasts"
    }
   ],
   "priorities": [
@@ -1096,6 +1070,14 @@
    {
     "text": "I’m proud of Denver Labor and the work our staff do every day to positively impact people’s lives.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
+   },
+   {
+    "text": "The bikeway program is meant to encourage more residents to cycle and improve safety not just for cyclists but all road users. If the department’s goals are not met, then the city falls short of the commitment it made to residents,",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Lack-of-data-and-funding-prevents-Denver-from-meeting-bikeway-program-goals"
+   },
+   {
+    "text": "When we build office operations on these principles, accountability does not depend on one elected person. It is accountability that can last.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Auditor-O’Brien-releases-his-final-annual-audit-plan-focused-on-accountability-that-lasts"
    }
   ],
   "sources": [
@@ -1144,9 +1126,21 @@
     "publisher": "Denver Auditor's Office",
     "date": "2026-12-08",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Denver-Labor-helps-a-record-number-of-workers-recovers-2.09-million-in-unpaid-wages"
+   },
+   {
+    "title": "Lack of data prevents Denver from meeting bikeway program goals",
+    "publisher": "Denver Auditor's Office",
+    "date": "2026-12-17",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Lack-of-data-and-funding-prevents-Denver-from-meeting-bikeway-program-goals"
+   },
+   {
+    "title": "Auditor O’Brien releases his final annual audit plan",
+    "publisher": "Denver Auditor's Office",
+    "date": "2026-10-19",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Auditors-Office/News/2026/Auditor-O’Brien-releases-his-final-annual-audit-plan-focused-on-accountability-that-lasts"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "social": {
    "facebook": "https://www.facebook.com/DenverAuditorOBrien",
    "x": "https://x.com/DenverAuditor"
@@ -1181,6 +1175,14 @@
    {
     "text": "The Clerk and Recorder lists his affidavit for the 2027 Clerk & Recorder race as filed 1/21/25, with Fair Elections Fund status \"Participating, Not Yet Qualified.\"",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder's 2027 candidate tracking list shows nomination petitions issued to him on 12/16/26; his Fair Elections Fund status remains \"Participating, Not Yet Qualified.\"",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "His office certified the 2026 General Election on Nov. 24, 2026, reporting 64.4% turnout with 313,532 ballots tabulated and a risk-limiting audit passed with zero discrepancies.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/About-the-Denver-Clerk-and-Recorder/Comms-and-Community-Engagement/media-releases/2026/11.24-Election-Certification"
    }
   ],
   "priorities": [
@@ -1215,6 +1217,10 @@
     "text": "These newly passed regulations will bring our lobbying laws into the modern area and greatly expand easy to understand information.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/About-the-Denver-Clerk-and-Recorder/communications-and-engagement/media-releases/2026/Lobbying-Bill-Passes",
     "date": "2026-06-15"
+   },
+   {
+    "text": "I am so proud of my staff of full-time employees and our dedicated election workers who continue to show up election after election to carry the mantle of democracy on their shoulders so faithfully,",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/About-the-Denver-Clerk-and-Recorder/Comms-and-Community-Engagement/media-releases/2026/11.24-Election-Certification"
    }
   ],
   "sources": [
@@ -1248,6 +1254,12 @@
     "title": "Lopez for Denver",
     "publisher": "Lopez for Denver",
     "url": "https://www.lopezfordenver.com/"
+   },
+   {
+    "title": "Denver Elections Officially Certifies and Concludes the 2026 Election",
+    "publisher": "Denver Clerk and Recorder",
+    "date": "2026-11-24",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/About-the-Denver-Clerk-and-Recorder/Comms-and-Community-Engagement/media-releases/2026/11.24-Election-Certification"
    }
   ],
   "website": "https://www.lopezfordenver.com/",
@@ -1255,7 +1267,7 @@
    "facebook": "https://www.facebook.com/lopezfordenver/",
    "x": "https://twitter.com/PaulLopez5280"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "council-district-10|Andrew Fischer": {
   "facts": [
@@ -1290,6 +1302,10 @@
    {
     "text": "He has provided pro bono legal assistance to Marshall Fire victims and Afghan refugees and volunteers as a judge for mock trial competitions.",
     "source": "https://andrewfordenver.com/about"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to his campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -1359,7 +1375,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1295/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://andrewfordenver.com/",
   "social": {
    "facebook": "https://www.facebook.com/andrewfordenver",
@@ -1407,6 +1423,10 @@
    {
     "text": "His campaign says he is a Fair Elections Fund candidate who accepts no corporate or PAC contributions, taking individual contributions only, capped at $235.",
     "source": "https://www.chrisfordenver.com/press"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to his campaign on 12/16/26 and submitted on 12/17/26.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -1502,7 +1522,7 @@
    "instagram": "https://www.instagram.com/ChrisForDenver",
    "linkedin": "https://www.linkedin.com/in/chris-hinds-denver/"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "council-district-10|June Churchill": {
   "facts": [
@@ -1639,6 +1659,10 @@
    {
     "text": "His campaign committee is Nigel For Denver.",
     "source": "https://denver.maplight.com/public/candidate-details/1346/33"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to his campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -1661,7 +1685,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1346/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "social": {
    "instagram": "https://www.instagram.com/nigelfordenver/"
   }
@@ -1678,6 +1702,10 @@
    },
    {
     "text": "The Denver Clerk and Recorder lists him as a 2027 municipal candidate for City Council District 10, with an affidavit filed 2/19/26, and as participating in the Fair Elections Fund but not yet qualified for matching funds.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker lists no nominating petitions issued to him, while it shows petitions issued on 12/16/26 to the other District 10 candidates.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -1701,7 +1729,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1281/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "council-district-11|Allen Webb": {
   "facts": [
@@ -1728,6 +1756,10 @@
    {
     "text": "His campaign site describes him as a Denver native, husband, father, educator, coach and community advocate, and says that before he officially launches his campaign he is holding a Listening Tour to hear from residents, businesses, faith leaders and community organizations across District 11 (Montbello, Parkfield, Gateway, Green Valley Ranch, DIA).",
     "source": "https://voteallenwebb.com/"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to his campaign on 12/16/26 and submitted on 12/17/26.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -1769,7 +1801,7 @@
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61593136827044"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "council-district-11|Ayah Maldonado": {
   "facts": [
@@ -1795,6 +1827,10 @@
    },
    {
     "text": "The Clerk and Recorder's tracker lists her campaign as participating in the Fair Elections Fund but not yet qualified for matching funds.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to her campaign on 12/16/26 and not yet submitted.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -1870,7 +1906,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1296/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://www.ayahfor11.com/",
   "social": {
    "facebook": "https://www.facebook.com/people/Ayah-Maldonado-for-District-11/61574340615842/",
@@ -1915,6 +1951,10 @@
    {
     "text": "Her campaign is holding a community conversation series, 'Cookies & Conversations with Brande,' with upcoming topics on Denver International Airport, youth, workforce development and mental health, infrastructure and mobility, community safety, small business and housing.",
     "source": "https://www.brandefordenver.com/events"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to her campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -1996,7 +2036,7 @@
    "instagram": "https://www.instagram.com/brandefordenver/",
    "facebook": "https://www.facebook.com/profile.php?id=61586168286355"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "council-district-11|K. Haynes": {
   "facts": [
@@ -2031,6 +2071,10 @@
    {
     "text": "She has served on boards including the Scientific and Cultural Facilities District Board, the Denver Parks and Recreation Advisory Board and Colorado Black Women for Political Action.",
     "source": "https://www.montbelloorganizing.org/moc-board/khadija-haynes"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to her campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -2052,7 +2096,7 @@
     "url": "https://www.montbelloorganizing.org/moc-board/khadija-haynes"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "council-district-11|Kayla Greathouse": {
   "facts": [
@@ -2071,6 +2115,10 @@
    {
     "text": "Denver for All's candidate tracker lists her as a Disaster Recovery Specialist at the U.S. Small Business Administration (4+ years) and a political science student at Metropolitan State University of Denver.",
     "source": "https://denverforall.org/tools/candidate-tracker/"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to her campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -2097,7 +2145,7 @@
     "url": "https://denverforall.org/tools/candidate-tracker/"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "council-district-11|Scott Gilmore": {
   "facts": [
@@ -2136,6 +2184,10 @@
    {
     "text": "His campaign site says he chairs the Green Leadership Trust and is a board member of the Colorado Golf Association.",
     "source": "https://www.gilmorefordenver.com/about-1"
+   },
+   {
+    "text": "The Clerk and Recorder's tracker shows nominating petitions issued to his campaign on 12/16/26 and not yet submitted.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -2228,7 +2280,7 @@
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61589068828540"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "council-district-1|Amanda Sandoval": {
   "facts": [
@@ -2463,6 +2515,14 @@
    {
     "text": "His campaign participates in the Denver Fair Elections Fund and says it does not take PAC or corporate contributions.",
     "source": "https://www.paulpazen.com/"
+   },
+   {
+    "text": "The Clerk and Recorder shows he submitted his nominating petitions on Dec. 16, 2026 and lists him as qualified for the ballot.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder lists his Fair Elections Fund status as \"Qualified for Matching Funds\".",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -2564,7 +2624,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1282/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://www.paulpazen.com",
   "social": {
    "facebook": "https://facebook.com/paulpazenfordenver"
@@ -2603,6 +2663,10 @@
    {
     "text": "Her campaign participates in the Denver Fair Elections Fund and says it does not take PAC or corporate contributions.",
     "source": "https://www.tranfortwo.com/"
+   },
+   {
+    "text": "The Clerk and Recorder lists her Fair Elections Fund status as \"Qualified for Matching Funds\", with petitions issued Dec. 16, 2026.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -2673,7 +2737,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1228/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://www.tranfortwo.com",
   "social": {
    "facebook": "https://facebook.com/tranfortwo",
@@ -4005,134 +4069,6 @@
    "youtube": "https://www.youtube.com/@florfordenver5048"
   }
  },
- "council-district-7|Julian Wolff": {
-  "facts": [
-   {
-    "text": "The Denver Clerk and Recorder lists Julian Wolff as a 2027 candidate for City Council District 7, with a candidate affidavit filed April 13, 2026.",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
-    "text": "The Clerk's list shows his Fair Elections Fund status as \"Participating, Not Yet Qualified.\"",
-    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
-    "text": "His campaign site says he is Manager of Engagement and Planning at the Denver Department of Public Health and Environment.",
-    "source": "https://wolffd7.com/about"
-   },
-   {
-    "text": "His campaign site says he has worked across animal welfare, environmental quality and community engagement.",
-    "source": "https://wolffd7.com/about"
-   },
-   {
-    "text": "His campaign site says he and his team at Denver Animal Protection received a 2019 Service to Customers Award, a Mayor Hancock recognition, for a program providing free animal support services.",
-    "source": "https://wolffd7.com/about"
-   },
-   {
-    "text": "His campaign site says he and his Department of Public Health and Environment team received a Voice of the Customer / Community Collaboration Award at the Denver PEAK Academy Awards for the Heat Summit Series.",
-    "source": "https://wolffd7.com/about"
-   },
-   {
-    "text": "His campaign site describes him as a longtime District 7 neighbor.",
-    "source": "https://wolffd7.com/about"
-   },
-   {
-    "text": "His campaign site describes him as \"A Democratic Socialist in D7.\"",
-    "source": "https://wolffd7.com/"
-   }
-  ],
-  "priorities": [
-   {
-    "text": "Housing: champion a rent escrow ordinance, strengthen habitability enforcement, support increased density with wraparound services, and protect against displacement through community land trusts and inclusionary mixed-use zoning.",
-    "source": "https://wolffd7.com/issues"
-   },
-   {
-    "text": "Health care: direct public health investment to where it is needed most, invest in Denver Health's doula program, peer support programs, and mental health and substance use support.",
-    "source": "https://wolffd7.com/issues"
-   },
-   {
-    "text": "Environment: champion a maximum indoor heat ordinance, oppose new data centers in and around District 7, and expand tree canopy in heat-vulnerable neighborhoods.",
-    "source": "https://wolffd7.com/issues"
-   },
-   {
-    "text": "Animal welfare: expand low- and no-cost veterinary and spay/neuter services, encourage pet-friendly rental housing, repeal Denver's breed-restricted permit system, and add permanent dog parks.",
-    "source": "https://wolffd7.com/issues"
-   },
-   {
-    "text": "Neighborhood safety: grow and fully fund Denver's STAR program, end the city's use of Flock cameras, keep city resources from assisting ICE enforcement, and convert two-way stop intersections to four-way stops.",
-    "source": "https://wolffd7.com/issues"
-   },
-   {
-    "text": "Workers and youth: a living wage and prevailing wage on city contracts, support for union rights, affordable childcare, and resources for Godsman Elementary and other District 7 schools.",
-    "source": "https://wolffd7.com/issues"
-   }
-  ],
-  "quotes": [],
-  "sources": [
-   {
-    "title": "Julian Wolff for Denver City Council, District 7",
-    "publisher": "Julian Wolff for Denver",
-    "url": "https://wolffd7.com/"
-   },
-   {
-    "title": "About Julian",
-    "publisher": "Julian Wolff for Denver",
-    "url": "https://wolffd7.com/about"
-   },
-   {
-    "title": "The Platform",
-    "publisher": "Julian Wolff for Denver",
-    "url": "https://wolffd7.com/issues"
-   },
-   {
-    "title": "Candidate and Initiative Tracking",
-    "publisher": "Denver Clerk and Recorder",
-    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
-    "title": "Candidate details: Julian Wolff",
-    "publisher": "Denver Clerk and Recorder (MapLight)",
-    "url": "https://denver.maplight.com/public/candidate-details/1298/33"
-   }
-  ],
-  "asOf": "2026-11-17",
-  "website": "https://wolffd7.com/",
-  "social": {
-   "instagram": "https://www.instagram.com/julianfordenver",
-   "linkedin": "https://www.linkedin.com/in/julian-wolff-22219b109/"
-  }
- },
- "council-district-7|William Fenton II": {
-  "facts": [
-   {
-    "text": "He filed to run for City Council District 7 on Nov. 26, 2025, and the Denver Clerk and Recorder lists him as qualified for Fair Elections Fund matching funds.",
-    "source": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   },
-   {
-    "text": "His municipal treasurer affidavit, dated Nov. 26, 2025, names his campaign committee Fenton for Denver and lists him as its treasurer.",
-    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2025/candidates/william-fenton-ii-candidate-documents.pdf"
-   },
-   {
-    "text": "His candidate financial disclosure lists the City and County of Denver as a source of income over $2,000.",
-    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2025/candidates/william-fenton-ii-candidate-documents.pdf"
-   }
-  ],
-  "priorities": [],
-  "quotes": [],
-  "sources": [
-   {
-    "title": "William Fenton II candidate documents (candidate affidavit, treasurer affidavit, financial disclosure)",
-    "publisher": "Denver Clerk and Recorder",
-    "date": "2025-11-26",
-    "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2025/candidates/william-fenton-ii-candidate-documents.pdf"
-   },
-   {
-    "title": "Candidate and Initiative Tracking",
-    "publisher": "Denver Clerk and Recorder",
-    "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
-   }
-  ],
-  "asOf": "2026-11-22"
- },
  "council-district-8|Evelyn Barnes": {
   "facts": [
    {
@@ -5326,6 +5262,10 @@
    {
     "text": "His campaign committee is registered as People For A More Pragmatic Government 3.",
     "source": "https://denver.maplight.com/public/candidate-details/1318/33"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to his campaign on Dec. 17, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5377,7 +5317,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1318/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://www.durangodankformayor.com/"
  },
  "mayor|Graylon Cole": {
@@ -5393,6 +5333,10 @@
    {
     "text": "His campaign committee is registered as Graylon Cole Mayor Denver 2027.",
     "source": "https://denver.maplight.com/public/candidate-details/1303/33"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to his campaign on Dec. 16, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -5409,7 +5353,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1303/33"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "mayor|Lisa Calderon": {
   "facts": [
@@ -5443,6 +5387,10 @@
    },
    {
     "text": "Denver’s Fair Elections Fund lists her campaign as qualified for matching funds; she filed her candidate affidavit on Feb. 3, 2026.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to her campaign on Dec. 16, 2026; no submission or ballot qualification is shown yet.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -5523,7 +5471,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1279/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://lisafordenver.com/",
   "social": {
    "facebook": "https://www.facebook.com/LisaforDenver",
@@ -5569,6 +5517,10 @@
    {
     "text": "Denver's campaign finance system lists his candidate committee, Mike Johnston for Mayor, for Mayor in the 2027 Municipal General Election (April 6, 2027).",
     "source": "https://denver.maplight.com/public/candidate-details/658/33"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists his campaign as qualified for Fair Elections Fund matching funds, with petitions issued on Dec. 16, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5665,7 +5617,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/658/33"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://mikejohnstonformayor.com/",
   "social": {
    "facebook": "https://www.facebook.com/MikeJohnstonCO",
@@ -5708,12 +5660,12 @@
     "source": "https://www.shontelforthepeople.com/"
    },
    {
-    "text": "Her campaign site says petitions start Dec. 16 and that she needs 300 signatures from Denver voters to get on the ballot.",
+    "text": "Her campaign site says she passed collective bargaining for more than 6,000 Denver city employees and secured $162 million in District 8 bond investment and $29 million in budget amendments for housing, health and transit.",
     "source": "https://www.shontelforthepeople.com/"
    },
    {
-    "text": "Her campaign site says she passed collective bargaining for more than 6,000 Denver city employees and secured $162 million in District 8 bond investment and $29 million in budget amendments for housing, health and transit.",
-    "source": "https://www.shontelforthepeople.com/"
+    "text": "The Denver Clerk and Recorder lists petitions issued to her campaign on Dec. 16, 2026 and submitted on Dec. 17, 2026; ballot qualification is not yet shown.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5788,7 +5740,7 @@
     "url": "https://denver.maplight.com/public/candidate-details/1313/33"
    }
   ],
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-20",
   "website": "https://www.shontelforthepeople.com/",
   "social": {
    "facebook": "https://www.facebook.com/shontelforthepeople",
@@ -5815,6 +5767,10 @@
    {
     "text": "His campaign site says he moved to Denver in October 2017.",
     "source": "https://allabout5280.com/"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to his campaign on Dec. 16, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [
@@ -5873,7 +5829,7 @@
    }
   ],
   "website": "https://allabout5280.com/",
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "council-district-1|Levi Griffith": {
   "facts": [
@@ -5883,6 +5839,18 @@
    },
    {
     "text": "He filed a candidate affidavit for City Council District 1 on Nov. 10, 2026; the Clerk and Recorder lists his Fair Elections Fund status as 'Participating, Not Yet Qualified'.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "His campaign committee is Levi Griffith for Denver, according to the treasurer affidavit filed with the Clerk and Recorder.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/levi-griffith-candidate-documents.pdf"
+   },
+   {
+    "text": "His candidate financial disclosure, submitted Nov. 10, 2026, lists Kimley-Horn and Associates as a source of income over $2,000.",
+    "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/levi-griffith-candidate-documents.pdf"
+   },
+   {
+    "text": "The Clerk and Recorder shows petitions issued to him on Dec. 16, 2026.",
     "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
@@ -5898,9 +5866,15 @@
     "title": "Candidate and Initiative Tracking",
     "publisher": "Denver Clerk and Recorder",
     "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "title": "Levi Griffith candidate documents (Municipal Candidate Affidavit, Municipal Treasurer Affidavit, Candidate Financial Disclosure)",
+    "publisher": "Denver Clerk and Recorder",
+    "date": "2026-11-10",
+    "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/levi-griffith-candidate-documents.pdf"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "mayor|Samantha Nazish": {
   "facts": [
@@ -6168,6 +6142,10 @@
    {
     "text": "His candidate financial disclosure, dated Dec. 4, 2026, lists the Colorado Governor's Office as a source of income over $2,000.",
     "source": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kevin_amirehsani_candidate_documents.pdf"
+   },
+   {
+    "text": "The Denver Clerk and Recorder lists petitions issued to his campaign on Dec. 17, 2026; no submission or ballot qualification is shown yet.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
    }
   ],
   "priorities": [],
@@ -6190,6 +6168,54 @@
     "url": "https://www.denvergov.org/files/assets/public/v/1/clerk-and-recorder/documents/elections-division/2026/candidates/kevin_amirehsani_candidate_documents.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
+ },
+ "council-district-1|Joanna Rosa-Saenz": {
+  "facts": [
+   {
+    "text": "Joanna Rosa-Saenz filed a candidate affidavit on December 14, 2026 for Denver City Council District 1 in the 2027 municipal election.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder issued her nominating petitions on December 17, 2026. As of December 20, 2026, they are not yet listed as submitted or as qualified for the ballot.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder lists her Fair Elections Fund status as 'Participating, Not Yet Qualified'.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "City and County of Denver, Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "asOf": "2026-12-20"
+ },
+ "council-district-4|Matt Long": {
+  "facts": [
+   {
+    "text": "Matt Long filed a candidate affidavit for Denver City Council District 4 in the 2027 municipal election. The Clerk and Recorder issued his nominating petitions on December 16, 2026.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   },
+   {
+    "text": "The Clerk and Recorder lists his Fair Elections Fund status as 'Participating, Not Yet Qualified'. As of December 20, 2026, his petitions are not yet listed as submitted or as qualified for the ballot.",
+    "source": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "priorities": [],
+  "quotes": [],
+  "sources": [
+   {
+    "title": "Candidate and Initiative Tracking",
+    "publisher": "City and County of Denver, Clerk and Recorder",
+    "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Clerk-and-Recorder/Elections-Division/Campaign-Candidate-Resources/Candidate-and-Initiative-Tracking"
+   }
+  ],
+  "asOf": "2026-12-20"
  }
 }

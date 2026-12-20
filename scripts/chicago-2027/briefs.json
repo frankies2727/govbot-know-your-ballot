@@ -1477,18 +1477,49 @@
    {
     "text": "His campaign committee is Citizens for Villafuerte.",
     "source": "https://www.chicagopolitics.org/candidate/hector-villafuerte"
+   },
+   {
+    "text": "His campaign site says he was born at St. Mary's Hospital in Humboldt Park and has stayed active and volunteered in the area his whole life.",
+    "source": "https://www.citizensforvillafuerte.com/"
    }
   ],
-  "priorities": [],
-  "quotes": [],
+  "priorities": [
+   {
+    "text": "Transparency: open meetings, published complaint data and plain answers for every neighbor who asks how the district is policed.",
+    "source": "https://www.citizensforvillafuerte.com/"
+   },
+   {
+    "text": "Response times: faster, fairer dispatch across every block of the 14th District, measured and reported publicly each quarter.",
+    "source": "https://www.citizensforvillafuerte.com/"
+   },
+   {
+    "text": "Youth programs: counselor-led mentorship, after-school partnerships and trusted adults for young people before trouble starts.",
+    "source": "https://www.citizensforvillafuerte.com/"
+   },
+   {
+    "text": "Officer accountability: clear standards, independent review and consequences that residents can see and trust.",
+    "source": "https://www.citizensforvillafuerte.com/"
+   }
+  ],
+  "quotes": [
+   {
+    "text": "I was born at St. Mary's Hospital in Humboldt Park and I continued to stay active and volunteer in the area my entire life.",
+    "source": "https://www.citizensforvillafuerte.com/"
+   }
+  ],
   "sources": [
    {
     "title": "Hector Villafuerte: 14th District Police District Council candidate",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/hector-villafuerte"
+   },
+   {
+    "title": "Home | Villafuerte",
+    "publisher": "Citizens for Villafuerte (campaign site)",
+    "url": "https://www.citizensforvillafuerte.com/"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "police-district-council-14|Nia-Blessing S. Armstrong": {
   "facts": [
@@ -3262,10 +3293,15 @@
     "title": "Schaffer Schoenburg Knapp for 19th District Council",
     "publisher": "Neighbors for 19th District Council (campaign)",
     "url": "https://www.19thtogether.com/"
+   },
+   {
+    "title": "Endorsements (2027)",
+    "publisher": "Schaffer Schoenburg Knapp for 19th District Council",
+    "url": "https://www.19thtogether.com/endorsements-2027"
    }
   ],
   "website": "https://secure.actblue.com/donate/unitedfor19th",
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "police-district-council-19|Maurilio Garcia": {
   "facts": [
@@ -3385,9 +3421,14 @@
     "title": "Schaffer Schoenburg Knapp for 19th District Council",
     "publisher": "Neighbors for 19th District Council (campaign)",
     "url": "https://www.19thtogether.com/"
+   },
+   {
+    "title": "Endorsements (2027)",
+    "publisher": "Schaffer Schoenburg Knapp for 19th District Council",
+    "url": "https://www.19thtogether.com/endorsements-2027"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "police-district-council-19|Sam Schoenburg": {
   "facts": [
@@ -3508,9 +3549,14 @@
     "title": "Schaffer Schoenburg Knapp for 19th District Council",
     "publisher": "Neighbors for 19th District Council (campaign)",
     "url": "https://www.19thtogether.com/"
+   },
+   {
+    "title": "Endorsements (2027)",
+    "publisher": "Schaffer Schoenburg Knapp for 19th District Council",
+    "url": "https://www.19thtogether.com/endorsements-2027"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "police-district-council-1|Adrienne Johnson": {
   "facts": [
@@ -6838,8 +6884,16 @@
     "source": "https://www.chicagopolitics.org/candidate/aisha-humphries"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' candidate list, with status as of November 25, 2026, lists her candidacy for Council Member, Chicago Police Department 6th District as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-1.pdf"
+    "text": "Two objections were filed against her nominating papers: one by fellow candidate Brian K. Metcalf (case 27-EB-PDC-006) and one by Mia D. Thomas (case 27-EB-PDC-009).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "The Electoral Board's hearing schedule dated Dec 1, 2026 listed case 27-EB-PDC-006 as continued, with a hearing on Dec 2, 2026.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list, with status as of December 17, 2026, still lists her candidacy for Council Member, Chicago Police Department 6th District as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -6884,15 +6938,41 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-25",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-1.pdf"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026 (Electoral Board, February 23, 2027 General Municipal and Aldermanic Elections)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Hearing Schedule by Next Hearing Date",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-01",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "police-district-council-6|Brian K. Metcalf": {
   "facts": [
    {
     "text": "Brian K. Metcalf filed nominating papers with the Chicago Board of Election Commissioners to run for the 6th District Police District Council on February 23, 2027, and holds ballot position 1.",
     "source": "https://www.chicagopolitics.org/candidate/brian-k-metcalf"
+   },
+   {
+    "text": "He filed objections with the Chicago Electoral Board to the nominating papers of fellow 6th District candidates David Boykin (case 27-EB-PDC-005) and Aisha Humphries (case 27-EB-PDC-006).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "In the case against David Boykin, the Electoral Board ruled on Nov 24, 2026 that the candidate defaulted and the objections were sustained, removing Boykin from the ballot.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
   "priorities": [],
@@ -6902,9 +6982,15 @@
     "title": "Brian K. Metcalf: 6th District Police District Council candidate, Chicago 2027",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/brian-k-metcalf"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026 (Electoral Board, February 23, 2027 General Municipal and Aldermanic Elections)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
-  "asOf": "2026-11-17"
+  "asOf": "2026-12-20"
  },
  "police-district-council-6|Ciera Whitaker": {
   "facts": [
@@ -8337,6 +8423,10 @@
    {
     "text": "She is one of ten incumbents running unopposed in the Feb. 23, 2027 aldermanic election.",
     "source": "https://wbez.org/government-politics/elections/2026/11/15/chicago-aldermanic-election-2027-11-wards-uncontested-races"
+   },
+   {
+    "text": "On Nov. 24, 2026 Amtrak announced it would not move forward with a rail maintenance facility in Bridgeport; Lee applauded the decision, saying the proposed site in her ward was not appropriate for a major maintenance facility surrounded by homes and businesses.",
+    "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
    }
   ],
   "priorities": [
@@ -8357,12 +8447,16 @@
     "source": "https://votenicolelee.com/accomplishments/"
    },
    {
-    "text": "Is working to keep the White Sox in Bridgeport and a planned Amtrak maintenance facility out of the Bridgeport community.",
-    "source": "https://wbez.org/government-politics/elections/2026/11/15/chicago-aldermanic-election-2027-11-wards-uncontested-races"
-   },
-   {
     "text": "Co-filed an ordinance for a City Sticker ability-to-pay pilot that would let low-income residents seek a waiver or reduction of $200 sticker tickets.",
     "source": "https://www.chicityclerk.com/news/valencia-martin-and-lee-propose-city-sticker-ability-pay-pilot-program"
+   },
+   {
+    "text": "Says she supports investment in the region's rail infrastructure, including repairs to aging viaducts in her ward.",
+    "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
+   },
+   {
+    "text": "Wants the White Sox to remain in Bridgeport and plans to talk with team ownership about the team's future there.",
+    "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
    }
   ],
   "quotes": [
@@ -8379,6 +8473,14 @@
    {
     "text": "I have always felt the pull to serve and I’m honored to represent the 11th Ward as Alderwoman.",
     "source": "https://votenicolelee.com/"
+   },
+   {
+    "text": "We have advocated relentlessly to ensure this project did not destroy the neighborhood that thousands of Chicagoans call home, and we are proud to have succeeded",
+    "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
+   },
+   {
+    "text": "We want the White Sox to stay right here",
+    "source": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
    }
   ],
   "sources": [
@@ -8442,9 +8544,15 @@
     "title": "Nicole Lee: 11th Ward alderperson candidate, Chicago 2027",
     "publisher": "chicagopolitics.org",
     "url": "https://www.chicagopolitics.org/candidate/nicole-lee"
+   },
+   {
+    "title": "Amtrak Scraps Bridgeport Rail Yard Plan, Throwing Sox Owner’s Plan For New Stadium Into Doubt",
+    "publisher": "Block Club Chicago",
+    "date": "2026-11-24",
+    "url": "https://blockclubchicago.org/2026/11/24/amtrak-scraps-bridgeport-rail-yard-plan-throwing-sox-owners-plan-for-new-stadium-into-doubt/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://votenicolelee.com/",
   "social": {
    "facebook": "https://www.facebook.com/Nicole-Lee-for-11th-Ward-Alderman-111224265048861/",
@@ -8475,8 +8583,12 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
    },
    {
-    "text": "The Board's candidate list with status as of Dec. 10, 2026 still shows his status as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board's candidate list with status as of Dec. 17, 2026 still shows his status as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The Board's Dec. 1, 2026 hearing schedule lists the objection case against him (27-EB-ALD-005) as \"Continued\" to a Dec. 2 hearing.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
   "priorities": [],
@@ -8515,9 +8627,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Hearing Schedule by Next Hearing Date (12-1-26)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-12-01",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-12|Claudia L. Zuno": {
   "facts": [
@@ -8783,9 +8907,14 @@
     "title": "Julia on the Issues",
     "publisher": "Ramirez for 12 (campaign)",
     "url": "https://ramirezfor12.com/issues"
+   },
+   {
+    "title": "Endorsements — Julia Ramirez for 12th Ward",
+    "publisher": "Ramirez for 12 (campaign)",
+    "url": "https://ramirezfor12.com/endorsements"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "social": {
    "facebook": "https://www.facebook.com/the12thward"
   }
@@ -8843,15 +8972,56 @@
    {
     "text": "The Board's candidate list as of Nov. 25, 2026 shows Skyler Cepek as \"Removed\", Keith M. Judge as \"Withdrawn\" and Cacciottolo as \"Candidate\".",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+   },
+   {
+    "text": "He grew up in Archer Heights and then Garfield Ridge and attended Curie High School, according to the Southwest News-Herald.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "He has been a Streets and Sanitation division superintendent for 15 years, overseeing four wards (13th, 14th, 22nd and 23rd), and is a 22-year member of the Midway Chamber of Commerce Board of Directors.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 shows him as the only active candidate for 13th Ward alderperson (status \"Candidate\"; the other two filers are listed as Removed and Withdrawn).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
    {
     "text": "Building on Ald. Marty Quinn's work providing constituent services.",
     "source": "https://blockclubchicago.org/2026/11/04/3-file-to-fill-retiring-13th-ward-ald-marty-quinns-seat/"
+   },
+   {
+    "text": "Fighting for a new 8th District police station at the Midway Armory.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "Funding for Chicago Public Schools.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "Addressing flooding problems in the 13th Ward.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "Opposing e-bikes and bike lanes on Archer Avenue.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "Bringing more businesses into the ward.",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
    }
   ],
-  "quotes": [],
+  "quotes": [
+   {
+    "text": "Fortunately, I’m running unopposed but that doesn’t stop me from getting my message out to the people",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "text": "I’m all about the Southwest Side",
+    "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   }
+  ],
   "sources": [
    {
     "title": "Al Cacciottolo: 13th Ward alderperson candidate, Chicago 2027",
@@ -8900,9 +9070,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-25",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+   },
+   {
+    "title": "Cacciottolo runs unopposed in 13th Ward race",
+    "publisher": "Southwest News-Herald (Southwest Regional Publishing)",
+    "date": "2026-12-07",
+    "url": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-13|Keith M. Judge": {
   "facts": [
@@ -9486,8 +9668,8 @@
     "source": "https://blockclubchicago.org/2026/11/10/ald-stephanie-coleman-faces-3-challengers-in-16th-ward-race/"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 17, 2026, still lists her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -9526,9 +9708,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-16|Eddie Johnson III": {
   "facts": [
@@ -9631,8 +9819,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 17, 2026, still lists her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -9697,12 +9885,18 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "social": {
    "instagram": "https://www.instagram.com/fletcherforbetter/"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-16|Stephanie D. Coleman": {
   "facts": [
@@ -9737,6 +9931,10 @@
    {
     "text": "Is seeking a third term; Block Club Chicago reported that all three opponents face petition objections filed by Jacqueline Slaughter, who it says has past associations to Coleman's campaign; Coleman's campaign could not be reached for comment.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-stephanie-coleman-faces-3-challengers-in-16th-ward-race/"
+   },
+   {
+    "text": "On the Board of Election Commissioners' candidate list with status as of Dec. 17, 2026, she is listed as \"Candidate\"; challenger Eddie Johnson III is listed as \"Withdrawn\", and Shenina Fletcher and Cheryl Blackmond are still listed as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -9817,13 +10015,19 @@
     "title": "Stephanie D. Coleman: 16th Ward alderperson candidate, Chicago 2027",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/stephanie-d-coleman"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://www.16thward.org/",
   "social": {
    "facebook": "https://www.facebook.com/AldermanStephanieDColeman"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-17|David H. Moore": {
   "facts": [
@@ -9874,6 +10078,10 @@
    {
     "text": "At a City Council Committee on Pedestrian and Traffic Safety hearing on Thursday, Dec. 3, 2026, he voted against a proposed extension of Lyft's Divvy bike and scooter share contract, citing bikes and scooters \"left all over the community\" and blocking the public way.",
     "source": "https://blockclubchicago.org/2026/12/03/divvys-chicago-contract-extension-advances-despite-fierce-opposition-from-competitor-lime/"
+   },
+   {
+    "text": "On the Board of Election Commissioners' candidate list with status as of Dec. 17, 2026, he, Timothy \"Tim\" Thomas, Jr. and Raynetta Greenleaf are listed as \"Candidate\"; Theodore Fulton Thompson is listed as \"Removed\" and James 'Baldie' Steward as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -9960,9 +10168,15 @@
     "publisher": "Block Club Chicago",
     "date": "2026-12-03",
     "url": "https://blockclubchicago.org/2026/12/03/divvys-chicago-contract-extension-advances-despite-fierce-opposition-from-competitor-lime/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-17|James 'Baldie' Steward": {
   "facts": [
@@ -9995,8 +10209,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10039,9 +10253,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-17|Raynetta Greenleaf": {
   "facts": [
@@ -10078,12 +10298,12 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
-   },
-   {
     "text": "She previously ran for the 17th Ward seat in 2019. She told The Chicagoland Journal that she is running again because problems she discussed in that campaign are still concerns today.",
     "source": "https://thechicagolandjournal.com/raynetta-greenleaf-puts-neighborhood-ownership-at-center-of-17th-ward-campaign/"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 17, 2026, lists her as \"Candidate\"; the Board's Dec. 10 list had shown her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10197,9 +10417,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-17|Theodore Fulton Thompson": {
   "facts": [
@@ -10324,8 +10550,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still lists him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' official candidate list, with status as of Dec. 17, 2026, lists him as \"Candidate\"; the Board's Dec. 10 list had shown him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -10359,9 +10585,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|Derrick G. Curtis": {
   "facts": [
@@ -10404,6 +10636,10 @@
    {
     "text": "Chicago Politics counted 1,567 signatures on 181 petition pages; 473 valid signatures are needed.",
     "source": "https://www.chicagopolitics.org/elections/2027/ward/18"
+   },
+   {
+    "text": "On the Board of Election Commissioners' candidate list with status as of Dec. 17, 2026, he is listed as \"Candidate\"; challenger Toni C. Galloway is listed as \"Withdrawn\", and Joshua Barksdale, M. Artemiza \"Tammy\" Chavez, Glenford Flowers Jr. and Nicole Allison are still listed as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10475,9 +10711,15 @@
     "title": "18th Ward alderman race 2027: who's running (6 candidates)",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/elections/2027/ward/18"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|Glenford Flowers Jr.": {
   "facts": [
@@ -10522,8 +10764,8 @@
     "source": "https://blockclubchicago.org/2026/11/12/5-challengers-join-ald-derrick-curtis-in-18th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10615,6 +10857,12 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://www.flowersfor18thward.com/",
@@ -10624,7 +10872,7 @@
    "x": "https://x.com/Flowers4AldMn18",
    "tiktok": "https://www.tiktok.com/@flowersfor18thward2027"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|Joshua Barksdale": {
   "facts": [
@@ -10653,8 +10901,8 @@
     "source": "https://www.chicagopolitics.org/elections/2027/ward/18"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10698,9 +10946,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|M. Artemiza \"Tammy\" Chavez": {
   "facts": [
@@ -10729,8 +10983,8 @@
     "source": "https://www.chicagopolitics.org/elections/2027/ward/18"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -10778,9 +11032,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|Nicole Allison": {
   "facts": [
@@ -10809,8 +11069,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -10844,9 +11104,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-18|Toni C. Galloway": {
   "facts": [
@@ -10991,6 +11257,10 @@
    {
     "text": "She has worked at the 19th Ward office since 2024 and grew up in Beverly.",
     "source": "https://blockclubchicago.org/2026/11/06/3-candidates-file-to-replace-matt-oshea-as-19th-ward-alderman/"
+   },
+   {
+    "text": "Her campaign announced on Dec. 4, 2026 that the Chicago Federation of Labor, an umbrella group of about 300 affiliated unions, had endorsed her.",
+    "source": "https://erinross19.com/chicago-federation-of-labor-endorses-erin-ross-for-19th-ward-alderman/"
    }
   ],
   "priorities": [
@@ -11005,6 +11275,10 @@
    {
     "text": "Block Club Chicago reports that she is passionate about supporting the well-being of the area's first responders.",
     "source": "https://blockclubchicago.org/2026/11/06/3-candidates-file-to-replace-matt-oshea-as-19th-ward-alderman/"
+   },
+   {
+    "text": "Says that as alderman she would be a strong partner to the labor movement and an advocate for working people.",
+    "source": "https://erinross19.com/chicago-federation-of-labor-endorses-erin-ross-for-19th-ward-alderman/"
    }
   ],
   "quotes": [
@@ -11015,6 +11289,10 @@
    {
     "text": "This campaign belongs to all of us, and I’m proud to be on this journey together.",
     "source": "https://erinross19.com/"
+   },
+   {
+    "text": "As Alderman, I will be a strong partner to the labor movement and an advocate for the hardworking men and women who keep our city moving every day.",
+    "source": "https://erinross19.com/chicago-federation-of-labor-endorses-erin-ross-for-19th-ward-alderman/"
    }
   ],
   "sources": [
@@ -11043,9 +11321,15 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-06",
     "url": "https://blockclubchicago.org/2026/11/06/3-candidates-file-to-replace-matt-oshea-as-19th-ward-alderman/"
+   },
+   {
+    "title": "Chicago Federation of Labor Endorses Erin Ross for 19th Ward Alderman",
+    "publisher": "Elect Erin Ross (campaign)",
+    "date": "2026-12-04",
+    "url": "https://erinross19.com/chicago-federation-of-labor-endorses-erin-ross-for-19th-ward-alderman/"
    }
   ],
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-20",
   "website": "https://erinross19.com/",
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61594457186546",
@@ -11080,8 +11364,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 10, 2026, lists her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, with status as of Dec. 17, 2026, still lists her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -11141,9 +11425,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-19|Matthew J. O'Shea": {
   "facts": [
@@ -11642,8 +11932,8 @@
     "source": "https://blockclubchicago.org/2026/11/10/ald-jeanette-taylor-faces-familiar-foes-new-challengers-in-20th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list with status as of Dec. 10, 2026 marks his candidacy as 'Challenged'.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 still marks his candidacy as 'Challenged'. Tshey Gebre is listed as 'Withdrawn' from the 20th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -11682,9 +11972,15 @@
     "publisher": "Chicago Sun-Times",
     "date": "2024-10-21",
     "url": "https://chicago.suntimes.com/education/chicago-school-board/andre-smith-junta-escolar-chicago-cuestionario-candidato-2024"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-20|Jarquetta Egeston": {
   "facts": [
@@ -12823,6 +13119,10 @@
    {
     "text": "An objection to her nominating papers (case 27-EB-ALD-085) was filed by Kelly Bradley.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
+   },
+   {
+    "text": "The Chicago Electoral Board's Dec. 17, 2026 meeting agenda listed the objection to her nominating papers (27-EB-ALD-085, Kelly Bradley vs. Monique L. Scott) under Rule 20 hearings and for consideration of hearing officer reports and proposed final decisions.",
+    "source": "https://news.wttw.com/sites/default/files/article/file-attachments/20261217%20EB%20Meeting%20AGENDA.pdf"
    }
   ],
   "priorities": [
@@ -12896,6 +13196,12 @@
     "title": "Monique Scott: 24th Ward alderperson candidate",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/monique-scott"
+   },
+   {
+    "title": "Chicago Electoral Board meeting agenda, Thursday, December 17, 2026",
+    "publisher": "Board of Election Commissioners for the City of Chicago (posted by WTTW)",
+    "date": "2026-12-17",
+    "url": "https://news.wttw.com/sites/default/files/article/file-attachments/20261217%20EB%20Meeting%20AGENDA.pdf"
    }
   ],
   "website": "https://www.aldermanscott.com/",
@@ -12904,7 +13210,7 @@
    "instagram": "https://www.instagram.com/alderwomanscott",
    "x": "https://x.com/aldermanscott24"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-25|Aida Flores": {
   "facts": [
@@ -13021,9 +13327,15 @@
     "title": "Aida Flores: 25th Ward alderperson candidate",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/aida-flores"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://www.aidafor25.com/"
  },
  "alderperson-ward-25|Byron Sigcho-Lopez": {
@@ -13248,6 +13560,10 @@
    {
     "text": "The Chicago Board of Election Commissioners' Dec. 1, 2026 hearing schedule lists the objection to her nominating papers (case 27-EB-ALD-056) as continued, with a hearing set for Dec. 7, 2026.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list (status as of Dec. 17, 2026) still showed her as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -13275,9 +13591,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-01",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-25|Ian Watkins": {
   "facts": [
@@ -13308,6 +13630,14 @@
    {
     "text": "His campaign committee, The 25th Ward for Ian Watkins, reported $264 cash on hand as of Sept. 30, 2026.",
     "source": "https://www.chicagopolitics.org/candidate/ian-watkins"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list (status as of Dec. 17, 2026) still showed him as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The Chicagoland Journal reported he has lived in Pilsen for more than 12 years and that seeing a neighborhood woman he had known for years detained by federal immigration agents shaped his decision to run.",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
    }
   ],
   "priorities": [
@@ -13334,6 +13664,18 @@
    {
     "text": "Fight displacement, protect renters and invest in small businesses and neighborhood corridors.",
     "source": "https://watkinsfor25th.com/about"
+   },
+   {
+    "text": "Housing: stronger enforcement of tenant protections, more access to legal representation for residents facing eviction, landlord accountability, stronger affordability requirements for developments seeking city help or zoning changes, community land trusts, down payment assistance and property tax relief for eligible longtime homeowners.",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
+   },
+   {
+    "text": "Ward office: acknowledge general constituent inquiries within one business day and offer in-person appointments within three business days, with priority same-day help for housing instability or unsafe living conditions.",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
+   },
+   {
+    "text": "Public safety: pair support for safer streets with community engagement and youth programming; he opposes indiscriminate surveillance.",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
    }
   ],
   "quotes": [
@@ -13348,6 +13690,14 @@
    {
     "text": "Together, we can build a ward rooted in dignity, safety, opportunity, and compassion.",
     "source": "https://watkinsfor25th.com/about"
+   },
+   {
+    "text": "No family should be priced out of the community that they helped to build",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
+   },
+   {
+    "text": "I don’t believe we can arrest our way out of poverty, homelessness, addiction",
+    "source": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
    }
   ],
   "sources": [
@@ -13383,9 +13733,21 @@
     "title": "Ian Watkins: 25th Ward alderperson candidate",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/ian-watkins"
+   },
+   {
+    "title": "Ian Watkins Seeks to Bring Community-Centered Leadership to Chicago’s 25th Ward",
+    "publisher": "The Chicagoland Journal",
+    "date": "2026-10-22",
+    "url": "https://thechicagolandjournal.com/ian-watkins-seeks-to-bring-community-centered-leadership-to-chicagos-25th-ward/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://watkinsfor25th.com/",
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61588918181420",
@@ -13627,6 +13989,30 @@
    {
     "text": "His campaign site says he advocates expanding housing opportunities, preserving naturally occurring affordable housing and helping more Chicagoans own homes.",
     "source": "https://www.chaconfor25.com/meet-miguel"
+   },
+   {
+    "text": "Housing: $75,000 down-payment grants for 25th Ward residents, repair grants so longtime homeowners and seniors can stay, zoning reform and more affordable housing, according to his campaign site.",
+    "source": "https://www.chaconfor25.com/"
+   },
+   {
+    "text": "Local business: establish a Pilsen Special Service Area, make 18th Street a cultural and commercial destination, and create a Pilsen culinary incubator and pop-up shops for local vendors.",
+    "source": "https://www.chaconfor25.com/"
+   },
+   {
+    "text": "Parks and libraries: create a 75-acre park in the former industrial district, modernize Harrison and Dvorak parks, create the Pink Line Trail, fund the Paseo and replace the Rudy Lozano Library with a larger facility.",
+    "source": "https://www.chaconfor25.com/"
+   },
+   {
+    "text": "Environment and infrastructure: remove toxic polluters, speed up lead service line replacement, add green alleys and trees, and build safer streets and the 16th Street Trail.",
+    "source": "https://www.chaconfor25.com/"
+   },
+   {
+    "text": "Ward office: a public online dashboard tracking ward infrastructure dollars, a bilingual and transparent zoning process, and TIF reform.",
+    "source": "https://www.chaconfor25.com/"
+   },
+   {
+    "text": "Supports upzoning major streets near transit, such as Western Avenue and 18th Street, and says the city's $60,000 demolition fee can hurt smaller property owners, he said on a GC Realty podcast.",
+    "source": "https://www.gcrealtyinc.com/podcasts/the-future-of-pilsen-and-chicagos-25th-ward-with-miguel-chacon"
    }
   ],
   "quotes": [
@@ -13667,10 +14053,16 @@
     "title": "Meet Miguel",
     "publisher": "Chacon for 25",
     "url": "https://www.chaconfor25.com/meet-miguel"
+   },
+   {
+    "title": "The Future of Pilsen and Chicago’s 25th Ward With Miguel Chacon",
+    "publisher": "GC Realty & Development",
+    "date": "2026-10-01",
+    "url": "https://www.gcrealtyinc.com/podcasts/the-future-of-pilsen-and-chicagos-25th-ward-with-miguel-chacon"
    }
   ],
   "website": "https://www.chaconfor25.com/",
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-25|Nubia Batista Willman": {
   "facts": [
@@ -13747,6 +14139,18 @@
    {
     "text": "Transit safety and access: better-lit stations, multilingual one-click reporting, social workers and crisis teams at stations, full operator barriers on buses, unified regional fares and free transfers, and a legislative deadline and dedicated funding to make all CTA stations accessible.",
     "source": "https://nubiafor25.substack.com/p/building-a-stronger-public-transportation"
+   },
+   {
+    "text": "Housing: allow coach houses, basement apartments and other accessory dwelling units without unnecessary ward-level approvals, and update zoning on Western, California and Kedzie avenues and Cermak Road to allow four-unit mixed-use buildings while protecting residential side streets.",
+    "source": "https://nubiafor25.substack.com/p/expanding-housing-opportunities-and"
+   },
+   {
+    "text": "Housing: support additional taxes on vacant lots to discourage speculation, allow artist live/work spaces along South Halsted with affordability protections, and create a 25th Ward Housing Hub to help homeowners with property tax exemptions and relief programs.",
+    "source": "https://nubiafor25.substack.com/p/expanding-housing-opportunities-and"
+   },
+   {
+    "text": "Displacement: champion the Right to Counsel program, host eviction-defense clinics with legal aid groups, and set up a task force of city, county, state and federal agencies to bring down-payment assistance, rental relief and affordable housing investment, including Green Social Housing, to the ward.",
+    "source": "https://nubiafor25.substack.com/p/expanding-housing-opportunities-and"
    }
   ],
   "quotes": [
@@ -13765,6 +14169,10 @@
    {
     "text": "We should be building the system we want for the future.",
     "source": "https://nubiafor25.substack.com/p/building-a-stronger-public-transportation"
+   },
+   {
+    "text": "We need more housing, more opportunities for homeownership and stronger protections against displacement. These goals are not mutually exclusive.",
+    "source": "https://nubiafor25.substack.com/p/expanding-housing-opportunities-and"
    }
   ],
   "sources": [
@@ -13811,6 +14219,24 @@
     "publisher": "Bluesky",
     "date": "2026-12-04",
     "url": "https://bsky.app/profile/nubiafor25.bsky.social/post/3n3ungrbtvs2a"
+   },
+   {
+    "title": "Expanding Housing Opportunities & Keeping Our Neighbors in Their Homes",
+    "publisher": "Nubia Notes (Nubia Batista Willman campaign Substack)",
+    "date": "2026-12-15",
+    "url": "https://nubiafor25.substack.com/p/expanding-housing-opportunities-and"
+   },
+   {
+    "title": "Run for Something endorsement announcement",
+    "publisher": "Nubia for 25 (Bluesky)",
+    "date": "2026-12-15",
+    "url": "https://bsky.app/profile/nubiafor25.bsky.social/post/3n4pymkzivr2w"
+   },
+   {
+    "title": "State Sen. Lakesia Collins endorsement announcement",
+    "publisher": "Nubia for 25 (Bluesky)",
+    "date": "2026-10-01",
+    "url": "https://bsky.app/profile/nubiafor25.bsky.social/post/3mwsy3ncq6x2o"
    }
   ],
   "website": "https://nubiafor25.com/",
@@ -13819,7 +14245,7 @@
    "instagram": "https://www.instagram.com/nubiafor25/",
    "youtube": "https://www.youtube.com/@Nubiafor25"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-26|Angee Gonzalez Rodriguez": {
   "facts": [
@@ -13870,6 +14296,10 @@
    {
     "text": "The Board of Election Commissioners' candidate list (status as of Dec. 10, 2026) still showed her as \"Challenged\"; the electoral board's schedule set the next hearing on the objection (27-EB-ALD-035) for Dec. 9, 2026.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list (status as of Dec. 17, 2026) still showed her as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -13945,6 +14375,12 @@
     "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
     "date": "2026-12-01",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://drangeefor26ward.com/",
@@ -13954,7 +14390,7 @@
    "tiktok": "https://www.tiktok.com/@drangee.gonzalez",
    "linkedin": "https://www.linkedin.com/in/dr-angee-gonzalez-rodriguez-dhs-mls/"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-26|Jessica \"Jessie\" Fuentes": {
   "facts": [
@@ -14129,6 +14565,10 @@
    {
     "text": "He is listed as attending the Chicago Growth Project's 27th Ward Election Town Hall on Monday, Dec. 14, 2026 at Bottom Lounge; the group's members vote on an endorsement after the town hall.",
     "source": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 lists him as 'Candidate' for 27th Ward alderperson; its Dec. 10, 2026 list had marked him 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -14191,9 +14631,21 @@
     "publisher": "Chicago Growth Project (Eventbrite)",
     "date": "2026-11-10",
     "url": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/10/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-10",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-27|Mary Eason": {
   "facts": [
@@ -14214,8 +14666,8 @@
     "source": "https://blockclubchicago.org/2026/10/30/5-candidates-file-to-run-for-27th-ward-alderperson-challenging-burnett-familys-decades-long-hold-on-seat/"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list (status as of Dec. 10, 2026) still showed her as \"Challenged.\"",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' candidate list (status as of Dec. 17, 2026) still showed her as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -14254,9 +14706,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-27|Nate Cornell": {
   "facts": [
@@ -14283,6 +14741,10 @@
    {
     "text": "He is listed as attending the Chicago Growth Project's 27th Ward Election Town Hall on Monday, Dec. 14, 2026 at Bottom Lounge; the group's members vote on an endorsement after the town hall.",
     "source": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 lists him as 'Candidate' for 27th Ward alderperson; its Dec. 10, 2026 list had marked him 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -14363,6 +14825,18 @@
     "publisher": "Chicago Growth Project (Eventbrite)",
     "date": "2026-11-10",
     "url": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/10/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-10",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
    }
   ],
   "website": "https://natecornell27.com/",
@@ -14371,7 +14845,7 @@
    "instagram": "https://www.instagram.com/natecornell27",
    "tiktok": "https://www.tiktok.com/@natecornell27"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-27|Tyhesha C. Haynes": {
   "facts": [
@@ -14501,6 +14975,10 @@
    {
     "text": "He is listed as attending the Chicago Growth Project's 27th Ward Election Town Hall on Monday, Dec. 14, 2026 at Bottom Lounge; the group's members vote on an endorsement after the town hall.",
     "source": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list (status as of Dec. 17, 2026) shows challenger Tyhesha C. Haynes as withdrawn and Mary Eason as still challenged; Nate Cornell and Dan Olas are listed as candidates.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -14598,10 +15076,22 @@
     "publisher": "Chicago Growth Project (Eventbrite)",
     "date": "2026-11-10",
     "url": "https://www.eventbrite.com/e/27th-ward-election-town-hall-tickets-2004631691352"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://secure.actblue.com/donate/walter--red--burnett-27",
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-28|Jason C. Ervin": {
   "facts": [
@@ -14644,6 +15134,10 @@
    {
     "text": "He is seeking a fifth term, and Precious Joy Frasier is the only candidate who filed petitions against him. Block Club Chicago described him as one of Mayor Brandon Johnson's closest allies.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-jason-ervin-faces-1-challenger-in-28th-ward-race/"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 marks his only challenger, Precious Joy Frasier, as 'Removed', leaving him the only candidate listed for 28th Ward alderperson (besides the write-in line).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -14711,6 +15205,12 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-10",
     "url": "https://blockclubchicago.org/2026/11/10/ald-jason-ervin-faces-1-challenger-in-28th-ward-race/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "social": {
@@ -14720,7 +15220,7 @@
    "linkedin": "https://www.linkedin.com/in/jason-c-ervin-8a951654/",
    "youtube": "https://www.youtube.com/channel/UCHu8bVUR9wc5V59kNcbTbdw"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-28|Precious Joy Frasier": {
   "facts": [
@@ -14975,8 +15475,8 @@
     "source": "https://www.austinweeklynews.com/2026/11/16/ald-chris-taliaferro-29th-ward-race/"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' candidate list, with status as of Dec. 10, 2026, marks him as 'Challenged'.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 still marks him as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -15058,10 +15558,16 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://www.jamesmorganfor29.com/",
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-29|Yvette L. McKinnie": {
   "facts": [
@@ -15094,12 +15600,12 @@
     "source": "https://www.austinweeklynews.com/2026/11/16/ald-chris-taliaferro-29th-ward-race/"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' candidate list, with status as of Dec. 10, 2026, marks her as 'Challenged'.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
-   },
-   {
     "text": "Austin Weekly News reported that she does not appear to have a campaign website or a political social media account.",
     "source": "https://www.austinweeklynews.com/2026/11/16/ald-chris-taliaferro-29th-ward-race/"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 still marks her as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -15132,9 +15638,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-2|Brian Hopkins": {
   "facts": [
@@ -15171,16 +15683,16 @@
     "source": "https://www.chicagopolitics.org/candidate/brian-hopkins"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 10, 2026, still shows him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
-   },
-   {
     "text": "The objection to his nominating papers (case 27-EB-ALD-012) was filed by Joseph Cerniglia.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
    },
    {
     "text": "As chairman of the Public Safety Committee, he spoke in support of the city's $75 million 911 system upgrade before it went online in December 2026, saying the old technology was almost 30 years old; a dispatcher later alleged major flaws with the new system.",
     "source": "https://abc7chicago.com/post/dispatcher-speaks-alleges-major-flaws-chicagos-new-911-system-abc7-exclusive/20138748/"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, still shows him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -15302,6 +15814,12 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-04",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://www.aldermanhopkins.com",
@@ -15311,7 +15829,7 @@
    "x": "https://twitter.com/aldhopkins",
    "linkedin": "https://www.linkedin.com/in/brian-hopkins-4ab81b"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-2|Richard Omoniyi-Shoyoola": {
   "facts": [
@@ -15356,8 +15874,12 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 10, 2026, still shows him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, still shows him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "On Dec. 15, 2026 his campaign announced it had been endorsed by Run for Something.",
+    "source": "https://bsky.app/profile/richard4ward2.bsky.social/post/3n4q3bvakkk2k"
    }
   ],
   "priorities": [
@@ -15413,6 +15935,10 @@
     "text": "If you want to know where a politician stands, look at who funds them. That’s why I’m taking the No Fossil Fuel Money pledge.",
     "source": "https://bsky.app/profile/richard4ward2.bsky.social/post/3n2oa7emuw22e",
     "date": "2026-11-19"
+   },
+   {
+    "text": "Excited to announce that our campaign for Chicago’s Second Ward has earned the endorsement of @runforsomething.net!",
+    "source": "https://bsky.app/profile/richard4ward2.bsky.social/post/3n4q3bvakkk2k"
    }
   ],
   "sources": [
@@ -15476,6 +16002,23 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Run for Something endorsement announcement (Bluesky post)",
+    "publisher": "Richard4Ward2 campaign (Bluesky)",
+    "date": "2026-12-15",
+    "url": "https://bsky.app/profile/richard4ward2.bsky.social/post/3n4q3bvakkk2k"
+   },
+   {
+    "title": "Endorsements — Richard4Ward2",
+    "publisher": "Richard4Ward2 campaign",
+    "url": "https://www.richard4ward2.com/endorsements"
    }
   ],
   "website": "https://www.richard4ward2.com",
@@ -15485,7 +16028,7 @@
    "threads": "https://www.threads.com/@richard4ward2",
    "youtube": "https://www.youtube.com/@Richard4Ward2"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-30|Juritzy \"Judy\" Velez": {
   "facts": [
@@ -15728,8 +16271,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
    },
    {
-    "text": "The Chicago Board of Election Commissioners' candidate list, with status as of Dec. 10, 2026, marks him as 'Challenged'.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 still marks him as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -15763,9 +16306,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-31|Felix Cardona Jr.": {
   "facts": [
@@ -15808,6 +16357,10 @@
    {
     "text": "In 2025 he introduced an amendment excluding the 31st Ward from an anti-gentrification ordinance he had voted for and co-sponsored in 2024.",
     "source": "https://blockclubchicago.org/2026/11/20/31st-ward-ald-felix-cardona-up-against-2-challengers-in-reelection-bid/"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list with status as of Dec. 17, 2026 marks challenger Ramona T. Bonilla-Anaiel as 'Removed' (she was 'Challenged' on the Dec. 10 list); his remaining listed opponent, Alonso Zaragoza, is marked 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -15859,9 +16412,21 @@
     "publisher": "Chicago Federation of Labor",
     "date": "2026-12-02",
     "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/10/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-10",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-31|Ramona T. Bonilla-Anaiel": {
   "facts": [
@@ -16014,6 +16579,14 @@
    {
     "text": "Block Club Chicago reported that two challenges had been filed to the validity of his petition signatures, and that he said he was confident he had gathered enough valid signatures to get on the ballot.",
     "source": "https://blockclubchicago.org/2026/11/10/2-challengers-file-to-run-against-ald-scott-waguespack-in-32nd-ward/"
+   },
+   {
+    "text": "The Chicago Electoral Board's summary of decisions as of Nov. 24, 2026 lists two objections to his nominating papers: case 27-EB-ALD-033 (objectors Jordan Barker and Kenneth Ryan Grissett) and the related case 27-EB-ALD-045 (objectors Steve Jensen and Robert Davidson).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "As of Dec. 17, 2026, the Board of Election Commissioners' official candidate list still showed his status as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -16101,9 +16674,21 @@
     "publisher": "Jon for 32: Policy Notes (Substack)",
     "date": "2026-12-05",
     "url": "https://jonstev.substack.com/p/smash-grab-gone-why-our-businesses"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026: objections to nomination papers, February 23, 2027 municipal and aldermanic elections",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06",
+  "asOf": "2026-12-20",
   "website": "https://jonathanfor32.com",
   "social": {
    "facebook": "https://www.facebook.com/jonathanfor32",
@@ -16156,6 +16741,14 @@
    {
     "text": "His campaign site's endorsement list includes State Senator Graciela Guzmán (20th District).",
     "source": "https://patrickfor32.com/"
+   },
+   {
+    "text": "On Dec. 15, 2026 his campaign announced endorsements from Illinois State Senator Graciela Guzmán (20th District) and Illinois State Representative Will Guzzardi (39th District).",
+    "source": "https://patrickfor32.com/news-updates/state-sen-graciela-guzmn-and-state-rep-will-guzzardi-endorse-patrick-gilsenan-for-32nd-ward-alderperson"
+   },
+   {
+    "text": "As of Dec. 17, 2026, the Board of Election Commissioners' official candidate list shows him as a candidate for 32nd Ward alderperson.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -16212,6 +16805,10 @@
    {
     "text": "Our Mayor, Alderperson, and broader City Council must put the political posturing aside and pass a responsible budget by December 31.",
     "source": "https://patrickfor32.com/news-updates/chicago-credit-downgrade"
+   },
+   {
+    "text": "These endorsements reflect the coalition-building leadership I plan to bring to the City Council.",
+    "source": "https://patrickfor32.com/news-updates/state-sen-graciela-guzmn-and-state-rep-will-guzzardi-endorse-patrick-gilsenan-for-32nd-ward-alderperson"
    }
   ],
   "sources": [
@@ -16265,9 +16862,21 @@
     "publisher": "Patrick Gilsenan for 32nd Ward",
     "date": "2026-12-08",
     "url": "https://patrickfor32.com/news-updates/chicago-credit-downgrade"
+   },
+   {
+    "title": "State Sen. Graciela Guzmán and State Rep. Will Guzzardi Endorse Patrick Gilsenan for 32nd Ward Alderperson",
+    "publisher": "Patrick Gilsenan for 32nd Ward (campaign)",
+    "date": "2026-12-15",
+    "url": "https://patrickfor32.com/news-updates/state-sen-graciela-guzmn-and-state-rep-will-guzzardi-endorse-patrick-gilsenan-for-32nd-ward-alderperson"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://patrickfor32.com",
   "social": {
    "facebook": "https://facebook.com/PatrickFor32",
@@ -16595,6 +17204,14 @@
    {
     "text": "He is a Certified Public Accountant and tax practitioner who grew up in Irving Park and Albany Park and graduated from Lane Tech High School, Block Club Chicago reported.",
     "source": "https://blockclubchicago.org/2026/11/12/ald-rossana-rodriguez-sanchez-is-up-against-2-challengers-in-33rd-ward-race/"
+   },
+   {
+    "text": "As of Dec. 17, 2026, the Board of Election Commissioners' official candidate list still showed his status as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The Chicago Electoral Board's summary of decisions as of Nov. 24, 2026 lists objection case 27-EB-ALD-004 against his nominating papers (objector Nicholas Carusi).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
   "priorities": [
@@ -16664,6 +17281,18 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-12",
     "url": "https://blockclubchicago.org/2026/11/12/ald-rossana-rodriguez-sanchez-is-up-against-2-challengers-in-33rd-ward-race/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026: objections to nomination papers, February 23, 2027 municipal and aldermanic elections",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
   "website": "https://www.moganfor33.com/",
@@ -16671,7 +17300,7 @@
    "instagram": "https://www.instagram.com/moganfor33/",
    "x": "https://x.com/Moganfor33"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-33|Rossana Rodríguez Sánchez": {
   "facts": [
@@ -16714,6 +17343,10 @@
    {
     "text": "As the City Council's chair of the Committee on Health and Human Relations, she said a new Chicago Department of Public Health report on Latino health was novel in that it looked at all Latino groups separately, Block Club Chicago reported on Dec. 9, 2026.",
     "source": "https://blockclubchicago.org/2026/12/09/chicago-latinos-living-longer-but-arent-back-to-pre-pandemic-life-expectancy-study-shows/"
+   },
+   {
+    "text": "Her campaign site's endorsement list includes the Cook County College Teachers Union.",
+    "source": "https://www.rossanafor33.org/"
    }
   ],
   "priorities": [
@@ -16795,7 +17428,7 @@
     "url": "https://blockclubchicago.org/2026/12/09/chicago-latinos-living-longer-but-arent-back-to-pre-pandemic-life-expectancy-study-shows/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.rossanafor33.org/",
   "social": {
    "facebook": "https://www.facebook.com/rossanafor33",
@@ -16844,6 +17477,10 @@
    {
     "text": "He was one of 28 alderpeople who signed a November 2026 letter telling Mayor Brandon Johnson his proposed 2027 budget lacked the 26 votes needed to pass.",
     "source": "https://www.fox32chicago.com/news/chicago-budget-2027-aldermen-oppose"
+   },
+   {
+    "text": "The Chicago Federation of Labor's endorsement list for the Feb. 23, 2027 election names him for the 34th Ward.",
+    "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "priorities": [
@@ -16906,6 +17543,12 @@
     "publisher": "FOX 32 Chicago",
     "date": "2026-11-10",
     "url": "https://www.fox32chicago.com/news/chicago-budget-2027-aldermen-oppose"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "website": "https://www.newdayconway.com/",
@@ -16914,7 +17557,7 @@
    "instagram": "https://www.instagram.com/NewDayBillConway/",
    "x": "https://twitter.com/newdayconway"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-34|Nathan Bean": {
   "facts": [
@@ -16941,6 +17584,14 @@
    {
     "text": "Block Club Chicago reported that his petitions are being challenged, according to the Chicago Board of Elections, and that he said in an Instagram post he intends to fight to keep his name on the ballot.",
     "source": "https://blockclubchicago.org/2026/10/29/hold-ald-bill-conway-faces-one-challenger-in-34th-ward-race/"
+   },
+   {
+    "text": "As of Dec. 17, 2026, the Board of Election Commissioners' official candidate list still showed his status as 'Challenged'.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The Chicago Electoral Board's summary of decisions as of Nov. 24, 2026 lists objection case 27-EB-ALD-047 against his nominating papers (objectors Monica Pascente and Ken Kotylo).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
   "priorities": [
@@ -16984,13 +17635,25 @@
     "title": "Policy Priorities — Bean for 34",
     "publisher": "Nathan Bean for 34th Ward Alderperson",
     "url": "https://www.votethebean.com/policy-priorities"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026: objections to nomination papers, February 23, 2027 municipal and aldermanic elections",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
    }
   ],
   "website": "https://www.instagram.com/votethebean/",
   "social": {
    "instagram": "https://www.instagram.com/votethebean/"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-35|Anthony Joel Quezada": {
   "facts": [
@@ -17033,6 +17696,10 @@
    {
     "text": "Block Club Chicago reported that, according to the Chicago Board of Elections, none of the three 35th Ward candidates received petition challenges.",
     "source": "https://blockclubchicago.org/2026/11/06/2-logan-square-residents-to-challenge-35th-ward-ald-anthony-quezada-in-his-1st-election/"
+   },
+   {
+    "text": "The Chicago Federation of Labor's endorsement list for the Feb. 23, 2027 election names him for the 35th Ward.",
+    "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "priorities": [
@@ -17094,6 +17761,12 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-06",
     "url": "https://blockclubchicago.org/2026/11/06/2-logan-square-residents-to-challenge-35th-ward-ald-anthony-quezada-in-his-1st-election/"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "website": "https://www.anthonyquezada.org/",
@@ -17103,7 +17776,7 @@
    "x": "https://x.com/AnthonyJQuezada",
    "bluesky": "https://bsky.app/profile/anthonyjquezada.bsky.social"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-35|Daniel Tobon": {
   "facts": [
@@ -17500,6 +18173,12 @@
     "publisher": "Block Club Chicago",
     "date": "2026-12-02",
     "url": "https://blockclubchicago.org/2026/12/02/mayors-package-tax-a-non-starter-group-of-alders-say/"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "website": "https://gilbertforchicago.com/",
@@ -17507,7 +18186,7 @@
    "facebook": "https://www.facebook.com/aldermangilbertvillegas/",
    "instagram": "https://www.instagram.com/AldermanGilbertVillegas/"
   },
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-36|Luis M. Gomez Jr": {
   "facts": [
@@ -17532,8 +18211,8 @@
     "source": "https://blockclubchicago.org/2026/11/06/gilbert-villegas-faces-challenger-in-36th-ward-race-for-now/"
    },
    {
-    "text": "The Board of Election Commissioners' Dec. 10, 2026 candidate list still shows him as \"Challenged\" in the 36th Ward race.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' Dec. 17, 2026 candidate list still shows him as \"Challenged\" in the 36th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -17573,13 +18252,13 @@
     "url": "https://blockclubchicago.org/2026/11/06/gilbert-villegas-faces-challenger-in-36th-ward-race-for-now/"
    },
    {
-    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/10/2026)",
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
     "publisher": "Chicago Board of Election Commissioners",
-    "date": "2026-12-10",
-    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-37|Carmelita P. Earls": {
   "facts": [
@@ -17618,6 +18297,10 @@
    {
     "text": "Her objection to Michael Patrick Murphy's papers (27-EB-ALD-010) ended when Murphy withdrew, per the Board's Nov. 24, 2026 summary of decisions; the objections to her own papers (27-EB-ALD-042 and 27-EB-ALD-068) had no decision listed, and the Nov. 25 candidate list shows her as \"Challenged.\"",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "The Board of Election Commissioners' Dec. 17, 2026 candidate list still shows her as \"Challenged\" in the 37th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -17654,9 +18337,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-24",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-37|Emma M. Mitts": {
   "facts": [
@@ -17711,6 +18400,10 @@
    {
     "text": "Challenger Michael Patrick Murphy withdrew from the 37th Ward race, according to the Board's Nov. 24, 2026 summary of decisions and its Nov. 25 candidate list; Carmelita Earls, Kobey Lofton and Howard Ray remain listed as challenged.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+   },
+   {
+    "text": "The Board of Election Commissioners' Dec. 17, 2026 candidate list shows her as \"Candidate\" in the 37th Ward race. The same list shows Carmelita P. Earls, Kobey Lofton and Howard Ray as \"Challenged\" and Michael Patrick Murphy as \"Withdrawn\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -17770,9 +18463,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-25",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-37|Howard Ray": {
   "facts": [
@@ -17811,6 +18516,10 @@
    {
     "text": "The Board's Nov. 24, 2026 summary of decisions lists Carmelita Earls' objection to his papers (27-EB-ALD-009) as \"Pending decision\" with the note \"Objections overruled in related case\"; the related objection by Dwight M. Davis Sr. and Gerline Fisher (27-EB-ALD-041) had no decision listed, and the Nov. 25 candidate list shows him as \"Challenged.\"",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "The Board of Election Commissioners' Dec. 17, 2026 candidate list still shows him as \"Challenged\" in the 37th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -17860,10 +18569,16 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-24",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://howardrayforalderman.com/",
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-37|Kobey Lofton": {
   "facts": [
@@ -17900,8 +18615,8 @@
     "source": "https://www.austinweeklynews.com/2026/11/16/ald-emma-mitts-faces-challengers-37th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' Dec. 10, 2026 candidate list shows him as \"Challenged\" in the 37th Ward race.",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' Dec. 17, 2026 candidate list still shows him as \"Challenged\" in the 37th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -17937,17 +18652,17 @@
     "url": "https://votekobeylofton.com/"
    },
    {
-    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/10/2026)",
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
     "publisher": "Chicago Board of Election Commissioners",
-    "date": "2026-12-10",
-    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://votekobeylofton.com/",
   "social": {
    "facebook": "https://www.facebook.com/people/Kobey-Lofton-Alderman-Candidate/61591564661495/"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-37|Michael Patrick Murphy": {
   "facts": [
@@ -18239,9 +18954,15 @@
     "publisher": "FOX 32 Chicago",
     "date": "2026-11-10",
     "url": "https://www.fox32chicago.com/news/chicago-budget-2027-aldermen-oppose"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-39|Samantha \"Sam\" Nugent": {
   "facts": [
@@ -18392,13 +19113,19 @@
     "publisher": "FOX 32 Chicago",
     "date": "2026-11-10",
     "url": "https://www.fox32chicago.com/news/chicago-budget-2027-aldermen-oppose"
+   },
+   {
+    "title": "2027 Consolidated Primary Election Endorsements, February 23, 2027",
+    "publisher": "Chicago Federation of Labor",
+    "date": "2026-12-02",
+    "url": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf"
    }
   ],
   "website": "https://www.samanthanugent39.com",
   "social": {
    "facebook": "https://www.facebook.com/samfor39"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-3|Pat Dowell": {
   "facts": [
@@ -18441,6 +19168,14 @@
    {
     "text": "She is a founding member of the Bronzeville Community Action Council, formed in 2010 to advocate for Bronzeville schools.",
     "source": "https://blockclubchicago.org/2026/11/19/ald-pat-dowell-facing-2-challengers-in-3rd-ward-race/"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows her status as \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "As Finance Committee chair, on Nov. 30, 2026 she called off a committee vote on four police settlements totaling $20.7 million after aldermen pressed administration officials she had invited to explain how the city would pay for them; the week before, she had officially requested proposals from businesses to lead her investigation into the mayor's handling of city finances.",
+    "source": "https://www.dailyherald.com/2026/11/30/police-settlements-chicago-aldermen/"
    }
   ],
   "priorities": [
@@ -18471,6 +19206,10 @@
    {
     "text": "As Finance chair, called for the outside review of the city's finances that the City Council approved 45-5 on Nov. 18, 2026, which lets her hire outside firms to review statements about the city's financial condition.",
     "source": "https://blockclubchicago.org/2026/11/18/council-approves-probe-of-city-finances-after-johnsons-top-financial-officer-quits-in-protest/"
+   },
+   {
+    "text": "Her 2027 campaign site says she remains committed to bringing the 3rd Ward a new high school and a grocery store, and points to projects in the ward including the Fire stadium at The 78, XS Tennis hotel and apartments, Scitopia and a regional senior center.",
+    "source": "https://www.citizensforpatdowell.com/"
    }
   ],
   "quotes": [
@@ -18496,6 +19235,14 @@
     "text": "The City Council must know the unvarnished truth about our city’s finances and operations.",
     "source": "https://blockclubchicago.org/2026/11/18/council-approves-probe-of-city-finances-after-johnsons-top-financial-officer-quits-in-protest/",
     "date": "2026-11-18"
+   },
+   {
+    "text": "My commitment to bringing the 3rd Ward a new high school and grocery store has never wavered, despite the challenges of COVID, rising costs, and pressure from the federal government.",
+    "source": "https://www.citizensforpatdowell.com/"
+   },
+   {
+    "text": "I think the committee needs more information",
+    "source": "https://www.dailyherald.com/2026/11/30/police-settlements-chicago-aldermen/"
    }
   ],
   "sources": [
@@ -18563,6 +19310,18 @@
     "title": "Pat Dowell",
     "publisher": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Pat_Dowell"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Facing $20 million more in police settlements, Chicago aldermen ask: How do we pay?",
+    "publisher": "Chicago Tribune (via Daily Herald)",
+    "date": "2026-11-30",
+    "url": "https://www.dailyherald.com/2026/11/30/police-settlements-chicago-aldermen/"
    }
   ],
   "website": "https://www.citizensforpatdowell.com/",
@@ -18571,7 +19330,7 @@
    "instagram": "https://www.instagram.com/citizensforpatdowell",
    "x": "https://twitter.com/ILforDowell"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-3|Qushona Harris": {
   "facts": [
@@ -18600,8 +19359,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 10, 2026, still shows her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, still shows her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -18674,10 +19433,16 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://www.qushonaharris.com/",
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-3|Raheem Uqdah": {
   "facts": [
@@ -18712,6 +19477,14 @@
    {
     "text": "Chicago Politics counted 1,580 signatures on his nominating petition (473 valid signatures are required).",
     "source": "https://www.chicagopolitics.org/candidate/raheem-uqdah"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows his status as \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "His campaign biography says he was born in Dayton, Ohio, and first came to Chicago in 2011 to pursue an undergraduate degree at Columbia College.",
+    "source": "https://raheemfor3.com/meet-raheem/"
    }
   ],
   "priorities": [
@@ -18782,9 +19555,20 @@
     "title": "Raheem Uqdah: 3rd Ward alderperson candidate, Chicago 2027",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/raheem-uqdah"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Meet Raheem",
+    "publisher": "Raheem Uqdah for Ward 3",
+    "url": "https://raheemfor3.com/meet-raheem/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://raheemfor3.com/",
   "social": {
    "facebook": "https://www.facebook.com/people/Raheem-for-3/61594953382152/",
@@ -18909,6 +19693,12 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-25",
     "url": "https://blockclubchicago.org/2026/11/25/progressive-chicago-alderman-pranks-conservative-colleague-with-a-giant-abdul-el-sayed-cut-out/"
+   },
+   {
+    "title": "2027 Endorsements",
+    "publisher": "The People's Lobby",
+    "date": "2026-12-17",
+    "url": "https://thepeopleslobbyusa.org/2027-endorsements/"
    }
   ],
   "social": {
@@ -18917,7 +19707,7 @@
    "x": "https://twitter.com/40thforward",
    "tiktok": "https://www.tiktok.com/@40thward"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-41|Anthony V. Napolitano": {
   "facts": [
@@ -19762,6 +20552,10 @@
    {
     "text": "Reopen Chicago's mental health clinics, make Amazon and big landlords pay their fair share in taxes, and re-legalize construction of multi-unit homes.",
     "source": "https://www.kalenfor44.com/"
+   },
+   {
+    "text": "Bring programs like Dine Out on Broadway to more streets, more often.",
+    "source": "https://www.kalenfor44.com/"
    }
   ],
   "quotes": [
@@ -19791,7 +20585,7 @@
     "url": "https://www.kalenfor44.com/endorsements"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.kalenfor44.com/",
   "social": {
    "facebook": "https://www.facebook.com/profile.php?id=61592076862420",
@@ -20226,6 +21020,12 @@
     "title": "S Gronkiewicz-Doran: 45th Ward alderperson candidate, Chicago 2027",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/s-gronkiewicz-doran"
+   },
+   {
+    "title": "2027 Endorsements",
+    "publisher": "The People's Lobby",
+    "date": "2026-12-17",
+    "url": "https://thepeopleslobbyusa.org/2027-endorsements/"
    }
   ],
   "website": "https://www.sgdfor45.com",
@@ -20235,7 +21035,7 @@
    "bluesky": "https://bsky.app/profile/sgdfor45.bsky.social",
    "tiktok": "https://www.tiktok.com/@sgdfor45"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-46|Abdallah J. Alkodah": {
   "facts": [
@@ -20274,6 +21074,10 @@
    {
     "text": "The Chicago Board of Election Commissioners' candidate list as of Dec. 10, 2026 shows his status as \"Candidate\" (not \"Challenged\"); he is listed first in the 46th Ward race on that ballot-order list.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, lists him first in the 46th Ward race with the status \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -20340,10 +21144,16 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://abdallahforchicago.com/",
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-46|Angela Clay": {
   "facts": [
@@ -20384,8 +21194,8 @@
     "source": "https://blockclubchicago.org/2026/11/09/3-uptown-residents-challenging-ald-angela-clay-in-46th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list as of Dec. 10, 2026 still shows her status as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Chicago Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows her status in the 46th Ward race as \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -20481,13 +21291,19 @@
     "publisher": "JCUA Votes",
     "date": "2023-01-09",
     "url": "https://jcuavotes.org/endorsements/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "website": "https://clayfor46.com/",
   "social": {
    "instagram": "https://www.instagram.com/clayfor46"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-46|Nicole A. Edelman": {
   "facts": [
@@ -20516,8 +21332,8 @@
     "source": "https://blockclubchicago.org/2026/11/09/3-uptown-residents-challenging-ald-angela-clay-in-46th-ward-race/"
    },
    {
-    "text": "The Board's candidate list as of Dec. 10, 2026 still shows Ald. Clay's status as \"Challenged\" and lists Edelman as \"Candidate\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board's candidate list, status as of Dec. 17, 2026, lists both Edelman and Ald. Angela Clay as \"Candidate\" in the 46th Ward race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [],
@@ -20551,9 +21367,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-46|Onita Patricias Ann Mack": {
   "facts": [
@@ -21331,6 +22153,10 @@
    {
     "text": "His campaign blog said he was invited to speak at \"A Sit Down with Bill Morton\" at Culture Connects in Evanston on Nov. 25, 2026: three discussions, including one on governing our neighborhoods and city, each with audience questions.",
     "source": "https://billmorton49thwardalderman.blogspot.com/"
+   },
+   {
+    "text": "On Dec. 9, 2026 he introduced a new section on his campaign site for reviewing Chicago City Council meetings and committee proceedings, saying he will examine agendas, legislation, recordings, voting records and budget decisions, with particular attention to effects on the 49th Ward.",
+    "source": "https://www.billmorton49.com/post/taking-a-closer-look-at-chicago-city-council-meetings-decisions-accountability"
    }
   ],
   "priorities": [
@@ -21361,6 +22187,10 @@
    {
     "text": "Supporting Chicago Public Schools and Local School Councils. He says an alderperson does not control state education funding but can listen to school communities and advocate for neighborhood institutions.",
     "source": "https://www.billmorton49.com/post/billmortonfor49thwardalderperson-supports-chicagopublicschools-funding"
+   },
+   {
+    "text": "Housing: more housing opportunities and greater affordability, including allowing accessory dwelling units (ADUs) and four-flats by right citywide, adaptive reuse of underused buildings, responsible development, and protecting longtime renters, homeowners and seniors from displacement.",
+    "source": "https://www.billmorton49.com/post/49th-ward-affordable-housing-community-stability"
    }
   ],
   "quotes": [
@@ -21440,6 +22270,18 @@
     "publisher": "Bill Morton for 49th Ward Alderman (campaign blog)",
     "date": "2026-11-18",
     "url": "https://billmorton49thwardalderman.blogspot.com/"
+   },
+   {
+    "title": "Affordable Housing & Community Stability in the 49th Ward",
+    "publisher": "Bill Morton for 49th Ward Alderperson (campaign site)",
+    "date": "2026-12-14",
+    "url": "https://www.billmorton49.com/post/49th-ward-affordable-housing-community-stability"
+   },
+   {
+    "title": "Taking a Closer Look at Chicago City Council: Meetings, Decisions & Accountability",
+    "publisher": "Bill Morton for 49th Ward Alderperson (campaign site)",
+    "date": "2026-12-09",
+    "url": "https://www.billmorton49.com/post/taking-a-closer-look-at-chicago-city-council-meetings-decisions-accountability"
    }
   ],
   "website": "https://www.billmorton49.com/",
@@ -21447,7 +22289,7 @@
    "facebook": "https://www.facebook.com/BillMortonChicago",
    "instagram": "https://www.instagram.com/billmortonchicago/"
   },
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-4|Lamont J. Robinson": {
   "facts": [
@@ -21801,12 +22643,12 @@
     "source": "https://blockclubchicago.org/2026/11/10/ald-desmon-yancy-faces-ryan-greenlaw-in-5th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 10, 2026, still shows him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
-   },
-   {
     "text": "The objection to his nominating papers (case 27-EB-ALD-080) was filed by Marcie Wright and James Cade.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows his status as \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -21916,9 +22758,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-04",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-5|Ryan Greenlaw": {
   "facts": [
@@ -21963,8 +22811,8 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    },
    {
-    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 10, 2026, still shows him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows his status as \"Candidate\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22045,9 +22893,15 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.greenlawfor5.com/",
   "social": {
    "instagram": "https://www.instagram.com/greenlawfor5/",
@@ -22087,6 +22941,18 @@
    {
     "text": "Her endorsements include state Sen. Willie Preston, County Commissioner Michael Scott and Brown Sugar Bakery owner Stephanie Hart.",
     "source": "https://blockclubchicago.org/2026/11/13/ald-william-hall-is-running-against-2-challengers-in-6th-ward-race-for-now/"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, shows her status as \"Candidate\"; a third filer, Curtiss S. Llong Bey, is listed as \"Removed\", leaving her and Ald. William Hall in the race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "In a Dec. 6, 2026 N'DIGO interview she said she was raised in the Roseland community and has lived in the 6th Ward for 13 years, and that her firm Forward Planning works with businesses, nonprofits and elected officials.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
+   },
+   {
+    "text": "Asked in the N'DIGO interview who her supporters are, she named Ironworkers Local 63, Operating Engineers Local 150 and Bricklayers & Allied Craftworkers (BAC) Council 1; the article does not describe these as endorsements.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
    }
   ],
   "priorities": [
@@ -22109,6 +22975,18 @@
    {
     "text": "Provide responsive constituent services and invest in the ward's business corridors.",
     "source": "https://blockclubchicago.org/2026/11/13/ald-william-hall-is-running-against-2-challengers-in-6th-ward-race-for-now/"
+   },
+   {
+    "text": "Establish ward office hours, monthly town hall meetings, weekly constituent nights and a system to track residents' requests.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
+   },
+   {
+    "text": "Hold owners of vacant commercial and residential buildings accountable, including through fines.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
+   },
+   {
+    "text": "Seek a full assessment of Chicago Public Schools, saying every child needs a strong, fully funded neighborhood public school.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
    }
   ],
   "quotes": [
@@ -22121,6 +22999,14 @@
     "text": "This campaign is about building stronger communities, investing in our business corridors, providing exceptional constituent services, being accessible and delivering meaningful results for every neighborhood of the 6th Ward.",
     "source": "https://blockclubchicago.org/2026/11/13/ald-william-hall-is-running-against-2-challengers-in-6th-ward-race-for-now/",
     "date": "2026-11-13"
+   },
+   {
+    "text": "I am running to provide the 6th Ward with the leadership it deserves, as a solution-based leader who is accessible and accountable.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
+   },
+   {
+    "text": "Every child needs a strong, fully funded neighborhood public school.",
+    "source": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
    }
   ],
   "sources": [
@@ -22144,9 +23030,21 @@
     "title": "Allyson Renee Scrutchens: 6th Ward alderperson candidate",
     "publisher": "Chicago Politics",
     "url": "https://www.chicagopolitics.org/candidate/allyson-renee-scrutchens"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Allyson Scrutchens, Candidate for Alderwoman, Chicago’s 6th Ward",
+    "publisher": "N'DIGO",
+    "date": "2026-12-06",
+    "url": "https://ndigo.com/2026/12/06/allyson-scrutchens-candidate-for-alderwoman-chicagos-6th-ward/"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://voteforallyson.com/",
   "social": {
    "facebook": "https://facebook.com/voteforallyson",
@@ -22258,8 +23156,12 @@
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
    },
    {
-    "text": "The Board's candidate list as of Nov. 25, 2026 shows his status as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+    "text": "The Board of Election Commissioners' candidate list, status as of Dec. 17, 2026, still shows him as \"Challenged\"; a third filer, Curtiss S. Llong Bey, is listed as \"Removed\", leaving him and Allyson Renee Scrutchens in the race.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "On Dec. 15, 2026 he joined Mayor Brandon Johnson and others at the groundbreaking for Ujima Hive, a new community hub in Englewood.",
+    "source": "https://www.cnwmedia.com/article/the-new-community-hub-will-bring-a-free-food-market-cafe-health-services-and-job-training-to-englewood"
    }
   ],
   "priorities": [
@@ -22372,9 +23274,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-11-25",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20List_20261125-2.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Grow Greater Englewood Breaks Ground on Ujima Hive",
+    "publisher": "Chicago News Weekly",
+    "date": "2026-12-16",
+    "url": "https://www.cnwmedia.com/article/the-new-community-hub-will-bring-a-free-food-market-cafe-health-services-and-job-training-to-englewood"
    }
   ],
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Cher Phillips": {
   "facts": [
@@ -22401,6 +23315,14 @@
    {
     "text": "Phillips lives in South Shore.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "text": "The Electoral Board granted Kimberly Alexis Jones's Nov. 10, 2026 motion to withdraw her objections to Phillips's papers (case 27-EB-ALD-063) and dismissed that case. The related objections by Sidney H. Brooks III (27-EB-ALD-074) and by Jera Slaughter and Trevor Thompson (27-EB-ALD-060) remained pending.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/27-EB-ALD-063%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 still shows Phillips as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22439,9 +23361,21 @@
     "title": "Priorities | Cher Phillips for 7th Ward",
     "publisher": "Cher Phillips campaign",
     "url": "https://electcher7thward.com/priorities"
+   },
+   {
+    "title": "Findings and Decision, 27-EB-ALD-063 (Jones v. Phillips)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/27-EB-ALD-063%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Gregory I. Mitchell": {
   "facts": [
@@ -22488,6 +23422,18 @@
    {
     "text": "Block Club Chicago reported that he does not appear to have a campaign website. Two objectors, Sidney Brooks III and Kimberly Alexis Jones, challenged his nominating petitions.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "text": "On Dec. 17, 2026 the Chicago Electoral Board dismissed Sidney H. Brooks III's objections (case 27-EB-ALD-079), as the hearing officer recommended after the objector did not appear at the later hearing. The Board declared Mitchell's nominating papers valid and ordered his name printed on the Feb. 23, 2027 ballot.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/27-EB-ALD-079%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "text": "The Board's Nov. 24, 2026 summary of decisions lists the other objection to his papers, by Kimberly Alexis Jones (case 27-EB-ALD-065), as \"Objection Withdrawn\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 shows Mitchell as \"Candidate\". It shows Sheila Gunn-Ward as \"Withdrawn\", and Nathaniel A. Pendleton, Radyn Franc, Samuel C. Sparks and Cher Phillips as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22567,12 +23513,30 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-10",
     "url": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "title": "Findings and Decision, 27-EB-ALD-079 (Brooks v. Mitchell)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/27-EB-ALD-079%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "social": {
    "facebook": "https://www.facebook.com/AldGregMitchell"
   },
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Nathaniel A. Pendleton": {
   "facts": [
@@ -22599,6 +23563,14 @@
    {
     "text": "An objection to his nominating papers (case 27-EB-ALD-062) was filed with the Chicago Board of Election Commissioners, according to the Board’s Nov. 4, 2026 objection list.",
     "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/Candidate%20Objection%20List%20by%20Case%20Number%204Nov2026.pdf"
+   },
+   {
+    "text": "On Nov. 24, 2026 the Electoral Board granted objector Lamontey Williams Jr.'s motion to withdraw his objections (case 27-EB-ALD-076) and dismissed that case. The related objection by Jera Slaughter and Trevor Thompson (case 27-EB-ALD-062) remained pending.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/27-EB-ALD-076%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 still shows Pendleton as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22621,6 +23593,22 @@
    {
     "text": "Pursuing available city resources for the ward.",
     "source": "https://www.votenatependleton.com/campaign-platform"
+   },
+   {
+    "text": "Proposes a 7th Ward Community Real Estate Cooperative that would let residents buy shares in a community-owned organization. It would buy and rehab vacant properties and storefronts and could pay dividends, operating independently of the alderman's office.",
+    "source": "https://www.votenatependleton.com/economic-development-plan"
+   },
+   {
+    "text": "Proposes a 7th Ward Business and Economic Development Center to help entrepreneurs with licensing, permits, financing, locating commercial space and hiring local workers.",
+    "source": "https://www.votenatependleton.com/economic-development-plan"
+   },
+   {
+    "text": "Proposes a 7th Ward Quantum Economic Opportunity Initiative to connect residents and businesses with opportunities from the Illinois Quantum and Microelectronics Park at the former U.S. Steel South Works site.",
+    "source": "https://www.votenatependleton.com/economic-development-plan"
+   },
+   {
+    "text": "Proposes a jobs and workforce initiative with City Colleges, trade unions and employers, with training in construction trades, healthcare, IT and quantum-related careers. It would also explore paid youth internships.",
+    "source": "https://www.votenatependleton.com/economic-development-plan"
    }
   ],
   "quotes": [
@@ -22659,13 +23647,30 @@
     "title": "Nathaniel A. Pendleton: 7th Ward alderperson candidate, Chicago 2027",
     "publisher": "chicagopolitics.org",
     "url": "https://www.chicagopolitics.org/candidate/nathaniel-a-pendleton"
+   },
+   {
+    "title": "Findings and Decision, 27-EB-ALD-076 (Williams v. Pendleton)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/27-EB-ALD-076%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Economic Development Plan",
+    "publisher": "Vote Nate Pendleton (campaign)",
+    "url": "https://www.votenatependleton.com/economic-development-plan"
    }
   ],
   "website": "https://www.votenatependleton.com/",
   "social": {
    "facebook": "https://facebook.com/profile.php?id=61591990017881"
   },
-  "asOf": "2026-11-22"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Radyn Franc": {
   "facts": [
@@ -22688,6 +23693,14 @@
    {
     "text": "Franc lives in South Shore and repeatedly identifies as a Democrat in his campaign materials.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "text": "Objector Sidney H. Brooks III moved to withdraw his objections (case 27-EB-ALD-073) on Dec. 4, 2026. The Electoral Board granted the withdrawal and dismissed the case as moot. The related objection by Jera Slaughter and Trevor Thompson (case 27-EB-ALD-059) remained pending.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/27-EB-ALD-073%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 still shows Franc as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22722,9 +23735,21 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-10",
     "url": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "title": "Findings and Decision, 27-EB-ALD-073 (Brooks v. Franc)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/27-EB-ALD-073%20Findings%20and%20Decision.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-29"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Samuel C. Sparks": {
   "facts": [
@@ -22751,6 +23776,18 @@
    {
     "text": "Sparks owns The Brew café in South Shore and grew up in the neighborhood.",
     "source": "https://blockclubchicago.org/2026/11/10/ald-greg-mitchell-faces-5-challengers-in-7th-ward-race/"
+   },
+   {
+    "text": "Sparks is the owner and founder of The Brew Coffee and Podcast and was born and raised in South Shore. The Chicagoland Journal reports that he spent a decade as a personal stylist for Steve Harvey.",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
+   },
+   {
+    "text": "The Electoral Board's Nov. 24, 2026 summary lists Kimberly Alexis Jones's objection to his papers (case 27-EB-ALD-064) as \"Objection Withdrawn\". The same summary lists no decision yet on the related objections by Sidney H. Brooks III (27-EB-ALD-072) and by Jera Slaughter and Trevor Thompson (27-EB-ALD-075).",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "text": "The Board's candidate list as of Dec. 17, 2026 still shows Sparks as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -22769,12 +23806,32 @@
    {
     "text": "His campaign site also lists community inclusivity (a strong ward is built on shared responsibility, with residents and leaders working together) and leveraging resources (the community's resources, talent and institutions working toward the same goal).",
     "source": "https://sparksforchicago.org/"
+   },
+   {
+    "text": "Policies that would require new businesses moving into the ward to invest in local youth. He stresses youth mentorship.",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
+   },
+   {
+    "text": "Blocking large corporate developers who buy local properties, raise rents and neglect buildings.",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
+   },
+   {
+    "text": "Reintroducing Special Service Areas and grassroots precinct captains so all neighborhoods in the ward get equitable attention.",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
    }
   ],
   "quotes": [
    {
     "text": "The people who live here should have the chance to buy homes on their block",
     "source": "https://sparksforchicago.org/"
+   },
+   {
+    "text": "I think the incumbent now is more of a reactive than a proactive",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
+   },
+   {
+    "text": "Exposure changes your appetite about the way you look at life",
+    "source": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
    }
   ],
   "sources": [
@@ -22804,9 +23861,27 @@
     "title": "Samuel C. Sparks for 7th Ward Alderman | Chicago, IL",
     "publisher": "Sparks for Chicago (campaign)",
     "url": "https://sparksforchicago.org/"
+   },
+   {
+    "title": "Brewing Change: Why Entrepreneur Sam Sparks is Challenging a 12-Year Incumbent in Chicago’s 7th Ward",
+    "publisher": "The Chicagoland Journal",
+    "date": "2026-10-28",
+    "url": "https://thechicagolandjournal.com/brewing-change-why-entrepreneur-sam-sparks-is-challenging-a-12-year-incumbent-in-chicagos-7th-ward/"
+   },
+   {
+    "title": "Summary of Decisions as of November 24, 2026",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-11-24",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-11/20261124%20Summary%20of%20Decisions.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-7|Sheila Gunn-Ward": {
   "facts": [
@@ -23445,8 +24520,12 @@
     "source": "https://blockclubchicago.org/2026/11/13/anthony-beale-longtime-far-south-side-alderman-faces-2-challengers-in-9th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still shows him as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' candidate list as of Dec. 17, 2026 still shows him as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The Electoral Board's Dec. 1, 2026 hearing schedule lists Kenneth Williams's objection to his papers (case 27-EB-ALD-082) as continued to a Dec. 7, 2026 hearing.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
   "priorities": [
@@ -23538,9 +24617,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Hearing Schedule by Next Hearing Date (12-1-26)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-12-01",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.ward09.com/",
   "social": {
    "facebook": "https://www.facebook.com/AldBeale",
@@ -23574,8 +24665,12 @@
     "source": "https://blockclubchicago.org/2026/11/13/anthony-beale-longtime-far-south-side-alderman-faces-2-challengers-in-9th-ward-race/"
    },
    {
-    "text": "The Board of Election Commissioners' official candidate list, with status as of Dec. 10, 2026, still shows her as \"Challenged\".",
-    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+    "text": "The Board of Election Commissioners' official candidate list, with status as of Dec. 17, 2026, still shows her as \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "text": "The objection to her nominating papers is Electoral Board case 27-EB-ALD-043; the Board's Dec. 1, 2026 hearing schedule lists it as \"Continued\" to a Dec. 2 hearing.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
   "priorities": [
@@ -23636,9 +24731,21 @@
     "publisher": "Chicago Board of Election Commissioners",
     "date": "2026-12-10",
     "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261210-1.pdf"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
+   },
+   {
+    "title": "Hearing Schedule by Next Hearing Date (12-1-26)",
+    "publisher": "Chicago Board of Election Commissioners (Electoral Board)",
+    "date": "2026-12-01",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/HEARING%20SCHEDULE%20BY%20NEXT%20HEARING%20DATE%20(12-1-26).pdf"
    }
   ],
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "alderperson-ward-9|Kenny Williams": {
   "facts": [
@@ -23685,16 +24792,28 @@
    {
     "text": "He is a former board president of Thornton Township High School District 205. A Cook County judge removed him from the board in 2013 over a 1985 forgery conviction in Indiana, which was later expunged.",
     "source": "https://blockclubchicago.org/2026/11/13/anthony-beale-longtime-far-south-side-alderman-faces-2-challengers-in-9th-ward-race/"
+   },
+   {
+    "text": "The Board of Election Commissioners' candidate list as of Dec. 17, 2026 shows Williams as \"Candidate\". He is the only one of the three 9th Ward candidates not marked \"Challenged\".",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
    {
-    "text": "In his 2026 State Senate questionnaire he named taxes and healthcare as the most pressing issues.",
-    "source": "https://patch.com/illinois/oakforest/kenny-williams-state-senate-14th-district-democratic-primary-candidate"
+    "text": "Safer neighborhoods: stronger partnerships with violence-prevention groups, better street lighting, and timely follow-through on problem properties.",
+    "source": "https://www.people4kenny.com/issues"
    },
    {
-    "text": "In that questionnaire he said he supports tax cuts but that the state should stop over-promising and adding to its debt, and focus on a realistic method for the pension problem.",
-    "source": "https://patch.com/illinois/oakforest/kenny-williams-state-senate-14th-district-democratic-primary-candidate"
+    "text": "Youth opportunity: more access to after-school programs, job training and paid summer work for young people.",
+    "source": "https://www.people4kenny.com/issues"
+   },
+   {
+    "text": "Stronger blocks: attention to neglected vacant lots, easier-to-reach neighborhood services, and support for small local businesses.",
+    "source": "https://www.people4kenny.com/issues"
+   },
+   {
+    "text": "Resident-led priorities: he says policy should start by listening to residents of Roseland, Pullman, West Pullman and Riverdale.",
+    "source": "https://www.people4kenny.com/issues"
    }
   ],
   "quotes": [
@@ -23707,6 +24826,10 @@
     "text": "Yes, I support tax cuts, but I believe we should stop over promising and spiking the states debt and really focus on a realistic method for the pension problem.",
     "source": "https://patch.com/illinois/oakforest/kenny-williams-state-senate-14th-district-democratic-primary-candidate",
     "date": "2026-03-11"
+   },
+   {
+    "text": "Roseland is home. I believe community strength begins when neighbors are heard.",
+    "source": "https://www.people4kenny.com/"
    }
   ],
   "sources": [
@@ -23736,9 +24859,20 @@
     "publisher": "Block Club Chicago",
     "date": "2026-11-13",
     "url": "https://blockclubchicago.org/2026/11/13/anthony-beale-longtime-far-south-side-alderman-faces-2-challengers-in-9th-ward-race/"
+   },
+   {
+    "title": "Issues: A practical plan to move the 9th Ward forward",
+    "publisher": "People 4 Kenny (campaign)",
+    "url": "https://www.people4kenny.com/issues"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-20",
   "website": "https://www.people4kenny.com/",
   "social": {
    "facebook": "https://www.facebook.com/kenny.williams.3133",
@@ -23786,6 +24920,10 @@
    {
     "text": "As clerk she also serves as a trustee on the Chicago Fire Pension Board.",
     "source": "https://www.chicityclerk.com/about-office-city-clerk/about-clerk-valencia"
+   },
+   {
+    "text": "She is the only candidate listed for City Clerk on the Board of Election Commissioners' candidate list for the Feb. 23, 2027 election, as of Dec. 17, 2026.",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -23896,9 +25034,15 @@
     "publisher": "Lawndale News",
     "date": "2026-07-02",
     "url": "http://www.lawndalenews.com/2026/07/anna-valencia-launches-re-election-bid-for-chicago-city-clerk/"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.voteannavalencia.com/",
   "social": {
    "facebook": "https://www.facebook.com/VoteAnnaValencia",
@@ -24192,6 +25336,10 @@
    {
     "text": "The Chicago Federation of Labor, which includes 300 affiliated unions with 500,000 members in the city and suburbs, endorsed him. The Sun-Times reported it was the first time since 2003, when it endorsed Richard M. Daley, that the federation took sides in the mayor's race.",
     "source": "https://chicago.suntimes.com/elections/2026/12/01/chicago-federation-of-labor-endorsement-alexi-giannoulias-mayor"
+   },
+   {
+    "text": "ABC7 reported that the challenges to his nominating petitions were heard by the Chicago Board of Election Commissioners on Dec. 17, 2026. The board was expected to miss its deadline that day to certify the February ballot.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
   "priorities": [
@@ -24379,9 +25527,15 @@
     "publisher": "Alexi for Chicago (campaign)",
     "date": "2026-11-24",
     "url": "https://alexiforchi.com/alexi-giannoulias-unveils-plan-to-cut-red-tape-and-lower-costs-for-chicagos-small-businesses/"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://alexiforchi.com/",
   "social": {
    "facebook": "https://www.facebook.com/share/1Gj1dBtPDc/",
@@ -24440,6 +25594,10 @@
    {
     "text": "At a Dec. 7, 2026 status hearing, a check of the signatures on his nominating papers left him with enough valid signatures to qualify, pending a review by handwriting experts. The full Board of Elections is to consider the objector's request for more subpoenas to his petition circulators, and the challenge could continue for weeks.",
     "source": "https://abc7chicago.com/post/chicago-mayoral-election-2027-john-kelly-running-mayor-faces-residency-challenge-amid-objections-petitions/20129318/"
+   },
+   {
+    "text": "ABC7 reported on Dec. 17, 2026 that the challenge to his petitions was the main reason the Board of Election Commissioners would miss its ballot certification deadline. A hearing on that challenge was set for Monday, Dec. 21, and Johnson had said he was confident he would be on the ballot.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
   "priorities": [
@@ -24615,9 +25773,15 @@
     "publisher": "ABC7 Chicago",
     "date": "2026-12-07",
     "url": "https://abc7chicago.com/post/chicago-mayoral-election-2027-john-kelly-running-mayor-faces-residency-challenge-amid-objections-petitions/20129318/"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.brandonforchicago.com/",
   "social": {
    "facebook": "https://www.facebook.com/Brandon4Chicago",
@@ -24672,6 +25836,10 @@
    {
     "text": "The Chicago Board of Election Commissioners, sitting as the electoral board, set a hearing for noon Dec. 7, 2026 before hearing officer James Rosas on the objection to her nominating papers (case 27-EB-MUN-011; objectors listed: Patricia Rae Easley, Rickey R. Hendon and Earl C. Williams Sr.).",
     "source": "https://chicagocitywire.com/election-board-schedules-hearings-on-objections-to-four-chicago-mayoral-candidates-nominating-papers"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list, as of Dec. 17, 2026, still listed her status as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -24805,9 +25973,15 @@
     "publisher": "Chicago City Wire",
     "date": "2026-12-07",
     "url": "https://chicagocitywire.com/election-board-schedules-hearings-on-objections-to-four-chicago-mayoral-candidates-nominating-papers"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.dannicformayor.com/",
   "social": {
    "facebook": "https://www.facebook.com/danni.carter/",
@@ -25235,6 +26409,10 @@
    {
     "text": "In a Nov. 18, 2026 campaign statement, he said he fully supports the 45-5 City Council vote to bring financial transparency and accountability to the city's budget process.",
     "source": "https://www.joeforchicago.com/news/holberg-city-council-financial-transparency-vote"
+   },
+   {
+    "text": "At a City Club of Chicago event on Dec. 15, 2026, he said he would appoint transit experts to his cabinet rather than friends, and that he was open to inviting his current election opponents if their expertise could help the city.",
+    "source": "https://chi.streetsblog.org/2026/12/16/more-transportation-ideas-from-mayoral-hopeful-joe-holberg-at-his-city-club-event"
    }
   ],
   "priorities": [
@@ -25265,6 +26443,10 @@
    {
     "text": "Make street design the city's first tool for street safety: a citywide standard so every repaving project becomes a redesign with narrower lanes, shorter crossings and protected space for bikes, starting around every school and park, with speed limits lowered after streets are rebuilt.",
     "source": "https://chi.streetsblog.org/2026/12/10/another-op-ed-from-mayoral-candidate-joe-holberg-lets-build-streets-where-every-chicago-kid-can-bike-to-school"
+   },
+   {
+    "text": "Expand the Chicago Pedway, reimagine the Daniel Burnham-designed boulevard system and pilot dedicated lanes for autonomous vehicles (from his book, The Holberg Plan).",
+    "source": "https://chi.streetsblog.org/2026/12/16/more-transportation-ideas-from-mayoral-hopeful-joe-holberg-at-his-city-club-event"
    }
   ],
   "quotes": [
@@ -25290,6 +26472,10 @@
    {
     "text": "As mayor, I’d make design our first tool for street safety.",
     "source": "https://chi.streetsblog.org/2026/12/10/another-op-ed-from-mayoral-candidate-joe-holberg-lets-build-streets-where-every-chicago-kid-can-bike-to-school"
+   },
+   {
+    "text": "I view the aldermen as collaborators, and I know it can be a difficult, contentious relationship,",
+    "source": "https://chi.streetsblog.org/2026/12/16/more-transportation-ideas-from-mayoral-hopeful-joe-holberg-at-his-city-club-event"
    }
   ],
   "sources": [
@@ -25379,6 +26565,12 @@
     "publisher": "Streetsblog Chicago",
     "date": "2026-12-10",
     "url": "https://chi.streetsblog.org/2026/12/10/another-op-ed-from-mayoral-candidate-joe-holberg-lets-build-streets-where-every-chicago-kid-can-bike-to-school"
+   },
+   {
+    "title": "More transportation ideas from mayoral hopeful Joe Holberg at his City Club event",
+    "publisher": "Streetsblog Chicago",
+    "date": "2026-12-16",
+    "url": "https://chi.streetsblog.org/2026/12/16/more-transportation-ideas-from-mayoral-hopeful-joe-holberg-at-his-city-club-event"
    }
   ],
   "website": "https://www.joeforchicago.com/",
@@ -25390,7 +26582,7 @@
    "youtube": "https://www.youtube.com/@joeforchicago",
    "tiktok": "https://www.tiktok.com/@joeforchicago"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "mayor|John Kelly": {
   "facts": [
@@ -25441,6 +26633,10 @@
    {
     "text": "ABC7 reported that the ruling on Kelly's candidacy was not expected before the following week and could ultimately be decided in court.",
     "source": "https://abc7chicago.com/post/chicago-mayoral-election-2027-john-kelly-running-mayor-faces-residency-challenge-amid-objections-petitions/20129318/"
+   },
+   {
+    "text": "Susana Mendoza's campaign said on Dec. 18, 2026 that Kelly had withdrawn his challenge to her nominating petitions.",
+    "source": "https://susanamendoza.com/susana-mendoza-defeats-john-kelly-petition-challenge/"
    }
   ],
   "priorities": [
@@ -25624,9 +26820,15 @@
     "publisher": "John Kelly for Mayor (campaign)",
     "date": "2026-11-23",
     "url": "https://johnkellyforchi.com/kelly-to-chicago-lawmakers-vote-down-any-stadium-bill-that-lets-the-bears-leave/"
+   },
+   {
+    "title": "Susana Mendoza Defeats John Kelly Petition Challenge",
+    "publisher": "Susana for Chicago",
+    "date": "2026-12-18",
+    "url": "https://susanamendoza.com/susana-mendoza-defeats-john-kelly-petition-challenge/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://johnkellyforchi.com/",
   "social": {
    "facebook": "https://www.facebook.com/JKellyforMayor",
@@ -25817,6 +27019,10 @@
    {
     "text": "A records examination in Jade C. Greenwood's objection to her petitions (case 27-EB-MUN-005) was scheduled for Nov. 29, 2026, Chicago City Wire reported.",
     "source": "https://chicagocitywire.com/board-sets-sunday-johnson-petition-exam-and-dec-7-hearing-as-consultant-puts-invalidation-rate-at-70-9"
+   },
+   {
+    "text": "The Chicago Electoral Board's Dec. 17, 2026 agenda listed, for its consideration, the hearing officer's report and proposed final decision in Jade C. Greenwood's objection to her nominating papers (case 27-EB-MUN-005).",
+    "source": "https://news.wttw.com/sites/default/files/article/file-attachments/20261217%20EB%20Meeting%20AGENDA.pdf"
    }
   ],
   "priorities": [
@@ -25941,9 +27147,15 @@
     "publisher": "Chicago City Wire",
     "date": "2026-11-29",
     "url": "https://chicagocitywire.com/board-sets-sunday-johnson-petition-exam-and-dec-7-hearing-as-consultant-puts-invalidation-rate-at-70-9"
+   },
+   {
+    "title": "Electoral Board meeting agenda, Thursday, December 17, 2026",
+    "publisher": "Board of Election Commissioners for the City of Chicago (posted by WTTW News)",
+    "date": "2026-12-17",
+    "url": "https://news.wttw.com/sites/default/files/article/file-attachments/20261217%20EB%20Meeting%20AGENDA.pdf"
    }
   ],
-  "asOf": "2026-11-29",
+  "asOf": "2026-12-20",
   "website": "https://www.lisaneeforchicago.com/",
   "social": {
    "facebook": "https://facebook.com/profile.php?id=61591606657329",
@@ -26002,6 +27214,14 @@
    {
     "text": "NBC Chicago reported on Dec. 7, 2026 that she, Alexi Giannoulias and Mike Quigley were facing challenges to their candidacies for running for mayor while also seeking another office.",
     "source": "https://www.nbcchicago.com/news/local/will-mayor-brandon-johnson-stay-on-the-2027-election-ballot-signature-challenge-heads-to-hearing/4025677/"
+   },
+   {
+    "text": "On Dec. 14, 2026 her treasurer's office released a study that found TIF districts drive Cook County property taxes well above tax-increase limits. Its recommendations include adjusting TIF baseline property values for inflation each year and closing districts once their goals are met.",
+    "source": "https://www.cookcountytreasurer.com/newsarticle.aspx?articleid=2341"
+   },
+   {
+    "text": "ABC7 reported that the challenges to her nominating petitions were heard by the Chicago Board of Election Commissioners on Dec. 17, 2026.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
   "priorities": [
@@ -26038,6 +27258,10 @@
     "text": "I’m not afraid of anybody or anything or how much money I raise. I’m not afraid, get it? So I’m in. When I get in, I’m in",
     "source": "https://chicago.suntimes.com/elections/2025/11/18/cook-county-treasurer-maria-pappas-mayoral-campaign-chicago-brandon-johnson",
     "date": "2025-11-18"
+   },
+   {
+    "text": "TIF is wildly overused in Cook County, leading to hundreds of millions of dollars more in property taxes every year",
+    "source": "https://www.cookcountytreasurer.com/newsarticle.aspx?articleid=2341"
    }
   ],
   "sources": [
@@ -26122,9 +27346,21 @@
     "publisher": "NBC Chicago",
     "date": "2026-12-07",
     "url": "https://www.nbcchicago.com/news/local/will-mayor-brandon-johnson-stay-on-the-2027-election-ballot-signature-challenge-heads-to-hearing/4025677/"
+   },
+   {
+    "title": "Pappas Study Shows Glut of TIF Districts Make Taxes Soar",
+    "publisher": "Cook County Treasurer's Office",
+    "date": "2026-12-14",
+    "url": "https://www.cookcountytreasurer.com/newsarticle.aspx?articleid=2341"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.mariapappas.net/"
  },
  "mayor|Matt Brewer": {
@@ -26164,6 +27400,10 @@
    {
     "text": "He campaigned on Hyde Park's 53rd Street corridor in November 2026. He is running on his 13 years as a Chicago Housing Authority board member, and he remains a CHA commissioner after Mayor Johnson removed him as chair in April 2026.",
     "source": "https://www.hpherald.com/news/matt-brewer-courts-hyde-park-voters-as-mayoral-field-takes-shape/article_22262b07-5845-4fd1-bee7-2b35e53a80e7.html"
+   },
+   {
+    "text": "ABC7 reported on Dec. 17, 2026 that he had been certified for the mayoral ballot.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
   "priorities": [
@@ -26338,9 +27578,15 @@
     "publisher": "Hyde Park Herald",
     "date": "2026-11-20",
     "url": "https://www.hpherald.com/news/matt-brewer-courts-hyde-park-voters-as-mayoral-field-takes-shape/article_22262b07-5845-4fd1-bee7-2b35e53a80e7.html"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.mattbrewer.com/"
  },
  "mayor|Mike Quigley": {
@@ -26392,6 +27638,14 @@
    {
     "text": "In his City Club talk he argued that his appropriations experience and relationships in Washington would make him an effective mayor. Afterward, asked about the un-frozen Red Line Extension funding, he said continued oversight is needed so the project isn't stopped again.",
     "source": "https://chi.streetsblog.org/2026/12/08/quickly-questioning-quigley-the-u-s-rep-and-mayoral-hopeful-discussed-the-un-freezing-of-red-line-extension-funding"
+   },
+   {
+    "text": "ABC7 reported that the challenges to his nominating petitions were heard by the Chicago Board of Election Commissioners on Dec. 17, 2026.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
+   },
+   {
+    "text": "Loop North News reported on Dec. 15, 2026 that William Quinlan had appealed to the Illinois Appellate Court after a judge dismissed his lawsuit as premature. The suit argues that the Illinois Election Code bars Quigley, Giannoulias and Pappas from seeking incompatible offices at the same time.",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
    }
   ],
   "priorities": [
@@ -26541,6 +27795,18 @@
     "publisher": "Streetsblog Chicago",
     "date": "2026-12-08",
     "url": "https://chi.streetsblog.org/2026/12/08/quickly-questioning-quigley-the-u-s-rep-and-mayoral-hopeful-discussed-the-un-freezing-of-red-line-extension-funding"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
+   },
+   {
+    "title": "Quinlan's lawsuit and white paper zero in on City Hall rules and ballot eligibility",
+    "publisher": "Loop North News",
+    "date": "2026-12-15",
+    "url": "https://www.loopnorth.com/news/quinlan1215.htm"
    }
   ],
   "website": "https://www.quigleyforchicago.com/",
@@ -26553,7 +27819,7 @@
    "tiktok": "https://www.tiktok.com/@quigleyforchicago",
    "substack": "https://substack.com/@quigleyforchicago"
   },
-  "asOf": "2026-12-13"
+  "asOf": "2026-12-20"
  },
  "mayor|Susana A. Mendoza": {
   "facts": [
@@ -26604,6 +27870,10 @@
    {
     "text": "In a NewsNation interview her campaign site reposted on Nov. 28, 2026, she called the city's finances a \"five-alarm fire,\" said she would meet with the three credit rating agencies in New York, and said losing three chief financial officers in less than a year is unprecedented.",
     "source": "https://susanamendoza.com/chicago-mayoral-candiate-susana-mendoza/"
+   },
+   {
+    "text": "Her campaign said on Dec. 18, 2026 that John Kelly had withdrawn his challenge to her nominating petitions.",
+    "source": "https://susanamendoza.com/susana-mendoza-defeats-john-kelly-petition-challenge/"
    }
   ],
   "priorities": [
@@ -26667,6 +27937,10 @@
    {
     "text": "You're looking at the only financial expert in this field, and it's an absolute differentiator at a key time",
     "source": "https://susanamendoza.com/chicago-mayoral-candiate-susana-mendoza/"
+   },
+   {
+    "text": "John Kelly today withdrew his challenge to my nominating petitions.",
+    "source": "https://susanamendoza.com/susana-mendoza-defeats-john-kelly-petition-challenge/"
    }
   ],
   "sources": [
@@ -26777,6 +28051,12 @@
     "publisher": "Susana Mendoza campaign (reposting NewsNation)",
     "date": "2026-11-28",
     "url": "https://susanamendoza.com/chicago-mayoral-candiate-susana-mendoza/"
+   },
+   {
+    "title": "Susana Mendoza Defeats John Kelly Petition Challenge",
+    "publisher": "Susana for Chicago",
+    "date": "2026-12-18",
+    "url": "https://susanamendoza.com/susana-mendoza-defeats-john-kelly-petition-challenge/"
    }
   ],
   "website": "https://susanamendoza.com/",
@@ -26789,7 +28069,7 @@
    "youtube": "https://www.youtube.com/user/susanamendoza10",
    "tiktok": "https://www.tiktok.com/@susanamendoza10videos"
   },
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-20"
  },
  "mayor|William J. Quinlan": {
   "facts": [
@@ -26832,6 +28112,26 @@
    {
     "text": "His own mayoral nominating petitions were also challenged.",
     "source": "https://www.nbcchicago.com/elections/chicago-mayoral-candidates-including-johnson-and-giannoulias-face-petition-challenges/4013800/"
+   },
+   {
+    "text": "After a judge dismissed his lawsuit as premature, he appealed to the Illinois Appellate Court. The suit argues that Alexi Giannoulias, Mike Quigley and Maria Pappas could not seek incompatible offices at the same time.",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
+   },
+   {
+    "text": "He released a white paper titled \"A New Standard for Chicago Government.\"",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
+   },
+   {
+    "text": "The Sun-Times reported on Dec. 17, 2026 that former Blagojevich administration officials, including former deputy governors Robert Greenlee, Bradley Tusk and Sheila Nix, are helping his campaign. Tusk gave $25,000, his second-largest contribution so far.",
+    "source": "https://chicago.suntimes.com/the-watchdogs/2026/12/17/mayoral-candidate-william-quinlan-campaign-help-former-colleagues-rod-blagojevich-administration-illinois-governor"
+   },
+   {
+    "text": "He says he was not Blagojevich's personal or criminal lawyer but was employed to represent taxpayers. He did not testify and was not charged in the Blagojevich case.",
+    "source": "https://chicago.suntimes.com/the-watchdogs/2026/12/17/mayoral-candidate-william-quinlan-campaign-help-former-colleagues-rod-blagojevich-administration-illinois-governor"
+   },
+   {
+    "text": "In a Dec. 16, 2026 interview with Fox 32's Brandon Pope, he discussed Chicago's budget challenges, CPS and the CTU, and keeping the Bears in the city.",
+    "source": "https://www.fox32chicago.com/video/fmc-pcla4yn5k0ncogoz"
    }
   ],
   "priorities": [
@@ -26858,6 +28158,18 @@
    {
     "text": "Attract jobs and people by making Chicago the best place in the country to do business.",
     "source": "https://www.quinlanforchicago.com/issues"
+   },
+   {
+    "text": "Replace informal aldermanic prerogative with citywide standards and clear deadlines for permits and zoning decisions, while keeping formal public and aldermanic input.",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
+   },
+   {
+    "text": "Limit mayors to two four-year terms and alderpersons to three, and ban alderpersons from outside legal, consulting, lobbying or paid board work.",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
+   },
+   {
+    "text": "Strengthen the City Council Office of Financial Analysis so it can issue independent cost forecasts before major tax or spending votes, tighten contribution limits on city contractors, developers, unions and settlement lawyers, and lock these guardrails into a voter-approved city charter.",
+    "source": "https://www.loopnorth.com/news/quinlan1215.htm"
    }
   ],
   "quotes": [
@@ -26972,9 +28284,27 @@
     "publisher": "NBC Chicago",
     "date": "2026-11-08",
     "url": "https://www.nbcchicago.com/elections/chicago-mayoral-candidates-including-johnson-and-giannoulias-face-petition-challenges/4013800/"
+   },
+   {
+    "title": "Quinlan's lawsuit and white paper zero in on City Hall rules and ballot eligibility",
+    "publisher": "Loop North News",
+    "date": "2026-12-15",
+    "url": "https://www.loopnorth.com/news/quinlan1215.htm"
+   },
+   {
+    "title": "Mayoral candidate William Quinlan is getting campaign help from former colleagues in Blago administration",
+    "publisher": "Chicago Sun-Times",
+    "date": "2026-12-17",
+    "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/17/mayoral-candidate-william-quinlan-campaign-help-former-colleagues-rod-blagojevich-administration-illinois-governor"
+   },
+   {
+    "title": "Chicago mayoral candidate Bill Quinlan talks budget, CPS, Bears with Brandon Pope",
+    "publisher": "FOX 32 Chicago",
+    "date": "2026-12-16",
+    "url": "https://www.fox32chicago.com/video/fmc-pcla4yn5k0ncogoz"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://www.quinlanforchicago.com/",
   "social": {
    "facebook": "https://facebook.com/quinlanforchicago",
@@ -27031,6 +28361,10 @@
    {
     "text": "At a Dec. 7, 2026 status hearing on Johnson's petitions, objector Rickey Hendon asked for permission to issue more subpoenas to Johnson's petition circulators. Johnson's attorney objected, and the full Board of Elections is expected to consider the request.",
     "source": "https://abc7chicago.com/post/chicago-mayoral-election-2027-john-kelly-running-mayor-faces-residency-challenge-amid-objections-petitions/20129318/"
+   },
+   {
+    "text": "ABC7 reported on Dec. 17, 2026 that he had been certified for the mayoral ballot. It also reported that the challenge to Mayor Johnson's petitions, brought by a close ally of Wilson, was the main source of the board's delay in finalizing the ballot.",
+    "source": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
   "priorities": [
@@ -27167,9 +28501,15 @@
     "publisher": "NBC Chicago",
     "date": "2026-12-07",
     "url": "https://www.nbcchicago.com/news/local/will-mayor-brandon-johnson-stay-on-the-2027-election-ballot-signature-challenge-heads-to-hearing/4025677/"
+   },
+   {
+    "title": "Chicago Board of Election set to miss deadline to finalize ballot for February 2027 mayoral election",
+    "publisher": "ABC7 Chicago",
+    "date": "2026-12-17",
+    "url": "https://abc7chicago.com/post/chicago-board-election-set-miss-deadline-finalize-ballot-february-2027-mayoral/20171356/"
    }
   ],
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-20",
   "website": "https://williewilson2027.com/",
   "social": {
    "facebook": "https://www.facebook.com/DrWillieWilson",
@@ -27219,6 +28559,10 @@
    {
     "text": "An objection to her nominating petitions was filed by the Nov. 2, 2026 deadline.",
     "source": "https://chicago.suntimes.com/elections/2026/11/02/willie-wilson-petition-challenges-mayor-brandon-johnson-signatures-mayoral-election"
+   },
+   {
+    "text": "The Chicago Board of Election Commissioners' candidate list, as of Dec. 17, 2026, still listed her status as \"Challenged.\"",
+    "source": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
   "priorities": [
@@ -27294,9 +28638,15 @@
     "title": "Zoe X. Ma: Mayor candidate, Chicago 2027",
     "publisher": "ChicagoPolitics.org",
     "url": "https://www.chicagopolitics.org/candidate/zoe-x-ma"
+   },
+   {
+    "title": "Candidate Filings in Ballot Order, February 23, 2027 (status as of 12/17/2026)",
+    "publisher": "Chicago Board of Election Commissioners",
+    "date": "2026-12-17",
+    "url": "https://cboeprod.blob.core.usgovcloudapi.net/prod/2026-12/Candidate%20List_20261217-1.pdf"
    }
   ],
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-20",
   "website": "https://zoemaformayor.com/"
  }
 }

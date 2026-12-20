@@ -310,6 +310,12 @@
    "kind": "elected official",
    "source": "https://chicago.suntimes.com/elections/2026/09/10/southwest-side-ald-matt-oshea-stepping-down-city-council-election-2027",
    "date": "2026-09-10"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://erinross19.com/chicago-federation-of-labor-endorses-erin-ross-for-19th-ward-alderman/",
+   "date": "2026-12-04"
   }
  ],
  "alderperson-ward-22|Elianne \"Ely\" Bahena": [
@@ -384,6 +390,12 @@
    "endorser": "Graciela Guzmán, State Senator (20th District)",
    "kind": "elected official",
    "source": "https://patrickfor32.com/"
+  },
+  {
+   "endorser": "Will Guzzardi, State Representative (39th District)",
+   "kind": "elected official",
+   "source": "https://patrickfor32.com/news-updates/state-sen-graciela-guzmn-and-state-rep-will-guzzardi-endorse-patrick-gilsenan-for-32nd-ward-alderperson",
+   "date": "2026-12-15"
   }
  ],
  "alderperson-ward-33|Rossana Rodríguez Sánchez": [
@@ -416,6 +428,11 @@
   {
    "endorser": "Better Streets Action Fund",
    "kind": "advocacy or community group",
+   "source": "https://www.rossanafor33.org/"
+  },
+  {
+   "endorser": "Cook County College Teachers Union",
+   "kind": "labor union",
    "source": "https://www.rossanafor33.org/"
   }
  ],
@@ -492,6 +509,12 @@
    "endorser": "State Representative Will Guzzardi",
    "kind": "elected official",
    "source": "https://www.anthonyquezada.org/endorsements"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
   }
  ],
  "alderperson-ward-44|Bennett R. Lawson": [
@@ -564,6 +587,11 @@
    "endorser": "IUOE Local 150",
    "kind": "labor union",
    "source": "https://www.bennettfor44.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Firefighters Local 2",
+   "kind": "labor union",
+   "source": "https://www.bennettfor44.com/endorsements"
   }
  ],
  "alderperson-ward-44|Dennis \"Dj\" Doran": [
@@ -633,6 +661,18 @@
    "kind": "other public figure",
    "source": "https://www.sgdfor45.com/endorsements",
    "date": "2026-12-03"
+  },
+  {
+   "endorser": "The People's Lobby",
+   "kind": "party or political organization",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-12-18"
+  },
+  {
+   "endorser": "Northside Democracy for America",
+   "kind": "party or political organization",
+   "source": "https://www.sgdfor45.com/endorsements",
+   "date": "2026-12-16"
   }
  ],
  "alderperson-ward-46|Angela Clay": [
@@ -883,6 +923,26 @@
    "kind": "advocacy or community group",
    "source": "https://jcuavotes.org/endorsements/",
    "date": "2026-12-11"
+  },
+  {
+   "endorser": "Debby Pope, Chicago School Board Member District 2B",
+   "kind": "elected official",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "Karen Zaccor, Chicago School Board Member District 4A",
+   "kind": "elected official",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "AFSCME People",
+   "kind": "labor union",
+   "source": "https://voteleni.com/"
+  },
+  {
+   "endorser": "The People's Lobby",
+   "kind": "advocacy or community group",
+   "source": "https://voteleni.com/"
   }
  ],
  "alderperson-ward-50|Debra Silverstein": [
@@ -1012,6 +1072,16 @@
    "endorser": "50th Ward United Working Families",
    "kind": "party or political organization",
    "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "Northside DFA",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
   }
  ],
  "police-district-council-20|Rebecca Kling": [
@@ -1059,6 +1129,16 @@
    "endorser": "50th Ward United Working Families",
    "kind": "party or political organization",
    "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "Northside DFA",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
   }
  ],
  "police-district-council-20|Eric Smith": [
@@ -1104,6 +1184,16 @@
   },
   {
    "endorser": "50th Ward United Working Families",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "party or political organization",
+   "source": "https://www.dc20alliance.com/priorities"
+  },
+  {
+   "endorser": "Northside DFA",
    "kind": "party or political organization",
    "source": "https://www.dc20alliance.com/priorities"
   }
@@ -1245,6 +1335,56 @@
    "endorser": "Lindsey LaPointe, Illinois State Representative (19th District)",
    "kind": "elected official",
    "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Toni Preckwinkle",
+   "kind": "elected official",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Teamsters Local 700",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "AFSCME PEOPLE",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "UFCW 881",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "SEIU Local 1",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "SEIU HCII",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "SEIU Local 73",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "The People's Lobby",
+   "kind": "advocacy or community group",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Painters District Council 14",
+   "kind": "labor union",
+   "source": "https://jessiefor26thward.com/endorsements"
+  },
+  {
+   "endorser": "Girl I Guess",
+   "kind": "advocacy or community group",
+   "source": "https://jessiefor26thward.com/endorsements"
   }
  ],
  "alderperson-ward-29|James Morgan": [
@@ -1265,6 +1405,18 @@
    "kind": "elected official",
    "source": "https://blockclubchicago.org/2026/11/04/3-file-to-fill-retiring-13th-ward-ald-marty-quinns-seat/",
    "date": "2026-11-04"
+  },
+  {
+   "endorser": "State Sen. Mike Porfirio (D-11th)",
+   "kind": "elected official",
+   "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/",
+   "date": "2026-12-07"
+  },
+  {
+   "endorser": "State Rep. Angie Guerrero-Cuellar (D-22nd)",
+   "kind": "elected official",
+   "source": "https://southwestregionalpublishing.com/2026/12/07/cacciottolo-runs-unopposed-in-13th-ward-race/",
+   "date": "2026-12-07"
   }
  ],
  "alderperson-ward-47|Matt Martin": [
@@ -1535,6 +1687,46 @@
    "kind": "party or political organization",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Alder Matt Martin (47)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Andre Vasquez (40)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Angela Clay (46)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Timmy Knudsen (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Committeewoman Lucy Moog (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "The People's 32nd",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "46th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
   }
  ],
  "police-district-council-19|Jennifer Schaffer": [
@@ -1543,6 +1735,46 @@
    "kind": "party or political organization",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Alder Matt Martin (47)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Andre Vasquez (40)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Angela Clay (46)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Timmy Knudsen (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Committeewoman Lucy Moog (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "The People's 32nd",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "46th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
   }
  ],
  "police-district-council-19|Ridge Knapp": [
@@ -1551,6 +1783,46 @@
    "kind": "party or political organization",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "Alder Matt Martin (47)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Andre Vasquez (40)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Angela Clay (46)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Alder Timmy Knudsen (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "Committeewoman Lucy Moog (43)",
+   "kind": "elected official",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "JCUA Votes",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "The People's 32nd",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
+  },
+  {
+   "endorser": "46th Ward Neighbors United",
+   "kind": "advocacy or community group",
+   "source": "https://www.19thtogether.com/endorsements-2027"
   }
  ],
  "alderperson-ward-40|Andre Vasquez": [
@@ -1559,6 +1831,12 @@
    "kind": "party or political organization",
    "source": "https://onepeoplescampaign.org/2026/10/our-first-round-of-2027-chicago-municipal-election-endorsements/",
    "date": "2026-10-07"
+  },
+  {
+   "endorser": "The People's Lobby",
+   "kind": "party or political organization",
+   "source": "https://thepeopleslobbyusa.org/2027-endorsements/",
+   "date": "2026-12-17"
   }
  ],
  "city-clerk|Anna M. Valencia": [
@@ -1633,6 +1911,186 @@
    "kind": "advocacy or community group",
    "source": "https://www.leah45.com/endorsements",
    "date": "2026-12-09"
+  }
+ ],
+ "alderperson-ward-2|Richard Omoniyi-Shoyoola": [
+  {
+   "endorser": "Run for Something",
+   "kind": "party or political organization",
+   "source": "https://bsky.app/profile/richard4ward2.bsky.social/post/3n4q3bvakkk2k",
+   "date": "2026-12-15"
+  },
+  {
+   "endorser": "Northside Democracy for America",
+   "kind": "party or political organization",
+   "source": "https://www.richard4ward2.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Growth Project",
+   "kind": "advocacy or community group",
+   "source": "https://www.richard4ward2.com/endorsements"
+  },
+  {
+   "endorser": "Dion McGill, Public Safety Official",
+   "kind": "other public figure",
+   "source": "https://www.richard4ward2.com/endorsements"
+  },
+  {
+   "endorser": "Alexander Perez, Public Safety Official",
+   "kind": "other public figure",
+   "source": "https://www.richard4ward2.com/endorsements"
+  }
+ ],
+ "alderperson-ward-12|Julia M. Ramirez": [
+  {
+   "endorser": "U.S. Rep. Jesús \"Chuy\" García",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "State Rep. Theresa Mah",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Cook County Commissioner Alma Anaya",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "State Rep. Aaron Ortiz",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "State Rep. Edgar Gonzalez Jr.",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "State Sen. Celina Villanueva",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "State Sen. Javier Loera Cervantes",
+   "kind": "elected official",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "ATU Local 241",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Cook County College Teachers Union (CCCTU, AFT Local 1600)",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "International Brotherhood of Teamsters",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "AFSCME PEOPLE",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "SEIU Healthcare Illinois Indiana Missouri Kansas (SEIU HCII)",
+   "kind": "labor union",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Better Streets Chicago Action Fund",
+   "kind": "advocacy or community group",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Girl, I Guess (progressive voter guide)",
+   "kind": "advocacy or community group",
+   "source": "https://ramirezfor12.com/endorsements"
+  },
+  {
+   "endorser": "Sunrise Chicago",
+   "kind": "advocacy or community group",
+   "source": "https://ramirezfor12.com/endorsements"
+  }
+ ],
+ "alderperson-ward-25|Aida Flores": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-25|Nubia Batista Willman": [
+  {
+   "endorser": "Run for Something",
+   "kind": "party or political organization",
+   "source": "https://bsky.app/profile/nubiafor25.bsky.social/post/3n4pymkzivr2w",
+   "date": "2026-12-15"
+  },
+  {
+   "endorser": "State Sen. Lakesia Collins",
+   "kind": "elected official",
+   "source": "https://bsky.app/profile/nubiafor25.bsky.social/post/3mwsy3ncq6x2o",
+   "date": "2026-10-01"
+  }
+ ],
+ "alderperson-ward-27|Walter \"Red\" Burnett": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-34|Bill Conway": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-36|Gilbert \"Gil\" Villegas": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-37|Emma M. Mitts": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-38|Nicholas Sposato": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
+  }
+ ],
+ "alderperson-ward-39|Samantha \"Sam\" Nugent": [
+  {
+   "endorser": "Chicago Federation of Labor",
+   "kind": "labor union",
+   "source": "https://chicagolabor.org/wp-content/uploads/CFL_2027_MunicipalEndorsementList_v4.pdf",
+   "date": "2026-12-02"
   }
  ]
 }
